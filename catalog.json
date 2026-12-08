@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：資安／逆向工程",
+  "courses": [
+    {
+      "courseId": "7127083",
+      "slug": "reverse-engineering-with-openclaw",
+      "title": "AI Reverse Engineering with OpenClaw, Codex, Claude and MCP",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 36,
+        "articles": 2,
+        "cues": 1956
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-security/releases/download/course-7127083-v1.0.0/course-7127083-zh-Hant-v1.0.0.zip",
+        "sha256": "e67ec0c4c7dd8ec9ef0ef7b46f451c1ebdbe315303ad5a4e0cbfccf369c8bda2",
+        "bytes": 162116
+      }
+    },
+    {
+      "courseId": "4373732",
+      "slug": "build-remote-access-tool",
+      "title": "Fundamentals of Building a Remote Access Tool (RAT1) in C#",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 34,
+        "articles": 0,
+        "cues": 2615
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-security/releases/download/course-4373732-v1.0.0/course-4373732-zh-Hant-v1.0.0.zip",
+        "sha256": "89b601fc89e964aa7903a8f5bfaf828b39f47d7e4bb49ceacd5f4c469f27b94a",
+        "bytes": 179463
+      }
+    },
+    {
+      "courseId": "4403229",
+      "slug": "remote-access-tool-2",
+      "title": "Remote Access Tool 2 (RAT2) : Desktop Capture and Keyloggers",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 47,
+        "articles": 0,
+        "cues": 3615
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-security/releases/download/course-4403229-v1.0.0/course-4403229-zh-Hant-v1.0.0.zip",
+        "sha256": "9960746d829502cab3ea978a0b8adcd6551ae941b6980e759f330f2f3fdbc0e9",
+        "bytes": 253516
+      }
+    }
+  ]
+}

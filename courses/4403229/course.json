@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:4403229:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "4403229",
+    "slug": "remote-access-tool-2",
+    "title": "Remote Access Tool 2 (RAT2) : Desktop Capture and Keyloggers",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 47,
+    "articles": 0,
+    "cues": 3615
+  },
+  "lectures": [
+    {
+      "lectureId": "29533013",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/29533013.json",
+      "sha256": "534c937535b97f57de658eabf9e450aeb0c369da63840d85b60006af6e91a9c3",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "29533735",
+      "title": "New Client-Server Terminology",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29533735.json",
+      "sha256": "ea77e05e07d35e966cf786170d987e5110566ec8f750cdcaef20c0791b7b05c7",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "29561678",
+      "title": "Design of new Command and Control Server UI",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29561678.json",
+      "sha256": "8f44bbffc8c125eae633c627618a67a3c8e81e312117bc7a73e559920fea439a",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "29572144",
+      "title": "Practical: Creating the Server UI",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29572144.json",
+      "sha256": "ea32e1221626b348252dcfe22512cf238f0452b964c285275b24b9d80c1fe73b",
+      "cueCount": 139
+    },
+    {
+      "lectureId": "29577876",
+      "title": "Practical: Coding the Server",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29577876.json",
+      "sha256": "4bbb67a3dcdc3b8c6cdf0278765fcb50fb5517e3f8b542b1c7a025e833c63ba9",
+      "cueCount": 196
+    },
+    {
+      "lectureId": "29593102",
+      "title": "Coding the Client RAT",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29593102.json",
+      "sha256": "5d0684004dac0b7eb94b2f7dc89c47b61b1129824298803c2dad33e3269fc19c",
+      "cueCount": 127
+    },
+    {
+      "lectureId": "29603714",
+      "title": "Testing the RAT",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29603714.json",
+      "sha256": "67efc90f1fcf9c0575f3f7b388a8de90d1972e2073e8fe17e83007d6f7357717",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "29611352",
+      "title": "Introduction to Remote Desktop Capture",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29611352.json",
+      "sha256": "cd510b15c7a16954be8ee8b931a878a8796eda128aeb450b18ab97cf994aeed5",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "29625550",
+      "title": "Building the Local Desktop Capture Program",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29625550.json",
+      "sha256": "382c21231526729b09c5f2870f25202b5f33fe56e539a9a8d7d82233e9b29706",
+      "cueCount": 150
+    },
+    {
+      "lectureId": "29638110",
+      "title": "Local Desktop Capture with preview PictureBox",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29638110.json",
+      "sha256": "bc482a8afdbe126b100447cf5148e7d27811e4f6e197bd88c13b7afbe501c38b",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "29662664",
+      "title": "Introduction to .NET Remoting in Remote Desktop Capture",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29662664.json",
+      "sha256": "44f4b4c99395814c9c3ba058a6838a24a7ebc782e04df2edb9e352f11951d79b",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "29666848",
+      "title": "Creating the solutions folder",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29666848.json",
+      "sha256": "ba0a4feb8e78aeb815f71f9702f9e5aa1dfd5ca5d3b202db7b25f082d293580c",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "29666862",
+      "title": "Creating the Remoting Interface",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29666862.json",
+      "sha256": "d2aca949cb39e288ddbae5a674ec5426cc736ac8f7531134115bd2dfd045d257",
+      "cueCount": 40
+    },
+    {
+      "lectureId": "29666892",
+      "title": "Creating the Remoting Server",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29666892.json",
+      "sha256": "a61eec6722dc04c174603cef5db602ce4d6ed46e8184b68c53a2d1a75f160b87",
+      "cueCount": 170
+    },
+    {
+      "lectureId": "29666922",
+      "title": "Creating the Remoting Client",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29666922.json",
+      "sha256": "05003c856ba31f5aaee4b2f2eb7359345e448d99042166ed031ad8cc66c307d8",
+      "cueCount": 168
+    },
+    {
+      "lectureId": "29690956",
+      "title": "Testing the solution",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29690956.json",
+      "sha256": "3d2e165fbd336503f1f3614654329bf422890208cf2294bf6ef6fc35d29903ab",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "29710246",
+      "title": "Introduction to reverse connection remote desktop capture",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29710246.json",
+      "sha256": "7e5aea3f423ed67c9e1b77b06ab9ab14dc4869ac7588f024065fdaff095407df",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "29713280",
+      "title": "Creating the solutions folder",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29713280.json",
+      "sha256": "f6a4549ea238b21b21418aa46ad40a5885c7168aa686f8f7fa5e79decb037984",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "29730150",
+      "title": "Creating the remoting interface",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29730150.json",
+      "sha256": "a5d2d9a9c25c08f5d91483f8824ae413772ceedc98b1aff5056d5bf8c3975d7d",
+      "cueCount": 16
+    },
+    {
+      "lectureId": "29730156",
+      "title": "Creating the remoting command server",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29730156.json",
+      "sha256": "7ee8f2692f295047b0132f48d1994f5c81c897d439e993d97fc089aa65a0c5b8",
+      "cueCount": 145
+    },
+    {
+      "lectureId": "29730512",
+      "title": "Creating the remoting client RAT",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29730512.json",
+      "sha256": "62c6800c1454412db69aa8b1fecde28ee748421fa8acd37aab21808ae6976358",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "29730566",
+      "title": "Testing the reverse RAT",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29730566.json",
+      "sha256": "6ae4154b05fa2a9b65ad36255d08ebd858e42e08f3c674e1cbc7b62e6ad41f6e",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "29730582",
+      "title": "Testing the reverse RAT using virtual machines",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29730582.json",
+      "sha256": "295b3a567b18b28581af2fc2458565ab6388133cd43c96bbd8f21cafad6c3572",
+      "cueCount": 92
+    },
+    {
+      "lectureId": "29766460",
+      "title": "Intro to Remote Command Execution (Remoting Method)",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29766460.json",
+      "sha256": "4400c3b05adfc1687e300e1b5fac8243d23caf497ef28c71fd22c516a2fcd7a2",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "29766494",
+      "title": "Implementing the remote-cmd-execution interface and server",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29766494.json",
+      "sha256": "3e1f22a5e9b0c7db57762ebd430ec7d74864028ee126399f59ba9c1c5b13af8b",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "29766520",
+      "title": "Implementing the remote-cmd-execution client-RAT",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29766520.json",
+      "sha256": "20ce2d699a0d0ac4375815ba59116fdec47aac310f8d8cda97232debc1781b07",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "29778468",
+      "title": "Testing the remote-cmd-exec RAT",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29778468.json",
+      "sha256": "c72d3bc98c12bfbb924ccf123d1e56df035ba83bb09291ca35cc91639f0855b8",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "29778472",
+      "title": "Testing the remote-cmd-exec RAT using virtual machines",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29778472.json",
+      "sha256": "cb455e732a03a26fe058eb951e2a74706abff5c1db84b4bedfeb158c0c1debfc",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "29868452",
+      "title": "Introduction to Keyloggers",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/29868452.json",
+      "sha256": "01602ae52fe4f7f7bbde5c244fa245c5d38fd4c1fc67b7b395431a372e0d265a",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "29868484",
+      "title": "Creating a Standalone Keylogger",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/29868484.json",
+      "sha256": "653c717e6d9d5779873c33a49b943a1f3183146aa46474cf27c259f5c9e7f6e8",
+      "cueCount": 126
+    },
+    {
+      "lectureId": "29868506",
+      "title": "Testing the standalone keylogger and making it invisible",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/29868506.json",
+      "sha256": "83294d8339824d6fffbb6c15266bade160609d6bc07a424af9b56c3bcd9e14ed",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "29868570",
+      "title": "Creating a gmail account for testing email-capable keyloggers",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/29868570.json",
+      "sha256": "6183fdea877d5cd2d10d7f1410244563192474e39aab15a3bf172e4a55817003",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "29868602",
+      "title": "Implementing the email keylogger",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/29868602.json",
+      "sha256": "c31a34b9318607624ee660fa22bd5d17e0abb9421406a794f8168abaa6cd914a",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "29868664",
+      "title": "Testing the email keylogger and making it invisible",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/29868664.json",
+      "sha256": "4d744172250872163eaee1cfce715e8a4c99b785822a555fea50c80f42bd782b",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "29894060",
+      "title": "Introduction to RAT Keyloggers",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29894060.json",
+      "sha256": "eec7e1521523c337d7a6b577df290cfb26425fa620e46196d1cca5b120aff01f",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "29894076",
+      "title": "Creating the Keylogger Remoting-Interface",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29894076.json",
+      "sha256": "e5afb46606c81fcc0f4f6a8e85ab9810a87cbb5997783db84e12da8c3adac859",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "29894086",
+      "title": "Creating the Keylogger Command Server",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29894086.json",
+      "sha256": "03b625d417f25da7659481a5c74e2efaea5bce728c1d295c372e407ac0ae4f8e",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "29894096",
+      "title": "Creating the Keylogger Client-RAT",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29894096.json",
+      "sha256": "eb9bbdfcf905bbaedf9008111c3913ca815ee755b92b39e0cb8ea9da444918b5",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "29894112",
+      "title": "Testing the RAT Keylogger",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29894112.json",
+      "sha256": "6948b712ebcb578c0f1e2a4e127aa0eaf9e9596e7b9fd4f8f95751333cf33ca7",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "29996068",
+      "title": "Introduction to the RAT Lab Project",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996068.json",
+      "sha256": "1f26dda8ec09c246ef97a4861888185e9c65876e815bce64212283e64a1003e0",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "29996088",
+      "title": "Creating the Remoting-Interface",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996088.json",
+      "sha256": "8e25ca83fc559f67992bdc22fb60b6f95a68168cd8ca43fde7e658987d0f2eb2",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "29996102",
+      "title": "Creating the Command-Server UI: Part 1",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996102.json",
+      "sha256": "83d292245f4b0fe53e3f0a9a9241568acf3f6ae952d353e4296d4fa597d11342",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "29996108",
+      "title": "Creating the Command-Server UI: Part 2",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996108.json",
+      "sha256": "3f17124bd9708b896427938ea42c347bbe6f566cb2012a5d85b719f4d24d0a8d",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "29996120",
+      "title": "Coding the Command-Control-Server",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996120.json",
+      "sha256": "309b696da39234b4ca371d1a5fa9d6ee1a14e232be146714c011022a78f52945",
+      "cueCount": 120
+    },
+    {
+      "lectureId": "29996126",
+      "title": "Creating and coding the Client-RAT",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996126.json",
+      "sha256": "de2e94cdb838ff00baa5618ef6260106e774a415e36169ff26bee95b78856d76",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "29996136",
+      "title": "Testing the RAT Lab Project",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29996136.json",
+      "sha256": "5f7b2413226965a016fa7aedabc0c96d7d17d53d5236cca6cd127d0e9aafacdb",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "56983277",
+      "title": "Resources for further study",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56983277.json",
+      "sha256": "f395d6e7c1fe3a71e89dc6c41dd68139ac6ed293d96ff68235a1cb0fcd1ccfe7",
+      "cueCount": 11
+    }
+  ]
+}

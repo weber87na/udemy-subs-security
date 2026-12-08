@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:4373732:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "4373732",
+    "slug": "build-remote-access-tool",
+    "title": "Fundamentals of Building a Remote Access Tool (RAT1) in C#",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 34,
+    "articles": 0,
+    "cues": 2615
+  },
+  "lectures": [
+    {
+      "lectureId": "29218996",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/29218996.json",
+      "sha256": "b0be2710999cfcf4172d6c2230edeae9cb60faba6b4a0ba519582e062af3968e",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "29280224",
+      "title": "Installing Microsoft Visual Studio 2019",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29280224.json",
+      "sha256": "457a2244043258895fb72b2f3f70e882a21fec797085850b3c3cb86d6b8921d9",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "29280230",
+      "title": "Enabling telnet in windows 10",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/29280230.json",
+      "sha256": "8c7ead01935c9b82e58453d2010773418814ecdf57313446f6aae7ff7d6df94e",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "29280234",
+      "title": "Creating an invisible program",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29280234.json",
+      "sha256": "52a3c8337d5a300b88aa713e1c9c6d6f8ef5d9e479a5ecef658b8841608a02c8",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "29280236",
+      "title": "Hiding your program from the task bar",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/29280236.json",
+      "sha256": "b03bd8a2c65264fb1c867fa94243dd7e83a807956d948098dd82f4e061ffdb74",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "29280242",
+      "title": "Introduction to networking essentials",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29280242.json",
+      "sha256": "ee00cef847823087c96a00e5aab31695bb2498a67439dc3cf78da4d4e608eb69",
+      "cueCount": 132
+    },
+    {
+      "lectureId": "29286108",
+      "title": "Simple RAT - part 1",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29286108.json",
+      "sha256": "c6c5ba7b7b5f3ce02cf222d99367c3e95839c2e97c07ebd7a90c78b35314ad33",
+      "cueCount": 189
+    },
+    {
+      "lectureId": "29286132",
+      "title": "Simple RAT - part 2",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/29286132.json",
+      "sha256": "bf8c88da4e09836854c2b891e97b9574c37e0b0a4c8de5517b66f952245d42ad",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "29297614",
+      "title": "Introduction to multi-command RATs",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29297614.json",
+      "sha256": "fa957b0efb2717666f77b94c95d595e345a2c75dc54ce4c5086d6a112439ea76",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "29305602",
+      "title": "Practical on multi-command RAT - part 1",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29305602.json",
+      "sha256": "5458b594d7ed9e3d675bba128e0a29d65f9dcd2af46b92debf2b6122089591b1",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "29305638",
+      "title": "Practical on multi-command RAT - part 2",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/29305638.json",
+      "sha256": "9908e3f321d1fede59f7a6a002f555d35d88ac813392dd5075f430f94ed69b25",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "29328572",
+      "title": "Introduction to multi-tasking threads",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29328572.json",
+      "sha256": "567e017982d8cedbd9bd9f3ce2cc40dfa33ea628aa4dfeef4652c66b4a773c54",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "29328620",
+      "title": "Practical on multi-tasking threads for RAT development - part 1",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29328620.json",
+      "sha256": "ed3ebb1dc61773e5d416057ae5753ccfe0a21568592fbecad589c1572b842bdd",
+      "cueCount": 98
+    },
+    {
+      "lectureId": "29328654",
+      "title": "Practical on multi-tasking threads for RAT development - part 2",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/29328654.json",
+      "sha256": "d4aafc1f873885a366d61193c93db70f18f5d7fde829b0394bd07e722893a798",
+      "cueCount": 45
+    },
+    {
+      "lectureId": "29343542",
+      "title": "Introduction to two-way communications",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29343542.json",
+      "sha256": "a6d8e861c4ef2e92c53d8a96ff47b1a278c570f1f3125a1d4e1d00d98ac4fa25",
+      "cueCount": 33
+    },
+    {
+      "lectureId": "29343550",
+      "title": "Creating a two-way communications RAT: part 1",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29343550.json",
+      "sha256": "6262fe5fc5072c7cacef87cea2603c2d9e9cd7236d0e949db4cb04913bed6dd0",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "29343554",
+      "title": "Creating a two-way communications RAT: part 2",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/29343554.json",
+      "sha256": "0def1b5bb259ee98a7be8b8512415599d82b789cfc492ef5ea461cc4cb48e600",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "29385020",
+      "title": "Introduction to unlimited commands RAT",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/29385020.json",
+      "sha256": "02757fb14782532cf19e5227094043f9fe505fce16d5da23e970200bd190eacf",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "29385034",
+      "title": "Practical on unlimited commands RAT - part 1",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/29385034.json",
+      "sha256": "e711e20497709e882da0a06b6143ae1a561e444b0153f4d8b18598c14585fbb6",
+      "cueCount": 124
+    },
+    {
+      "lectureId": "29385044",
+      "title": "Practical on unlimited commands RAT - part 2",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/29385044.json",
+      "sha256": "2942d80be1832f08dc7bdcde943f815dc4d8c0cf8b83dc6eb9a0f4fc4ddb0759",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "29424214",
+      "title": "Introduction to portbinding shells",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/29424214.json",
+      "sha256": "bb3caea78be68e1af4a1db1aaa955ae72af21890f3e064535b70d58d70a7a5ed",
+      "cueCount": 113
+    },
+    {
+      "lectureId": "29436240",
+      "title": "Practical on portbinding shell RAT - part 1",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/29436240.json",
+      "sha256": "2c808045c5a14537c0ba3ca3a61a56eded09870721d12293fbcb01963239744e",
+      "cueCount": 110
+    },
+    {
+      "lectureId": "29436252",
+      "title": "Practical on portbinding shell RAT - part 2",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/29436252.json",
+      "sha256": "7a2802353ed2f80359f6c81272cba62d22df12f41e555a33b66df4fa06043146",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "29462712",
+      "title": "Introduction to reverse connection shells",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29462712.json",
+      "sha256": "06d34b32a8ce162640defd07be5abb196a494239070e551059055aceddfd15e0",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "29462720",
+      "title": "Reverse connection RAT: Server part",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29462720.json",
+      "sha256": "eeeac9af27a58ecfd245e8e7739409d87969008dcbb97587618d904070ad5bb1",
+      "cueCount": 86
+    },
+    {
+      "lectureId": "29463518",
+      "title": "Reverse connection RAT: client part 1 (Concepts)",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29463518.json",
+      "sha256": "ee8e6921a2fb2170c6a7b0717a4d0d177838a0027490ced9564a2d4315d505b3",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "29463592",
+      "title": "Reverse connection RAT: client part 2 (UI Design)",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29463592.json",
+      "sha256": "ac41a9be2def3e4803efa4f99060c57ba2d54aca1ca5ec3f1db4ee912c2df7aa",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "29463644",
+      "title": "Reverse connection RAT: client part 3 (Coding)",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29463644.json",
+      "sha256": "14ab61aed4555a4c08cfce31839610db1d5af51e462621e9faae09401672fcee",
+      "cueCount": 163
+    },
+    {
+      "lectureId": "29464302",
+      "title": "Test running the reverse connection RAT system",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/29464302.json",
+      "sha256": "6b474eeef973fd5f10f59e41ecff2d3c55444f17209f61043bf649057b1c8cb1",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "29481126",
+      "title": "Introduction to Lab Project",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29481126.json",
+      "sha256": "303784ac736ce9c99fd9168fc965403e8651cdf501a03410129c20f823ee5f6e",
+      "cueCount": 30
+    },
+    {
+      "lectureId": "29481150",
+      "title": "Lab Project: The Server Part",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29481150.json",
+      "sha256": "6b82e8153c2a80438a83e4ce9c5f71d8b9227ff52db86d0db5c11c2c80697c30",
+      "cueCount": 88
+    },
+    {
+      "lectureId": "29481178",
+      "title": "Lab Project: The Client Part",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29481178.json",
+      "sha256": "4c880533aad3f27f331a61d688157ae28ef99d81b668cc4c35c860ec53fafe10",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "29481224",
+      "title": "Test Running The Lab Project",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/29481224.json",
+      "sha256": "ba5d7466829c8792ab7ac1cfa55718e4cec00b4dd1b7800dd35db0bf513d4e9a",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "56983317",
+      "title": "Resources for further study",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56983317.json",
+      "sha256": "cdcfada6ad894117abb60892f994b05160bb79a8cccd900e2b7e8f9505fa1082",
+      "cueCount": 11
+    }
+  ]
+}

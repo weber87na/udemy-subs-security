@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7127083:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7127083",
+    "slug": "reverse-engineering-with-openclaw",
+    "title": "AI Reverse Engineering with OpenClaw, Codex, Claude and MCP",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 36,
+    "articles": 2,
+    "cues": 1956
+  },
+  "lectures": [
+    {
+      "lectureId": "55619161",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/55619161.json",
+      "sha256": "3dbe4bc3c376c4ffd31f738d0a7f2daa25761aa7742eaeddb9845489cf90aa95",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "55636997",
+      "title": "What is OpenClaw",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/55636997.json",
+      "sha256": "930875220a56f95fdad2ef863f23e8cc45c91f6f0bb566fd11750e025f976f0d",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "55640551",
+      "title": "What is MCP",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/55640551.json",
+      "sha256": "4abaae2ec0baea5a205afb3555e707aa03cb75999c3b573591b996cf45e62901",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "55682931",
+      "title": "Installing OpenClaw",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/55682931.json",
+      "sha256": "d91420a0ef74001d2bfe593b5c5b5bf8ff33f492dfbed32661702500f3f13aae",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "55684853",
+      "title": "Making changes to OpenClaw",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/55684853.json",
+      "sha256": "6801def4cd24899552025bccff1b38f1b93aee7c4e5e0066f60c654fc2dc1e02",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "55698839",
+      "title": "Installing x64dbg mcp plugins",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/55698839.json",
+      "sha256": "a20320506b68773f63b6839beb6208f51f26c3f63144a4fdb82f50512fa5b7c7",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "55733179",
+      "title": "Connecting openclaw to x64dbg mcp",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/55733179.json",
+      "sha256": "d5280ecff1e339d048506104fb2d6932ed6161d73d8b6de3f07fee0ce63bcb34",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "55778093",
+      "title": "Installing Ghidra mcp",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55778093.json",
+      "sha256": "ca04ad7790a3a260a31ca8593d9530089aefddacbcf86d73609be57c16cbf5c1",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "55792265",
+      "title": "Connecting OpenClaw to Ghidra MCP",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/55792265.json",
+      "sha256": "21157567417df49c8e60a9e2bc6319817172b1e34dbdaf9b0f1830bd91853f12",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "55829659",
+      "title": "Introduction to disabling ASLR",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55829659.json",
+      "sha256": "067c62932e86521460968de2c013daf8159696e63a8c14b2f7367648cb6f20a9",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "55863177",
+      "title": "Disabling the system ASLR",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55863177.json",
+      "sha256": "c7232cede35851a7d6d94f20eeae254b3ca7942fe7046679e350af92237630db",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "55830745",
+      "title": "Using Detect It Easy to disable program's ASLR",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/55830745.json",
+      "sha256": "19daa008bc93111159fbe9468c559707d55524ea010a0647480073dd3ed25727",
+      "cueCount": 20
+    },
+    {
+      "lectureId": "55863247",
+      "title": "Reminder to disable ASLR before continuing",
+      "section": 8,
+      "status": "article"
+    },
+    {
+      "lectureId": "55827323",
+      "title": "Solving simple serial crackme",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/55827323.json",
+      "sha256": "b1d2964317139ea9c0d5b8bae93f7098da96631f40f06349acd1889c7ad4699b",
+      "cueCount": 59
+    },
+    {
+      "lectureId": "55906943",
+      "title": "Installing .NET mcp server (customized dnSpy)",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/55906943.json",
+      "sha256": "accb9f98cb8458b837b3a329377f79f7abe85eaf55517db43793bf3c4bbcd485",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "55951269",
+      "title": "Connecting OpenClaw to dnSpy MCP",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/55951269.json",
+      "sha256": "87548f8250de1918098aa7ececafa41f60463350acc94907ba1bb14b52562084",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "56050035",
+      "title": "Disabling Nag Screens",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/56050035.json",
+      "sha256": "f8f753b6f3362db2e08618573850a79c07d46bc3a24b27faddb91935ad15a484",
+      "cueCount": 66
+    },
+    {
+      "lectureId": "56093406",
+      "title": "Switching models part 1",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56093406.json",
+      "sha256": "0ac4681958d5528f720ac5f2cea8c0375312f18ccef5cd8f3c09eca914e95213",
+      "cueCount": 67
+    },
+    {
+      "lectureId": "56165932",
+      "title": "Switching models part 1",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/56165932.json",
+      "sha256": "b3be81a4c4bab8d5c25e7fe4aca38a050d92ad66a101032b3f2edea7728e9b05",
+      "cueCount": 18
+    },
+    {
+      "lectureId": "56196688",
+      "title": "Installing the Codex app",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56196688.json",
+      "sha256": "e7ecb6e76435f5dd68a115da51c6764a91fa41b3ec3cf9bae9737f3d4aa54813",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "56259719",
+      "title": "Using Codex to add new OpenRouter Free Model to OpenClaw",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56259719.json",
+      "sha256": "6e9207c4cdd546d2f2f104ddb7a9cb7bcf1b11797da266900b56e724cbeaa5b1",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56276909",
+      "title": "Installing Claude Code",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56276909.json",
+      "sha256": "97e4ae431bd8b21ea4f4e043f55b802123fceba7c057c4de2bae9c403d823025",
+      "cueCount": 54
+    },
+    {
+      "lectureId": "56311107",
+      "title": "Using Claude Code to add a fallback model",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/56311107.json",
+      "sha256": "2fbc954699a2663b4284ca2a8e3b83721a27cf8bda5a2bd30ba8e968f4eb6a52",
+      "cueCount": 64
+    },
+    {
+      "lectureId": "56340151",
+      "title": "What if free models fail to connect to x64dbg MCP?",
+      "section": 12,
+      "status": "article"
+    },
+    {
+      "lectureId": "56354245",
+      "title": "Bypassing Trial Period",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/56354245.json",
+      "sha256": "704d4ce5c47ecb4cf300b7c7601a2b7acd3b7f8b763e59c2ab7c9f4dedd3bdbb",
+      "cueCount": 51
+    },
+    {
+      "lectureId": "56382993",
+      "title": "Creating Keygens using OpenClaw",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/56382993.json",
+      "sha256": "cf4f1370b4dc8d0af6c646f49f472812030d23014a77a038c13c1876a7efec36",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "56502377",
+      "title": "Intro to using codex for reverse engineering",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/56502377.json",
+      "sha256": "2cf5450c2999b3adabe1e81b3c7af18b7511bf24a1317d8f5f93ee831cf7b579",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "56505473",
+      "title": "Practical on using codex for reverse engineering - bypass Anti-Debugger",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/56505473.json",
+      "sha256": "4c546a7b02df7f28dab8f3ae1deac21fc8e233a04aca0c557f65edad7fad4613",
+      "cueCount": 168
+    },
+    {
+      "lectureId": "56588981",
+      "title": "Bypassing server activation",
+      "section": 15,
+      "status": "complete",
+      "path": "lectures/56588981.json",
+      "sha256": "c7956a87e7f62f5091137e6e2f5182a25c910564447fb35ead8045c7027fb902",
+      "cueCount": 89
+    },
+    {
+      "lectureId": "56630273",
+      "title": "Installing WinLibs",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/56630273.json",
+      "sha256": "1b3dcc64392b7af8b241d266305cb20944b8dfeca7a69134277b3f8f64a8ec93",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "56655795",
+      "title": "Testing codex new app building skills",
+      "section": 16,
+      "status": "complete",
+      "path": "lectures/56655795.json",
+      "sha256": "aab30530246567f72ba8c6169947e7379ed9c1a0e99765914dc389d9a8dee1bb",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "56578161",
+      "title": "Installing radare2",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/56578161.json",
+      "sha256": "1604101db4224f08cc532f39ce1b5d5225a2d74b1d43fdc0191b79b2ae7fde72",
+      "cueCount": 90
+    },
+    {
+      "lectureId": "56659379",
+      "title": "Using Codex with radare2 to get serial key",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/56659379.json",
+      "sha256": "25c5d187f63ebdc883fa370c298f0e6262a5229379e1e13c6dea8bba838c72bc",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "56668937",
+      "title": "Using Codex with radare2 to solve GUI crackme",
+      "section": 17,
+      "status": "complete",
+      "path": "lectures/56668937.json",
+      "sha256": "ce2c82dfcbaee9c528985dfe56be8403c7a6bc872eeee94fd24c4c99a2732a4b",
+      "cueCount": 43
+    },
+    {
+      "lectureId": "56746803",
+      "title": "Installing frida",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/56746803.json",
+      "sha256": "1d882631920c28ae4b472f536d12b4d4c1adaa2947b3324059c18d03854217d3",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "56778733",
+      "title": "Using codex with frida to solve crackme",
+      "section": 18,
+      "status": "complete",
+      "path": "lectures/56778733.json",
+      "sha256": "3852483f414a720daa2f5e181072fccf51c93dbed4ec9a4117ced77889a2ea91",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "56808797",
+      "title": "Using claude code with frida to solve GUI crackme",
+      "section": 19,
+      "status": "complete",
+      "path": "lectures/56808797.json",
+      "sha256": "707915e7577d391337962ad6591e8996c32117d41fa2aa95189f029ed9f07c48",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "56979627",
+      "title": "Resources for further studies",
+      "section": 20,
+      "status": "complete",
+      "path": "lectures/56979627.json",
+      "sha256": "17b8a532dfb5852efe6cc9c871dcf7bc98dee9d4cfb690ee9b5f2c591e7fa299",
+      "cueCount": 11
+    }
+  ]
+}

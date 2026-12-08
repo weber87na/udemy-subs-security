@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "7127083",
+      "title": "AI Reverse Engineering with OpenClaw, Codex, Claude and MCP",
+      "videos": 36,
+      "translated": 36,
+      "articles": 2,
+      "cues": 1956,
+      "durationSeconds": 16577.370000000003,
+      "pending": []
+    },
+    {
+      "courseId": "4373732",
+      "title": "Fundamentals of Building a Remote Access Tool (RAT1) in C#",
+      "videos": 34,
+      "translated": 34,
+      "articles": 0,
+      "cues": 2615,
+      "durationSeconds": 15872.799999999997,
+      "pending": []
+    },
+    {
+      "courseId": "4403229",
+      "title": "Remote Access Tool 2 (RAT2) : Desktop Capture and Keyloggers",
+      "videos": 47,
+      "translated": 47,
+      "articles": 0,
+      "cues": 3615,
+      "durationSeconds": 23506.96,
+      "pending": []
+    }
+  ],
+  "videos": 117,
+  "cues": 8186,
+  "translator": "Codex",
+  "translationApiUsed": false
+}
