@@ -1,0 +1,97 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051402",
+  "title": "002. Contexts",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "96135dff351b4f77b7fe7a0312fe937750a1bb3dd81a372f04b873b71a6e074b",
+  "cues": [
+    {
+      "start": 0.15,
+      "end": 4.63,
+      "en": "Default context, but we can also add more contexts.",
+      "zh": "這裡有 Default Context，不過也可以新增其他情境。"
+    },
+    {
+      "start": 4.98,
+      "end": 13.2,
+      "en": "Starting from a specific note, if we will like that, or we can just edit our existing one.",
+      "zh": "可以從特定節點開始建立，或是編輯現有的情境。"
+    },
+    {
+      "start": 13.86,
+      "end": 19.68,
+      "en": "As you can see, this has in scope and out of scope sections as well.",
+      "zh": "可以看到，這裡也分成範圍內和範圍外兩個部分。"
+    },
+    {
+      "start": 20.04,
+      "end": 22.53,
+      "en": "One thing is that they are named differently.",
+      "zh": "只是它們的名稱不同。"
+    },
+    {
+      "start": 23.07,
+      "end": 31.27,
+      "en": "Then we can set up some structural settings, set up which technology it can and cannot intercept.",
+      "zh": "接著可以調整結構設定，指定哪些技術可以或不可以攔截。"
+    },
+    {
+      "start": 31.86,
+      "end": 33.9,
+      "en": "Set up some authentication.",
+      "zh": "也能設定身分驗證。"
+    },
+    {
+      "start": 33.9,
+      "end": 44.55,
+      "en": "If we have that ability and we have users, of course, then we can use that authentication to create users and create first users.",
+      "zh": "如果應用程式支援身分驗證，也有使用者，就可以利用這些設定建立使用者，並設定強制使用的使用者。"
+    },
+    {
+      "start": 45.27,
+      "end": 51.69,
+      "en": "Then we have some session management as well, which we can set up with together with authorization.",
+      "zh": "此外還能設定工作階段管理，搭配授權設定使用。"
+    },
+    {
+      "start": 52.59,
+      "end": 54.92,
+      "en": "Then we have some access control rules.",
+      "zh": "然後是存取控制規則。"
+    },
+    {
+      "start": 54.93,
+      "end": 58.95,
+      "en": "We have some pages and alert filters.",
+      "zh": "還有頁面與警示篩選器。"
+    },
+    {
+      "start": 60.57,
+      "end": 62.62,
+      "en": "That's it for the context.",
+      "zh": "情境的介紹就到這裡。"
+    },
+    {
+      "start": 62.64,
+      "end": 68.94,
+      "en": "I know that was pretty quick, but there isn't much more to this pretty useful little tool.",
+      "zh": "我知道講得很快，但這個實用的小工具大致就是這些功能。"
+    },
+    {
+      "start": 69.27,
+      "end": 73.65,
+      "en": "It is just the scopes that things a lot of people think it's more.",
+      "zh": "很多人以為它還有更多用途，但它主要就是範圍設定。"
+    },
+    {
+      "start": 74.13,
+      "end": 78.3,
+      "en": "But if you're looking for your scope, this is where you're going to find it.",
+      "zh": "所以，想找測試範圍的設定，就到這裡。"
+    }
+  ]
+}

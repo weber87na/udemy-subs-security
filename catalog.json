@@ -52,6 +52,23 @@
         "sha256": "9960746d829502cab3ea978a0b8adcd6551ae941b6980e759f330f2f3fdbc0e9",
         "bytes": 253516
       }
+    },
+    {
+      "courseId": "4667504",
+      "slug": "owasp-zap-for-pentesting-and-bug-bounties-from-scratch-free",
+      "title": "ZAP For Pentesting And Bug Bounties From Scratch FREE",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 20,
+        "articles": 0,
+        "cues": 1056
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-security/releases/download/course-4667504-v1.0.0/course-4667504-zh-Hant-v1.0.0.zip",
+        "sha256": "bc0bf78e01f3c8f878c2c8edf777b97cc3b65ad63935923afdb02145a1a2d81c",
+        "bytes": 85020
+      }
     }
   ]
 }

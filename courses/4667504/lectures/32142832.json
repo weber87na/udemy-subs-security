@@ -1,0 +1,355 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32142832",
+  "title": "003. Fuzzing",
+  "section": 13,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "37f8fb4aa8b4469dca5a1ff422fbe5eb79ba20a50aef7d62109a8c46d7ebdb0b",
+  "cues": [
+    {
+      "start": 0.7,
+      "end": 6.2,
+      "en": "Besides just directory brute forcing, we can also force the normal fuzzing.",
+      "zh": "除了目錄暴力搜尋，也可以進行一般的模糊測試。"
+    },
+    {
+      "start": 6.22,
+      "end": 11.2,
+      "en": "Then of course, and this is what's known as the intruder in Burp Suite.",
+      "zh": "這就是 Burp Suite 中稱為 Intruder 的功能。"
+    },
+    {
+      "start": 11.56,
+      "end": 17.35,
+      "en": "So what we can do here, if we have a specific item that we want to highlight as a parameter we can",
+      "zh": "如果想把某個項目指定為參數，可以"
+    },
+    {
+      "start": 17.35,
+      "end": 25.6,
+      "en": "literally highlighted, add a new first location and we'll do that as well because we do have some labs available to us.",
+      "zh": "直接反白選取，再新增模糊測試位置。我們也來實際操作，因為這裡有可用的實驗室。"
+    },
+    {
+      "start": 26.02,
+      "end": 32.98,
+      "en": "While we're at topic, let's do some manual exploration of the slash labs directory.",
+      "zh": "既然談到了，就手動探索一下 /labs 目錄。"
+    },
+    {
+      "start": 32.98,
+      "end": 37.18,
+      "en": "You can open up other directories if you'd like as well, of course.",
+      "zh": "當然，你也可以開啟其他目錄。"
+    },
+    {
+      "start": 37.6,
+      "end": 41.58,
+      "en": "But right now we're going to look at the BRB Suite labs.",
+      "zh": "但目前先來看 Burp Suite 的實驗室。"
+    },
+    {
+      "start": 41.59,
+      "end": 47.59,
+      "en": "I know this is the BRB Suite Labs and this app course it doesn't get more method and this, but we do",
+      "zh": "我知道，在 ZAP 課程中使用 Burp Suite 實驗室，這實在有點好笑，不過這裡"
+    },
+    {
+      "start": 47.59,
+      "end": 56.05,
+      "en": "have intruder labs in here and we'll look at the first one because I think this is of course the most interesting one to get start with.",
+      "zh": "有 Intruder 的練習。我們先看第一個，因為我覺得很適合入門。"
+    },
+    {
+      "start": 56.05,
+      "end": 63.55,
+      "en": "As you can see, we'll open up the labs directory in here as well and then we'll open up the BRB intruder",
+      "zh": "可以看到，先開啟這裡的 labs 目錄，再開啟 Burp Intruder，"
+    },
+    {
+      "start": 63.55,
+      "end": 69.4,
+      "en": "and we have the 001 huge B Now let's make a request.",
+      "zh": "這裡有第一個 PHP 練習。現在送出一個請求。"
+    },
+    {
+      "start": 69.4,
+      "end": 70.81,
+      "en": "Request shall we.",
+      "zh": "來送出請求吧。"
+    },
+    {
+      "start": 70.81,
+      "end": 74.47,
+      "en": "So we have a password now an empty password.",
+      "zh": "這裡有密碼欄位，目前密碼是空的。"
+    },
+    {
+      "start": 74.5,
+      "end": 75.7,
+      "en": "We can try this one.",
+      "zh": "可以試試這個。"
+    },
+    {
+      "start": 75.7,
+      "end": 79.99,
+      "en": "It is the incorrect password and we have a password list right here.",
+      "zh": "密碼不正確，而這裡有一份密碼清單。"
+    },
+    {
+      "start": 80.53,
+      "end": 88.24,
+      "en": "What we're going to do is we're going to start D further from the West that we are doing.",
+      "zh": "接著從剛才送出的請求啟動 Fuzzer。"
+    },
+    {
+      "start": 88.57,
+      "end": 97.57,
+      "en": "And since it's a get request, the password parameter is in here, which we're going to mark and we're going to add that as a first location.",
+      "zh": "因為這是 GET 請求，password 參數就在這裡。將它選取，新增為模糊測試位置。"
+    },
+    {
+      "start": 97.99000000000001,
+      "end": 102.28,
+      "en": "We don't have a list of payloads yet, so we're going to add them.",
+      "zh": "目前還沒有測試載荷清單，所以要新增。"
+    },
+    {
+      "start": 102.61,
+      "end": 108.31,
+      "en": "As you can see, we can just copy and paste that list and we can also save that for later.",
+      "zh": "可以直接複製貼上這份清單，也能儲存供日後使用。"
+    },
+    {
+      "start": 108.31,
+      "end": 112.42,
+      "en": "By the way, we can add multiple lists of payloads as well.",
+      "zh": "順帶一提，也能新增多份測試載荷清單。"
+    },
+    {
+      "start": 112.75,
+      "end": 117.88,
+      "en": "But let's start with one to begin with and you can start your fuzzing.",
+      "zh": "不過先從一份開始，接著就能啟動模糊測試。"
+    },
+    {
+      "start": 118.36,
+      "end": 123.59,
+      "en": "Now, just looking at this, we can see that everything returns a 200.",
+      "zh": "光看這裡，可以看到所有回應都是 200。"
+    },
+    {
+      "start": 123.61,
+      "end": 124.3,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 124.78,
+      "end": 133.9,
+      "en": "But we do have some passwords in here which return, as you can see, instead of 630 bytes, the return",
+      "zh": "但有些密碼的回應不同，可以看到，它們不是 630 bytes，而是"
+    },
+    {
+      "start": 133.95,
+      "end": 135.94,
+      "en": "639 bytes.",
+      "zh": "639 bytes。"
+    },
+    {
+      "start": 136.32999999999998,
+      "end": 143.92000000000002,
+      "en": "So you should look at the response body, the status code, maybe even the RTT, which is the time.",
+      "zh": "所以要觀察回應本文、狀態碼，甚至 RTT，也就是往返時間。"
+    },
+    {
+      "start": 143.92000000000002,
+      "end": 145.21,
+      "en": "I think the first.",
+      "zh": "我想應該是第一個。"
+    },
+    {
+      "start": 145.21,
+      "end": 146.37,
+      "en": "But no, that's not it.",
+      "zh": "不，不是這個。"
+    },
+    {
+      "start": 146.71,
+      "end": 154.32999999999998,
+      "en": "I don't remember 100%, but it might all be a bit different and you might have to look at it.",
+      "zh": "我不完全記得了，結果也可能稍有差異，需要自己查看。"
+    },
+    {
+      "start": 154.32999999999998,
+      "end": 158.53,
+      "en": "You might have to spell out the ones that are outliers.",
+      "zh": "可能要把異常的項目篩選出來。"
+    },
+    {
+      "start": 158.53,
+      "end": 168.19,
+      "en": "As we can see right here, we have password with all capitals, so password and indeed we do have the correct password.",
+      "zh": "這裡可以看到全大寫的 PASSWORD，試試看，確實是正確密碼。"
+    },
+    {
+      "start": 168.19,
+      "end": 170.5,
+      "en": "So that's our first for the list.",
+      "zh": "這就是第一份模糊測試清單。"
+    },
+    {
+      "start": 170.62,
+      "end": 173.48,
+      "en": "The first thing attack that we can try.",
+      "zh": "也是可以嘗試的第一種模糊測試。"
+    },
+    {
+      "start": 173.48,
+      "end": 180.25,
+      "en": "But we have more of course due to that BHP, which is a number between zero and 100.",
+      "zh": "當然還有更多。第二個 PHP 練習使用的是 0 到 100 之間的數字。"
+    },
+    {
+      "start": 180.25,
+      "end": 187.69,
+      "en": "So we'll try our first number just to get some data in here and then we'll start our further again and",
+      "zh": "先試一個數字，取得一些請求資料，再次啟動 Fuzzer。"
+    },
+    {
+      "start": 187.69,
+      "end": 193.51,
+      "en": "we have our number right here, which we're going to look at as well, and we don't have that yet.",
+      "zh": "數字就在這裡，也要選取它。目前還沒有清單，"
+    },
+    {
+      "start": 193.51,
+      "end": 194.8,
+      "en": "So we'll add another.",
+      "zh": "所以再新增一份。"
+    },
+    {
+      "start": 196.09,
+      "end": 197.57,
+      "en": "Another where is it?",
+      "zh": "再新增一份，在哪裡呢？"
+    },
+    {
+      "start": 198.13,
+      "end": 206.05,
+      "en": "Number three go from 1 to 100 with an increments of one.",
+      "zh": "選擇數字，從 1 到 100，遞增幅度為 1。"
+    },
+    {
+      "start": 206.44,
+      "end": 209.14,
+      "en": "So that's what our list is going to look like.",
+      "zh": "產生的清單就會是這個樣子。"
+    },
+    {
+      "start": 209.44,
+      "end": 214.63,
+      "en": "We can save that again or just at this parameter list, start our fuzzing.",
+      "zh": "同樣可以儲存，或直接加入這份參數清單，再開始模糊測試。"
+    },
+    {
+      "start": 214.63,
+      "end": 218.89,
+      "en": "And again, we'll have to look a little bit at what's happening here.",
+      "zh": "接著還是要稍微觀察執行結果。"
+    },
+    {
+      "start": 218.89,
+      "end": 229.18,
+      "en": "We have our payloads, which some might if you can see the response for the two, four, seven on most",
+      "zh": "這裡有測試載荷，可以看到大多數回應是 247，"
+    },
+    {
+      "start": 229.18,
+      "end": 229.63,
+      "en": "of them.",
+      "zh": "多數都是這樣。"
+    },
+    {
+      "start": 229.63,
+      "end": 230.32,
+      "en": "There we go.",
+      "zh": "找到了。"
+    },
+    {
+      "start": 230.68,
+      "end": 241.63,
+      "en": "Except this 154, which has a response as a size for the response body of 265 characters bytes.",
+      "zh": "除了這筆原字幕稱為「154」的項目，回應本文大小是 265 個字元，也就是 bytes。"
+    },
+    {
+      "start": 241.69,
+      "end": 244.18,
+      "en": "So we'll try that number 45.",
+      "zh": "所以來試試數字 45。"
+    },
+    {
+      "start": 244.21,
+      "end": 244.93,
+      "en": "There we go.",
+      "zh": "成功了。"
+    },
+    {
+      "start": 245.08,
+      "end": 246.76,
+      "en": "Which are correct password.",
+      "zh": "這就是正確的密碼。"
+    },
+    {
+      "start": 247.3,
+      "end": 254.14,
+      "en": "So as you can see, we can do some fuzzing with the Burp Suite app as well.",
+      "zh": "可以看到，使用 Burp Suite……也能進行模糊測試。"
+    },
+    {
+      "start": 254.14,
+      "end": 259.26,
+      "en": "I keep getting those too mixed up, but we can do some fuzzing with that.",
+      "zh": "我一直把這兩個工具搞混，不過使用 ZAP 也能進行模糊測試。"
+    },
+    {
+      "start": 259.27,
+      "end": 261.01,
+      "en": "It's that easy.",
+      "zh": "就是這麼容易。"
+    },
+    {
+      "start": 261.01,
+      "end": 262.75,
+      "en": "It's as simple as the intruder.",
+      "zh": "跟 Intruder 一樣簡單。"
+    },
+    {
+      "start": 263.05,
+      "end": 267.82,
+      "en": "Maybe the UI is a little bit different, but it's definitely not impossible.",
+      "zh": "UI 或許有點不同，但絕對不是做不到。"
+    },
+    {
+      "start": 267.82,
+      "end": 269.26,
+      "en": "So go give it a try.",
+      "zh": "所以去試試看吧。"
+    },
+    {
+      "start": 269.26,
+      "end": 272.28,
+      "en": "An expert dot com slash labs slash burp.",
+      "zh": "講師實驗網站的 /labs/burp 路徑（原字幕網域名稱辨識不清）。"
+    },
+    {
+      "start": 272.29,
+      "end": 276.31,
+      "en": "I know not the correct name entirely, but let's get over that for a.",
+      "zh": "我知道名稱不完全正確，不過先別在意。"
+    }
+  ]
+}

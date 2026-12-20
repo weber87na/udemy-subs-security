@@ -30,10 +30,18 @@
       "cues": 3615,
       "durationSeconds": 23506.96,
       "pending": []
+    },
+    {
+      "courseId": "4667504",
+      "title": "ZAP For Pentesting And Bug Bounties From Scratch FREE",
+      "videos": 20,
+      "translated": 20,
+      "articles": 0,
+      "cues": 1056
     }
   ],
-  "videos": 117,
-  "cues": 8186,
+  "videos": 137,
+  "cues": 9242,
   "translator": "Codex",
   "translationApiUsed": false
 }

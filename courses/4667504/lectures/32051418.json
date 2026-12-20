@@ -1,0 +1,199 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051418",
+  "title": "004. Automated scanning",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "7af91daf28850530fd9bd50799ca77c0b64d58b190d3121644e6bd4bb5cfce12",
+  "cues": [
+    {
+      "start": 0.6,
+      "end": 3.74,
+      "en": "Now let's go over that automatic scanning, shall we?",
+      "zh": "現在來看看自動掃描吧。"
+    },
+    {
+      "start": 3.75,
+      "end": 14.34,
+      "en": "Because over here on the right, we have automatic scanning, which you will be greeted by as you start up a step in that automatic scanning.",
+      "zh": "右邊是自動掃描，啟動 ZAP 時就會看到這個畫面。"
+    },
+    {
+      "start": 14.34,
+      "end": 21.42,
+      "en": "I can set up your alt to attack or again selected from my site three as well if I like.",
+      "zh": "可以設定要測試的 URL，也可以從網站樹狀清單選取。"
+    },
+    {
+      "start": 21.99,
+      "end": 29.22,
+      "en": "And then I can select the option to use a traditional spider which is going to literally spider my application.",
+      "zh": "接著可選擇傳統爬蟲，讓它實際爬取應用程式。"
+    },
+    {
+      "start": 29.61,
+      "end": 32.28,
+      "en": "Any link that it sees, it's going to click on.",
+      "zh": "它會點擊所有看到的連結。"
+    },
+    {
+      "start": 32.73,
+      "end": 41.76,
+      "en": "I can use an Ajax spider with Firefox Headless or we can and we can choose any browser death and stealth",
+      "zh": "也能選擇 AJAX 爬蟲，搭配 Firefox Headless，或選擇"
+    },
+    {
+      "start": 41.76,
+      "end": 47.61,
+      "en": "in our system here we can stop or start the tests and that's about it.",
+      "zh": "系統已安裝的其他瀏覽器。這裡可以停止或開始測試，大致就是這樣。"
+    },
+    {
+      "start": 47.61,
+      "end": 55.38,
+      "en": "In here you cannot set up a lot more, but we do have a scan policy manager as well.",
+      "zh": "這個畫面能設定的選項不多，不過還有 Scan Policy Manager。"
+    },
+    {
+      "start": 56.01,
+      "end": 65.37,
+      "en": "Now when we start from there, that option is not available, but we have that option available if we",
+      "zh": "如果從這裡啟動，就不會有那個選項；但如果"
+    },
+    {
+      "start": 65.37,
+      "end": 68.28,
+      "en": "start from the attack cell.",
+      "zh": "從 Attack 選單啟動，就能使用。"
+    },
+    {
+      "start": 68.28,
+      "end": 76.71000000000001,
+      "en": "So we right click or else we attack an active scan, we can see that we have a policy in here.",
+      "zh": "在目標上按右鍵，選 Attack，再選 Active Scan，就會看到策略設定。"
+    },
+    {
+      "start": 76.71000000000001,
+      "end": 85.8,
+      "en": "No, I cannot selected because use of the policy tab to change policy in advanced mode is not available here.",
+      "zh": "不過這裡無法選取，因為進階模式下不能在此變更策略，必須使用 Policy 分頁。"
+    },
+    {
+      "start": 86.1,
+      "end": 87.9,
+      "en": "You have to use this policy tab.",
+      "zh": "要到這個 Policy 分頁設定。"
+    },
+    {
+      "start": 88.41,
+      "end": 100.25999999999999,
+      "en": "Now if I want to get them back, of course I can just disable my advanced options and they can select one of those items again for the rest here.",
+      "zh": "如果想恢復原本的選項，只要關閉進階選項，就能重新選取。至於其他設定，"
+    },
+    {
+      "start": 100.35,
+      "end": 103.95,
+      "en": "You really don't have to remember that much.",
+      "zh": "不用記住太多。"
+    },
+    {
+      "start": 104.1,
+      "end": 113.49000000000001,
+      "en": "Just remember that you can set up a context and users, if you have set them up as well and you can choose to recursively do that active scan.",
+      "zh": "只要記得可以設定情境與使用者，前提是已建立使用者；也可以選擇遞迴執行主動掃描。"
+    },
+    {
+      "start": 114.06,
+      "end": 122.37,
+      "en": "Now on the tools and funds options, you have some filters such as things that you don't want, certain stethoscopes that you might not want.",
+      "zh": "在工具與進階選項裡，還有一些篩選器，可以排除不需要的項目，例如某些狀態碼。"
+    },
+    {
+      "start": 123.39,
+      "end": 131.07,
+      "en": "You have input vectors, custom vectors where you can set your own vectors, even technologies like",
+      "zh": "還有輸入向量、自訂向量，可以設定自己的向量，甚至可以指定技術，"
+    },
+    {
+      "start": 131.07,
+      "end": 140.31,
+      "en": "we saw before and the context and the policy, the scan policy, which is how with a threshold, how",
+      "zh": "就像先前情境中的設定。接著是掃描策略，透過門檻決定"
+    },
+    {
+      "start": 140.31,
+      "end": 150.54,
+      "en": "far you want to go before alerting and a certain strength, how deep do we want to test and even indicate the quality of the test cases?",
+      "zh": "到什麼程度才發出警示，也能調整強度，決定測試深度，甚至指定測試案例的品質。"
+    },
+    {
+      "start": 150.96,
+      "end": 160.86,
+      "en": "We can set that policy per plan, bracing for information, gathering injection, miscellaneous and server security as well.",
+      "zh": "可以分別為各項規則設定策略，包括資訊蒐集、注入、其他類別與伺服器安全性。"
+    },
+    {
+      "start": 161.4,
+      "end": 168.77,
+      "en": "Now, if I want to set up one of those scan policies, I have my scan policy manager up here and top",
+      "zh": "若要建立這些掃描策略，可以使用右上方的 Scan Policy Manager，"
+    },
+    {
+      "start": 168.78,
+      "end": 176.46,
+      "en": "right or I can go to analyze and then scan policy manager and then I can add more of those scan policies",
+      "zh": "也可以到 Analyze，再選 Scan Policy Manager，然後依需要"
+    },
+    {
+      "start": 176.46,
+      "end": 181.35,
+      "en": "where I see fit like examples for cross-site scripting one.",
+      "zh": "新增策略，例如針對跨站指令碼的策略。"
+    },
+    {
+      "start": 182.19,
+      "end": 184.83,
+      "en": "So that's it for my automated attacks.",
+      "zh": "自動攻擊的介紹就到這裡。"
+    },
+    {
+      "start": 184.83,
+      "end": 187.89,
+      "en": "Afterwards, I'm going to have an attack done.",
+      "zh": "完成之後，就會有一次攻擊的結果。"
+    },
+    {
+      "start": 188.31,
+      "end": 194.97,
+      "en": "Alerts will be generated and of course it's up to me to investigate those alerts.",
+      "zh": "工具會產生警示，接著就要由我來調查這些警示。"
+    },
+    {
+      "start": 195.36,
+      "end": 199.05,
+      "en": "Feel free to do this on an expert dot com.",
+      "zh": "可以在講師提供的實驗網站上練習（此處網址在原字幕中辨識不清）。"
+    },
+    {
+      "start": 199.05,
+      "end": 210.6,
+      "en": "By the way, that is my lab server and you're throughout this course free to attack it thanks for come our expert dot com slash labs if you would like to get all of them.",
+      "zh": "那是我的實驗伺服器，在這門課期間你都可以測試它；想看全部實驗，可前往該網站的 /labs 頁面（網域辨識不清）。"
+    },
+    {
+      "start": 211.11,
+      "end": 211.95,
+      "en": "Thank you very much.",
+      "zh": "非常感謝。"
+    },
+    {
+      "start": 211.95,
+      "end": 212.91,
+      "en": "See you next.",
+      "zh": "下一堂見。"
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051394",
+  "title": "001. OWASP ZAP Intro screen",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "00caf117906fcec83bdfda9a17824e6d4c711f636a6defa743ce9703c0ed5470",
+  "cues": [
+    {
+      "start": 1.07,
+      "end": 6.02,
+      "en": "So what I'm doing right now is I'm running was Zeb in goofy mode.",
+      "zh": "我現在以圖形介面模式執行 OWASP ZAP。"
+    },
+    {
+      "start": 6.02,
+      "end": 14.39,
+      "en": "But of course I can also run it and command interface mode and that allows me to easily integrate into",
+      "zh": "當然，也能以命令列介面模式執行，方便整合到"
+    },
+    {
+      "start": 14.39,
+      "end": 23.69,
+      "en": "existing command assisted pipelines so that I can easily run automated scans completely for free.",
+      "zh": "既有的命令列流程中，完全免費執行自動化掃描。"
+    },
+    {
+      "start": 24.11,
+      "end": 25.75,
+      "en": "Why would you not do this?",
+      "zh": "何樂而不為？"
+    },
+    {
+      "start": 25.76,
+      "end": 27.65,
+      "en": "That's what I always ask myself.",
+      "zh": "我總是這樣問自己。"
+    },
+    {
+      "start": 28.34,
+      "end": 35.63,
+      "en": "So you have safe mode as you see it at the top left protected mode, standard mode and attack mode.",
+      "zh": "左上角可以看到 Safe Mode、Protected Mode、Standard Mode 和 Attack Mode。"
+    },
+    {
+      "start": 36.35,
+      "end": 40.1,
+      "en": "These are modes in which you can put that.",
+      "zh": "這些就是 ZAP 可切換的模式。"
+    },
+    {
+      "start": 40.1,
+      "end": 47.35,
+      "en": "And basically attack mode means that anything that is in scope will be attacked immediately.",
+      "zh": "基本上，Attack Mode 代表範圍內的所有內容都會立即受到測試。"
+    },
+    {
+      "start": 47.36,
+      "end": 49.49,
+      "en": "It will be automatically scanned.",
+      "zh": "也就是自動進行掃描。"
+    },
+    {
+      "start": 50.03,
+      "end": 59.02,
+      "en": "You also have standard mode and if you don't know exactly what all of these things mean anymore, that is not a huge problem.",
+      "zh": "另外還有 Standard Mode。如果不記得這些模式的確切意義，也沒關係。"
+    },
+    {
+      "start": 59.03,
+      "end": 69.2,
+      "en": "You always can open the up interface right here and if you're looking for a specific topic like the modes, you can look for them.",
+      "zh": "隨時可以從這裡開啟說明介面，搜尋特定主題，例如各種模式。"
+    },
+    {
+      "start": 70.85,
+      "end": 80.99,
+      "en": "Let's see, you kind of take it, for example, and then we can see we have the dark mode in here which",
+      "zh": "例如輸入關鍵字，就能找到這裡的 Attack Mode，"
+    },
+    {
+      "start": 80.99,
+      "end": 88.28,
+      "en": "we can click on, but wait and then we can see safe mode, no potentially dangerous operations permitted",
+      "zh": "點進去，稍等一下，就能看到 Safe Mode 不允許任何可能有危險的操作，"
+    },
+    {
+      "start": 88.28,
+      "end": 99.52000000000001,
+      "en": "such as automated scans, protected mode, only the ability to perform potentially dangerous actions, URLs that are in scope standard.",
+      "zh": "例如自動化掃描；Protected Mode 只允許對範圍內的 URL 執行可能有危險的操作。至於 Standard Mode，"
+    },
+    {
+      "start": 100.07,
+      "end": 103.94,
+      "en": "We can do anything even if you're are not in scope.",
+      "zh": "即使 URL 不在範圍內，也能執行任何操作。"
+    },
+    {
+      "start": 104.45,
+      "end": 106.43,
+      "en": "And then we have attack mode.",
+      "zh": "最後是 Attack Mode。"
+    },
+    {
+      "start": 106.91,
+      "end": 112.91,
+      "en": "As you can see, new nodes that are in scope are actively scanned as soon as they are discovered.",
+      "zh": "如你所見，範圍內的新節點一經發現，就會立即接受主動掃描。"
+    },
+    {
+      "start": 113.03,
+      "end": 120.95,
+      "en": "So we have those possibilities in what we mean by dangerous operations spidering, active scanning,",
+      "zh": "這些就是可用的模式。所謂有危險的操作，包括爬蟲探索、主動掃描、"
+    },
+    {
+      "start": 120.95,
+      "end": 127.85,
+      "en": "fuzzing for processing, breaking intercept and resending requests.",
+      "zh": "模糊測試、目錄暴力搜尋、中斷攔截，以及重新傳送請求。"
+    },
+    {
+      "start": 128.3,
+      "end": 137.32999999999998,
+      "en": "So if we want to intercept requests, if we want to break, that is what there's a green little button",
+      "zh": "如果想攔截請求、設定中斷，這個綠色小按鈕"
+    },
+    {
+      "start": 137.32999999999998,
+      "end": 138.57,
+      "en": "here is for.",
+      "zh": "就是用來做這件事的。"
+    },
+    {
+      "start": 138.59,
+      "end": 142.4,
+      "en": "You can set breaks and order requests and responses.",
+      "zh": "可以設定對所有請求與回應進行中斷。"
+    },
+    {
+      "start": 143.12,
+      "end": 152.48,
+      "en": "Now, if I put things into safe mode, as you can see right now, I have safe mode and I will add some things later on.",
+      "zh": "現在把它切換到 Safe Mode。如你所見，目前是安全模式，稍後我會加入一些內容。"
+    },
+    {
+      "start": 152.48,
+      "end": 157.57999999999998,
+      "en": "And then we will turn to this and you'll see that in safe mode.",
+      "zh": "到時回來看，你就會發現在 Safe Mode 下，"
+    },
+    {
+      "start": 157.57999999999998,
+      "end": 161.57,
+      "en": "I won't be able to do things like actively scan lose here or else.",
+      "zh": "無法對這些 URL 執行主動掃描等操作。"
+    },
+    {
+      "start": 162.5,
+      "end": 166.64,
+      "en": "So that is it for the concept mode.",
+      "zh": "以上就是模式的概念。"
+    },
+    {
+      "start": 166.64,
+      "end": 176.3,
+      "en": "And then on the welcome screen you can see that you have contexts, you have your sites and then you have your automated scans and manual exploration.",
+      "zh": "歡迎畫面上有情境、網站、自動化掃描，以及手動探索。"
+    },
+    {
+      "start": 176.78,
+      "end": 182.15,
+      "en": "Learn more and some more information about this at the moment of recording.",
+      "zh": "還有 Learn More，以及錄製當下顯示的一些資訊。"
+    },
+    {
+      "start": 182.93,
+      "end": 185.51,
+      "en": "Of course, that's going to be replaced by news.",
+      "zh": "當然，這些資訊之後會換成新的消息。"
+    },
+    {
+      "start": 185.51,
+      "end": 187.85,
+      "en": "And at the bottom, you have some history.",
+      "zh": "底下則有歷程記錄。"
+    },
+    {
+      "start": 187.97,
+      "end": 193.4,
+      "en": "This search, as you can see, you can search everything in the alert and the output.",
+      "zh": "也有搜尋功能，可以搜尋所有內容，還有警示和輸出。"
+    },
+    {
+      "start": 194,
+      "end": 197.1,
+      "en": "Now at the top, you can set a new project.",
+      "zh": "上方可以建立新專案。"
+    },
+    {
+      "start": 197.12,
+      "end": 200.32999999999998,
+      "en": "You can open an existing project if you like.",
+      "zh": "也能開啟既有專案。"
+    },
+    {
+      "start": 200.78,
+      "end": 202.79,
+      "en": "Then you can save your project.",
+      "zh": "接著可以儲存專案。"
+    },
+    {
+      "start": 202.88,
+      "end": 210.5,
+      "en": "You can persist your session, as they call it, because that consists when you start it up on a server",
+      "zh": "這裡稱為將工作階段持久保存，因為程式啟動後會使用伺服器"
+    },
+    {
+      "start": 210.5,
+      "end": 217.82,
+      "en": "and a database and all these actions are stored in the database, and you have to save that specific session.",
+      "zh": "與資料庫，所有操作都儲存在資料庫裡，因此需要保存指定的工作階段。"
+    },
+    {
+      "start": 218.27,
+      "end": 226.64,
+      "en": "You can create snapshot snapshots of your session and you can set some properties of the session as well.",
+      "zh": "可以為工作階段建立快照，也能設定工作階段的屬性。"
+    },
+    {
+      "start": 227.15,
+      "end": 233.69,
+      "en": "Then of course, we have options in which we can configure things like concurrency as well.",
+      "zh": "當然，Options 裡也能設定並行處理等選項。"
+    },
+    {
+      "start": 234.56,
+      "end": 244.58,
+      "en": "Now we also have some era UI options like dynamically switch scheme and the new place which can look and feel which will change the look of my app.",
+      "zh": "另外有一些介面選項，例如動態切換配色與外觀設定，可以改變應用程式的樣貌。"
+    },
+    {
+      "start": 244.97,
+      "end": 250.76,
+      "en": "Then I can show all two apps or only the ones that things are relevant at the moment.",
+      "zh": "可以顯示所有分頁，也能只顯示目前相關的分頁。"
+    },
+    {
+      "start": 251.21,
+      "end": 260.3,
+      "en": "I can also show you tap icons and show the names to make it a little bit less cluttered if I know what I'm talking about anyway.",
+      "zh": "也能顯示分頁圖示與名稱；熟悉操作之後，可以調整這些選項，讓畫面更簡潔。"
+    },
+    {
+      "start": 260.81,
+      "end": 266.72,
+      "en": "And then you can see that they can play around with the layout of the windows a little bit as well.",
+      "zh": "還能調整各個視窗的配置。"
+    },
+    {
+      "start": 267.08,
+      "end": 273.05,
+      "en": "And this specific window, it talks about the layout of the top right window.",
+      "zh": "這個選項控制的，是右上方視窗的配置。"
+    },
+    {
+      "start": 274.28,
+      "end": 278.93,
+      "en": "So we also have and then managers, we can check for updates.",
+      "zh": "另外有附加元件管理員，可以檢查更新。"
+    },
+    {
+      "start": 279.05,
+      "end": 286.61,
+      "en": "We can show this new field, then the breaking, as we said before, before resuming on the next step",
+      "zh": "也能顯示這個欄位。接著是先前提過的中斷功能，包括繼續下一步，"
+    },
+    {
+      "start": 286.85,
+      "end": 294.28,
+      "en": "and just resuming bidding in the requests and responses and the rewards, throwing that way, adding",
+      "zh": "以及恢復執行、攔截請求與回應，或直接丟棄它們。"
+    },
+    {
+      "start": 294.35,
+      "end": 304.37,
+      "en": "custom HDD breakpoints, which we can also choose to not intercept the full traffic, but only parts of it with the custom breakpoints.",
+      "zh": "還能新增自訂 HTTP 中斷點，不必攔截所有流量，只攔截符合自訂中斷點的部分。"
+    },
+    {
+      "start": 304.82,
+      "end": 312.35,
+      "en": "And we have a scan policy manager which will get into later first user mode, which is disabled since",
+      "zh": "另外有掃描政策管理員，稍後會介紹。強制使用者模式目前停用，"
+    },
+    {
+      "start": 312.35,
+      "end": 317.66,
+      "en": "we don't have any first users and then we can record assist scripts.",
+      "zh": "因為還沒有設定強制使用者。另外還能錄製 Zest 指令碼。"
+    },
+    {
+      "start": 317.78,
+      "end": 325.25,
+      "en": "Look at that user guide that we were talking about, disabling the SEP hook, which we'll get more later as well.",
+      "zh": "還能開啟剛才提到的使用者指南，或停用 ZAP HUD，之後也會詳細介紹。"
+    },
+    {
+      "start": 325.73,
+      "end": 333.02,
+      "en": "Open up the browser that we've configured and we can generate the reports as well, which are very useful of course.",
+      "zh": "可以開啟已設定的瀏覽器，也能產生報告，當然很實用。"
+    },
+    {
+      "start": 333.62,
+      "end": 336.83,
+      "en": "So why would you use Zap over burp suite?",
+      "zh": "你可能會想，為什麼要選 ZAP，而不是 Burp Suite？"
+    },
+    {
+      "start": 336.83,
+      "end": 337.88,
+      "en": "You might be wondering.",
+      "zh": "這確實是個問題。"
+    },
+    {
+      "start": 337.88,
+      "end": 341.78,
+      "en": "All of this is free in burp suite.",
+      "zh": "這些功能在 ZAP 都是免費的；但在 Burp Suite，"
+    },
+    {
+      "start": 341.78,
+      "end": 346.88,
+      "en": "You don't even have the option to save your project if it's the free version.",
+      "zh": "如果使用免費版，甚至沒有儲存專案的選項。"
+    },
+    {
+      "start": 346.88,
+      "end": 353.42,
+      "en": "And that's kind of terrible for me because I have to be able to save my project to work efficiently.",
+      "zh": "這對我來說很糟，因為能儲存專案，我才能有效率地工作。"
+    },
+    {
+      "start": 354.37,
+      "end": 355,
+      "en": "Now.",
+      "zh": "好了。"
+    },
+    {
+      "start": 355.42,
+      "end": 359.04,
+      "en": "That's it for the glory of Zap.",
+      "zh": "以上就是 ZAP 圖形介面的介紹。"
+    },
+    {
+      "start": 359.09000000000003,
+      "end": 362.59,
+      "en": "We'll get more into some of these details that we looked at.",
+      "zh": "剛才看過的部分功能，之後會再深入說明。"
+    },
+    {
+      "start": 363.13,
+      "end": 366.07,
+      "en": "And we'll start off with the context.",
+      "zh": "接下來先從情境開始。"
+    }
+  ]
+}

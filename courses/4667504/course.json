@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:4667504:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "4667504",
+    "slug": "owasp-zap-for-pentesting-and-bug-bounties-from-scratch-free",
+    "title": "ZAP For Pentesting And Bug Bounties From Scratch FREE",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 20,
+    "articles": 0,
+    "cues": 1056
+  },
+  "lectures": [
+    {
+      "lectureId": "32051386",
+      "title": "Introduction",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/32051386.json",
+      "sha256": "851360957595fd3d5a72604c8e5dffb0c1128dc17325f13fce2fb9882c47da2b",
+      "cueCount": 34
+    },
+    {
+      "lectureId": "32051394",
+      "title": "001. OWASP ZAP Intro screen",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/32051394.json",
+      "sha256": "f56f0ef17b3fb62f31ea84dd66b067b5cc83a5bff8dd56b67487f20bd4341637",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "32051402",
+      "title": "002. Contexts",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/32051402.json",
+      "sha256": "cd5b2c1b1c94ecc14d9f42e5f9f64f40dffc8d468eea27ce7d7806e027fc064e",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "32051406",
+      "title": "003. Site Tree",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/32051406.json",
+      "sha256": "71d2c5303a1b29b2b62e2961134cc8fc121aa7c784a7792ee778c9534b2bee7f",
+      "cueCount": 15
+    },
+    {
+      "lectureId": "32051418",
+      "title": "004. Automated scanning",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/32051418.json",
+      "sha256": "e00ce02851f8467b864ec1c5391a14b53230196add128b8d49fda0591afff93f",
+      "cueCount": 31
+    },
+    {
+      "lectureId": "32051428",
+      "title": "005. Fuzzing",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/32051428.json",
+      "sha256": "e7be8b4805653e909f31e93670ebb9ae9b7ffdbbc0ff992411f222c5edae0c6c",
+      "cueCount": 22
+    },
+    {
+      "lectureId": "32051430",
+      "title": "006. Directory brute forcing",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/32051430.json",
+      "sha256": "66e215f402a1052c81a3b1c79c2a043a4503d1cdb0046f01438063d2efcec1a9",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "32051440",
+      "title": "007. Interruptor",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/32051440.json",
+      "sha256": "62c87e64fc60cfaf636d13a0d88c7206a9c7c7373d0c3444b9f0e7d0791e70fa",
+      "cueCount": 7
+    },
+    {
+      "lectureId": "32051448",
+      "title": "008. Add-ons",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/32051448.json",
+      "sha256": "fe52495a1078c2c8163622d85a8bd33466b238d079d18bef7ab5bf4ae805b549",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "32051454",
+      "title": "009. Manual browsing",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/32051454.json",
+      "sha256": "46d7846ad800b8209fb40e91774942063a2304a920a2cc7a2dd7a61557a98b20",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "34217500",
+      "title": "ZAP BAC With Access control",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/34217500.json",
+      "sha256": "f63b996b33706dd21c63ce29baaa3b3c25399a511bde7c0019510bf5e824dd78",
+      "cueCount": 209
+    },
+    {
+      "lectureId": "32051464",
+      "title": "010. A simulated pentest",
+      "section": 12,
+      "status": "complete",
+      "path": "lectures/32051464.json",
+      "sha256": "8b29ddc64ab99ea76815f5034d38ee92c4f465d97f7c390ee474b996b446579e",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "32142824",
+      "title": "000 - Intro",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/32142824.json",
+      "sha256": "6037fbc2a430bbcee765db109a9c3cbf08f7858225f2fa31825d31fd53838367",
+      "cueCount": 6
+    },
+    {
+      "lectureId": "32142828",
+      "title": "001. Automatic scanning",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/32142828.json",
+      "sha256": "10f085f19ad4f0bdc8af96cda844670eea23a8f257c2bdf63df2d2653c6ee1a2",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "32142830",
+      "title": "002. Directory brute forcing",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/32142830.json",
+      "sha256": "45be6d31d4edc1c4f158dd9726f4da03eae554d0aadf8d638414f6c3bfc793c3",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "32142832",
+      "title": "003. Fuzzing",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/32142832.json",
+      "sha256": "10db925f4d102c25e84719779a2498ec55f042a1107c982f9d8ec19c8b722f6a",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "32142834",
+      "title": "004. Broken Access Control",
+      "section": 13,
+      "status": "complete",
+      "path": "lectures/32142834.json",
+      "sha256": "0fbe1daea25c8e5577d6facbc50318c7148faee247cc8516fcd60ccd3f69e6e4",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "32051840",
+      "title": "5 ways ZAP is better then Burp Suite",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/32051840.json",
+      "sha256": "d85f4596bf8a8ced9154430626542b19ae0d00bc584743f96473332d1d46fe82",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "32051846",
+      "title": "OWASP Zap Is Awesome_ First Impressions (1)",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/32051846.json",
+      "sha256": "333fa45615fd10de8d05386ee7a1da11be73643bad3e35fecc03ef56871ae0ac",
+      "cueCount": 194
+    },
+    {
+      "lectureId": "32051854",
+      "title": "The advantages of OWASP Foundation ZAP",
+      "section": 14,
+      "status": "complete",
+      "path": "lectures/32051854.json",
+      "sha256": "1d7ae9e618dc45fce3ec2d5bf03f41771bde129ec1a024a3c0a1fc5fa7281059",
+      "cueCount": 199
+    }
+  ]
+}

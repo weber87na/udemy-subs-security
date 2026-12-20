@@ -1,0 +1,151 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051464",
+  "title": "010. A simulated pentest",
+  "section": 12,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "21746e36b792ae773f4637e5e0a4dfc3f9572ab45f48cda1c08bdcbfed4a4911",
+  "cues": [
+    {
+      "start": 0.89,
+      "end": 1.4,
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "start": 1.4,
+      "end": 5.51,
+      "en": "So let's talk about this small band test according to their guide.",
+      "zh": "依照官方指南，來談談這個簡單的模擬滲透測試。"
+    },
+    {
+      "start": 5.63,
+      "end": 8.18,
+      "en": "And he recommends starting with exploration.",
+      "zh": "指南建議先從探索開始。"
+    },
+    {
+      "start": 8.54,
+      "end": 13.72,
+      "en": "Of course, we have to set up our scope properly and explore a little bit.",
+      "zh": "當然，必須正確設定範圍，並先稍微探索。"
+    },
+    {
+      "start": 14.03,
+      "end": 24.2,
+      "en": "Then we can spider our target so we can right click to expand our target and we can go and see which URLs are available.",
+      "zh": "接著可以用爬蟲探索目標，按右鍵展開目標，查看有哪些 URL。"
+    },
+    {
+      "start": 24.8,
+      "end": 31.01,
+      "en": "After that, we can go to Forest, browse for some directories if we like.",
+      "zh": "之後若有需要，可以用 Forced Browse 搜尋目錄。"
+    },
+    {
+      "start": 31.82,
+      "end": 40.81,
+      "en": "Now when we have each year, when we have a forest browsing operation going on, then we have the directory",
+      "zh": "當目錄強制瀏覽開始執行，"
+    },
+    {
+      "start": 40.94,
+      "end": 44.21,
+      "en": "as well giving us even more at the surface.",
+      "zh": "就能發現更多目錄，也就增加了可測試的攻擊面。"
+    },
+    {
+      "start": 44.51,
+      "end": 48.29,
+      "en": "Then it really becomes time for an automated scan.",
+      "zh": "再來就可以進行自動掃描。"
+    },
+    {
+      "start": 48.74,
+      "end": 51.77,
+      "en": "Now the automated scan really useful.",
+      "zh": "自動掃描確實很實用。"
+    },
+    {
+      "start": 51.78,
+      "end": 61.31,
+      "en": "You can set up your profiles as early as you want to remember in your scan profiles, in your scan policy manager right here.",
+      "zh": "設定檔可以盡早準備好，記得就在這裡的 Scan Policy Manager 中設定掃描策略。"
+    },
+    {
+      "start": 61.97,
+      "end": 69.33,
+      "en": "And then not to forget, you can even right click and you can attack or to scan your host.",
+      "zh": "別忘了，還能按右鍵，選 Attack，掃描你的主機。"
+    },
+    {
+      "start": 69.35,
+      "end": 78.17,
+      "en": "There is also a possibility that you can take that information and you can go look for exploits for that specific version.",
+      "zh": "也可以利用這些資訊，尋找針對該特定版本的漏洞利用方式。"
+    },
+    {
+      "start": 78.53,
+      "end": 83.03,
+      "en": "And then as to last, you can also do your manual testing.",
+      "zh": "最後，也能進行手動測試。"
+    },
+    {
+      "start": 83.39,
+      "end": 86.72,
+      "en": "Last but not least, very, very important.",
+      "zh": "最後這點同樣非常、非常重要。"
+    },
+    {
+      "start": 87.26,
+      "end": 93.44,
+      "en": "Be mindful of the work lists that you use while you do it, and also be mindful that these are just",
+      "zh": "注意使用的字典檔，也要記得，以上只是"
+    },
+    {
+      "start": 93.44,
+      "end": 103.37,
+      "en": "a few steps, very, very oversimplified of what you have to do for a test, but it should give you an idea and a good starting ground.",
+      "zh": "極度簡化的幾個測試步驟，但應該能提供一些概念，作為不錯的起點。"
+    },
+    {
+      "start": 103.85,
+      "end": 104.87,
+      "en": "Thank you very much.",
+      "zh": "非常感謝。"
+    },
+    {
+      "start": 105.14,
+      "end": 107.15,
+      "en": "My name has been Wesley Days.",
+      "zh": "我是 Wesley Thijs。"
+    },
+    {
+      "start": 107.47,
+      "end": 113.96000000000001,
+      "en": "It's been a pleasure teaching you and I will see you in one of my next courses on my social media on",
+      "zh": "很高興能教大家，也希望在下一門課或社群媒體上"
+    },
+    {
+      "start": 113.96000000000001,
+      "end": 121.31,
+      "en": "Twitter as the success read on YouTube, as the exercises read or are new to me as Wesley pays, he",
+      "zh": "再見到大家。這裡介紹了 Twitter、YouTube 與 Udemy 帳號（原字幕的帳號名稱辨識不清）。"
+    },
+    {
+      "start": 121.31,
+      "end": 130.61,
+      "en": "can go to expert and dot com for my labs and you can go to the SS red dot com for my courses by amazing",
+      "zh": "想做實驗，可以到我的實驗網站；其他課程則在另一個網站（原字幕網域辨識不清）。各位厲害的"
+    },
+    {
+      "start": 130.61,
+      "end": 131.13,
+      "en": "actors.",
+      "zh": "駭客，再見。"
+    }
+  ]
+}

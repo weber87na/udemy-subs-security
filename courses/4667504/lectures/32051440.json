@@ -1,0 +1,55 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051440",
+  "title": "007. Interruptor",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6d0701d045b8f40e6920bec7114025d3a8f7c042b34812fcd693b3db359129a1",
+  "cues": [
+    {
+      "start": 1.4,
+      "end": 6.83,
+      "en": "No, but to interrupt to be very brief, of course, because we've already seen this before.",
+      "zh": "攔截功能會很快帶過，因為之前已經看過。"
+    },
+    {
+      "start": 6.83,
+      "end": 10.76,
+      "en": "We can interrupt requests, we can break on requests.",
+      "zh": "可以攔截請求，讓請求停在中斷點。"
+    },
+    {
+      "start": 10.76,
+      "end": 14.27,
+      "en": "So that is the interrupted that we know beforehand.",
+      "zh": "這就是先前介紹的攔截功能。"
+    },
+    {
+      "start": 14.27,
+      "end": 21.32,
+      "en": "We can make some changes sent requests onwards and then we can play a little bit with it where we can",
+      "zh": "可以修改內容，再把請求往下送，並使用這些控制項，"
+    },
+    {
+      "start": 21.32,
+      "end": 27.86,
+      "en": "submit the step to the next request or response and then we can submit and continue to break point as",
+      "zh": "逐步移到下一個請求或回應，或送出後繼續執行到中斷點。"
+    },
+    {
+      "start": 27.86,
+      "end": 35.96,
+      "en": "well bind requests and so we can add custom HTP breakpoints in here as well.",
+      "zh": "也能針對請求加入自訂的 HTTP 中斷點。"
+    },
+    {
+      "start": 36.32,
+      "end": 47.48,
+      "en": "So that means when I your realm matches one of these items, for example, then it will manually take as well and it will not break every single one of them.",
+      "zh": "例如 URL 符合其中某個條件時才中斷，就不會每個請求都停下來。"
+    }
+  ]
+}

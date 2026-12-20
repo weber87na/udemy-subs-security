@@ -1,0 +1,79 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32142830",
+  "title": "002. Directory brute forcing",
+  "section": 13,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b74d34f9ae58caf628e9e35502f562f385b0c412437f37e4890027426d211938",
+  "cues": [
+    {
+      "start": 0.6,
+      "end": 4.45,
+      "en": "All right, so let's do some directory content discovery, shall we?",
+      "zh": "好，來做一些目錄內容探索吧。"
+    },
+    {
+      "start": 4.47,
+      "end": 7.41,
+      "en": "So we know Hex is in context right now.",
+      "zh": "我們知道，實驗網站目前已加入情境。"
+    },
+    {
+      "start": 7.8,
+      "end": 14.12,
+      "en": "I can right click it and I can attack it and then I can do a forced browse site.",
+      "zh": "按右鍵，選 Attack，再選 Forced Browse Site。"
+    },
+    {
+      "start": 14.13,
+      "end": 17.16,
+      "en": "So what this is going to do is it can do content discovery.",
+      "zh": "這樣就會開始探索內容。"
+    },
+    {
+      "start": 17.43,
+      "end": 24.81,
+      "en": "I can select one of the lists that I have in here and select Drew Rectory List 2.3 lowercase medium.",
+      "zh": "可以選擇這裡的一份清單，我選 directory-list-2.3-lowercase-medium。"
+    },
+    {
+      "start": 25.35,
+      "end": 34.41,
+      "en": "You can try to make some changes there if if it is sensitive, which should use the upper or lower cases or not.",
+      "zh": "也可以調整大小寫設定，決定是否區分大小寫。"
+    },
+    {
+      "start": 34.41,
+      "end": 35.37,
+      "en": "And how long?",
+      "zh": "還有執行時間，"
+    },
+    {
+      "start": 35.37,
+      "end": 43.5,
+      "en": "Of course, because as you can see, of course, if you use the medium list, it's going to take a lot longer than if you use the small list.",
+      "zh": "因為你可以看到，使用 medium 清單，當然會比 small 清單花更久。"
+    },
+    {
+      "start": 43.56,
+      "end": 53.52,
+      "en": "You can start as and you can do the same on hex dot com and you can see what directories you can find that you weren't able to find with just crawling.",
+      "zh": "可以開始執行，也能在講師的實驗網站上照做，看看能找到哪些單靠爬蟲找不到的目錄（原字幕網域辨識不清）。"
+    },
+    {
+      "start": 54.06,
+      "end": 55.11,
+      "en": "Good luck, my friends.",
+      "zh": "各位朋友，祝好運。"
+    },
+    {
+      "start": 55.23,
+      "end": 56.04,
+      "en": "See you later.",
+      "zh": "待會見。"
+    }
+  ]
+}

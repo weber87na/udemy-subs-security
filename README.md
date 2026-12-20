@@ -9,6 +9,7 @@
 | [AI Reverse Engineering with OpenClaw, Codex, Claude and MCP](courses/7127083/) | 36 | 1956 | [字幕包](https://github.com/weber87na/udemy-subs-security/releases/download/course-7127083-v1.0.0/course-7127083-zh-Hant-v1.0.0.zip) |
 | [Fundamentals of Building a Remote Access Tool (RAT1) in C#](courses/4373732/) | 34 | 2615 | [字幕包](https://github.com/weber87na/udemy-subs-security/releases/download/course-4373732-v1.0.0/course-4373732-zh-Hant-v1.0.0.zip) |
 | [Remote Access Tool 2 (RAT2) : Desktop Capture and Keyloggers](courses/4403229/) | 47 | 3615 | [字幕包](https://github.com/weber87na/udemy-subs-security/releases/download/course-4403229-v1.0.0/course-4403229-zh-Hant-v1.0.0.zip) |
+| [ZAP For Pentesting And Bug Bounties From Scratch FREE](courses/4667504/) | 20 | 1056 | [字幕包](https://github.com/weber87na/udemy-subs-security/releases/download/course-4667504-v1.0.0/course-4667504-zh-Hant-v1.0.0.zip) |
 
 來源JSON位於courses/<courseId>/lectures，course.json記錄各檔SHA256與全課完整性。ZIP是Releases資產，不納入Git。
 

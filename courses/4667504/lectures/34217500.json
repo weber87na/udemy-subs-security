@@ -1,0 +1,1267 @@
+{
+  "courseId": "4667504",
+  "lectureId": "34217500",
+  "title": "ZAP BAC With Access control",
+  "section": 11,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d8c78c18282efa97a428fcefc876df94083a2b64b1ed7312581fba68759e3950",
+  "cues": [
+    {
+      "start": 0.6,
+      "end": 1.14,
+      "en": "Oh, right.",
+      "zh": "好。"
+    },
+    {
+      "start": 1.14,
+      "end": 3.06,
+      "en": "My friends, I hope you're doing well.",
+      "zh": "朋友們，希望大家都過得好。"
+    },
+    {
+      "start": 3.06,
+      "end": 5.43,
+      "en": "Amazing hackers if you're watching this on YouTube.",
+      "zh": "各位厲害的駭客，如果你正在 YouTube 看這段影片，"
+    },
+    {
+      "start": 5.46,
+      "end": 6.84,
+      "en": "Welcome back to the channel.",
+      "zh": "歡迎回到頻道。"
+    },
+    {
+      "start": 6.9,
+      "end": 10.68,
+      "en": "If you're watching this today, of course, the real pain is about to begin.",
+      "zh": "如果你是在這門課裡觀看，真正辛苦的部分現在才要開始。"
+    },
+    {
+      "start": 10.68,
+      "end": 18.48,
+      "en": "I hope you've been paying attention because, my friends, we're going to get down in the mud with this one.",
+      "zh": "希望你一直有專心聽，因為朋友們，這次我們要深入實作了。"
+    },
+    {
+      "start": 18.48,
+      "end": 28.27,
+      "en": "Now, it's really important that you know what access control is all about and how you properly test for it, because you're going to be defining the rules now.",
+      "zh": "你一定要了解存取控制，以及如何正確測試，因為現在要由你來定義規則。"
+    },
+    {
+      "start": 28.73,
+      "end": 36.18,
+      "en": "Used to have burp suite, which defined the use rules for you sort of in a way, if you think about it.",
+      "zh": "以前我們用 Burp Suite，換個角度想，它算是替你定義了使用規則。"
+    },
+    {
+      "start": 36.18,
+      "end": 42.77,
+      "en": "We just touched on authorized authorize semi automatically can test things for you.",
+      "zh": "我們也剛介紹過 Autorize，它能以半自動方式替你測試。"
+    },
+    {
+      "start": 42.78,
+      "end": 51.69,
+      "en": "Well we have zap a zap can automatically test them for you but you're going to have to define them yourself from the start.",
+      "zh": "現在換成 ZAP，它可以自動測試，但你必須從頭自行定義規則。"
+    },
+    {
+      "start": 51.69,
+      "end": 53.73,
+      "en": "So let's get to it, shall we?",
+      "zh": "那就開始吧。"
+    },
+    {
+      "start": 53.73,
+      "end": 56.22,
+      "en": "First of all, you all know about contexts.",
+      "zh": "首先，大家都知道情境是什麼。"
+    },
+    {
+      "start": 56.25,
+      "end": 61.75,
+      "en": "Not going to go too deep into it, but this is where you define things like your scope and such.",
+      "zh": "這裡不會深入說明，但範圍等設定就是在這裡定義的。"
+    },
+    {
+      "start": 61.77,
+      "end": 67.71,
+      "en": "Now, let's say that I'm hacking on a specific website and I take that website into context.",
+      "zh": "假設我正在測試某個網站，並把它納入情境。"
+    },
+    {
+      "start": 67.71,
+      "end": 70.74,
+      "en": "I'm going to start a completely new context.",
+      "zh": "我要建立一個全新的情境。"
+    },
+    {
+      "start": 70.98,
+      "end": 74.25,
+      "en": "So there we go, Completely new context.",
+      "zh": "好了，全新的情境。"
+    },
+    {
+      "start": 74.25,
+      "end": 78.09,
+      "en": "We have one already, apparently for this specific one.",
+      "zh": "看來這個網站已經有一個了。"
+    },
+    {
+      "start": 78.09,
+      "end": 81.99,
+      "en": "So let's remove that one so we can at least there we go.",
+      "zh": "先把它移除，這樣至少……好了。"
+    },
+    {
+      "start": 82.02,
+      "end": 84.3,
+      "en": "Oh, no, that's not what I need to do.",
+      "zh": "喔，不對，我不是要做這個。"
+    },
+    {
+      "start": 84.3,
+      "end": 84.99,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 84.99,
+      "end": 86.91,
+      "en": "So let's name this one test.",
+      "zh": "把這個命名為 test。"
+    },
+    {
+      "start": 87.48,
+      "end": 88.17,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 88.17,
+      "end": 92.34,
+      "en": "And then we can probably hopefully include a new context that arrives.",
+      "zh": "接著應該就能加入新的情境了。"
+    },
+    {
+      "start": 92.34,
+      "end": 93.72,
+      "en": "We'll just start from the beginning.",
+      "zh": "我們乾脆從頭開始。"
+    },
+    {
+      "start": 93.72,
+      "end": 94.22999999999999,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 94.22999999999999,
+      "end": 96.15,
+      "en": "We have a fully new, fresh context.",
+      "zh": "現在有一個完全乾淨的新情境。"
+    },
+    {
+      "start": 96.15,
+      "end": 97.74000000000001,
+      "en": "No users enabled nothing.",
+      "zh": "沒有啟用任何使用者，什麼都還沒有。"
+    },
+    {
+      "start": 98.03999999999999,
+      "end": 100.44,
+      "en": "First of all, let's get started.",
+      "zh": "首先，開始設定。"
+    },
+    {
+      "start": 100.5,
+      "end": 101.31,
+      "en": "Top to bottom.",
+      "zh": "從上到下。"
+    },
+    {
+      "start": 101.31,
+      "end": 105.39,
+      "en": "Always do top to bottom, set this up properly.",
+      "zh": "務必從上到下，正確設定。"
+    },
+    {
+      "start": 105.39,
+      "end": 110.00999999999999,
+      "en": "But then we're going to talk about the access control module.",
+      "zh": "接著才來談存取控制模組。"
+    },
+    {
+      "start": 110.00999999999999,
+      "end": 112.44,
+      "en": "Now, how do you test for access control?",
+      "zh": "要怎麼測試存取控制？"
+    },
+    {
+      "start": 112.74000000000001,
+      "end": 117.45,
+      "en": "Access control is fully dependent on your context here.",
+      "zh": "存取控制完全取決於這裡的情境。"
+    },
+    {
+      "start": 117.45,
+      "end": 123.54,
+      "en": "Remember this well, fully dependent on your context.",
+      "zh": "請牢記，完全取決於你的情境。"
+    },
+    {
+      "start": 123.66,
+      "end": 133.92,
+      "en": "So that means that you can make one context that is specifically designed to only test for one type of broken access control like either, for example.",
+      "zh": "也就是說，你可以建立一個情境，專門測試某一類存取控制失效，例如其中一種類型。"
+    },
+    {
+      "start": 134.37,
+      "end": 136.41,
+      "en": "That's one context that you can make.",
+      "zh": "這就是你可以建立的一種情境。"
+    },
+    {
+      "start": 136.44,
+      "end": 146.22,
+      "en": "You can make another context for your broken access control with a specific user, or you can test broken access control with all users in one go.",
+      "zh": "也可以建立另一個情境，針對特定使用者測試存取控制失效，或一次測試所有使用者。"
+    },
+    {
+      "start": 146.22,
+      "end": 149.64,
+      "en": "That's fully up to you, but always do it top to bottom.",
+      "zh": "完全由你決定，但一定要從上到下設定。"
+    },
+    {
+      "start": 149.64,
+      "end": 153.72,
+      "en": "Now let's first get into that access control thing that I was talking about.",
+      "zh": "先來看看剛才提到的存取控制。"
+    },
+    {
+      "start": 153.72,
+      "end": 155.52,
+      "en": "How do you get access control?",
+      "zh": "如何取得存取控制功能？"
+    },
+    {
+      "start": 155.52,
+      "end": 160.02,
+      "en": "Because in standard USB installations, you're not going to be seeing this.",
+      "zh": "因為標準的 ZAP 安裝中，看不到這項功能。"
+    },
+    {
+      "start": 160.02,
+      "end": 168.84,
+      "en": "That is because you have to click that manage add on thing here, go to the marketplace and then if you sort by name, you can see access control.",
+      "zh": "要先按這裡的管理附加元件，進入 Marketplace，再依名稱排序，就能看到 Access Control。"
+    },
+    {
+      "start": 168.84,
+      "end": 171.99,
+      "en": "I don't see it anymore because I have it in my installed ones.",
+      "zh": "我這裡看不到，因為它已經在已安裝清單中了。"
+    },
+    {
+      "start": 171.99,
+      "end": 181.65,
+      "en": "Of course, now when I have that plug in, I can start setting up things way before that plug in, but when I have to plug in, real fun begins.",
+      "zh": "當然，有沒有安裝外掛，都能先進行前面的設定；但裝好後，真正精彩的部分才開始。"
+    },
+    {
+      "start": 181.65,
+      "end": 191.73,
+      "en": "Because now as we go from top to bottom, exclude in context, exclude, okay, we go through it, the structure, the technology, then we talk about authentication.",
+      "zh": "接著從上到下處理：納入情境、排除範圍、結構、技術，再來是身分驗證。"
+    },
+    {
+      "start": 191.73,
+      "end": 192.57,
+      "en": "Why did I tell you?",
+      "zh": "為什麼我要提醒你？"
+    },
+    {
+      "start": 192.57,
+      "end": 193.32,
+      "en": "Talk to Berlin?",
+      "zh": "要從上到下。"
+    },
+    {
+      "start": 193.32,
+      "end": 198.87,
+      "en": "Because if you're going to go to users first, which is below authentication, as you can see, which",
+      "zh": "因為如果先到使用者設定，它位於身分驗證的下方，"
+    },
+    {
+      "start": 198.87,
+      "end": 209.28,
+      "en": "we are in now, then you're might miss on specific things like if I'm going to add users now, it's going to do that based on the manual authentication thingy right here.",
+      "zh": "也就是我們現在這裡，就可能漏掉某些設定。例如現在新增使用者，就會使用這裡的手動身分驗證方式。"
+    },
+    {
+      "start": 210,
+      "end": 220.2,
+      "en": "That's not what I want in this case because I know that hacker accurate is form based, so I'm going to do that in this case, form based authentication.",
+      "zh": "這裡我不想用這種方式，因為我知道這個練習網站使用表單驗證，所以要選 Form-based Authentication。"
+    },
+    {
+      "start": 220.2,
+      "end": 222.94,
+      "en": "Now let's select that login.",
+      "zh": "現在選取登入的"
+    },
+    {
+      "start": 223.07999999999998,
+      "end": 230.31,
+      "en": "Uriel and this field, you're going to select the the, the value that this posts to.",
+      "zh": "URL；這個欄位要選擇表單送出資料的目的地。"
+    },
+    {
+      "start": 230.34,
+      "end": 236.4,
+      "en": "So in this case, when you log in, you don't put your password and you get variable a.k.a you put it",
+      "zh": "也就是說，登入時不會把密碼放在 GET 變數裡，而是"
+    },
+    {
+      "start": 236.4,
+      "end": 243.99,
+      "en": "in a post variable a.k.a the login is going to post to somewhere with a username and a password.",
+      "zh": "放在 POST 變數裡，也就是將使用者名稱與密碼 POST 到某個位置。"
+    },
+    {
+      "start": 243.99,
+      "end": 247.56,
+      "en": "So we're going to select that if you haven't already.",
+      "zh": "所以選取它。如果你還沒做過，"
+    },
+    {
+      "start": 247.56,
+      "end": 253.23,
+      "en": "Also go to the dot com slash red side through that manual exploration.",
+      "zh": "也請透過手動探索，前往這個網站的 Red site 頁面。"
+    },
+    {
+      "start": 253.23,
+      "end": 255.18,
+      "en": "By the way, very important.",
+      "zh": "順帶一提，這非常重要。"
+    },
+    {
+      "start": 255.18,
+      "end": 259.26,
+      "en": "Go and explore that site manually, get to know the website.",
+      "zh": "先手動探索網站，熟悉它。"
+    },
+    {
+      "start": 259.26,
+      "end": 263.79,
+      "en": "If you haven't done that already, you're basically not doing it correctly.",
+      "zh": "如果還沒做這件事，基本上流程就不正確。"
+    },
+    {
+      "start": 264.24,
+      "end": 271.41,
+      "en": "If you have explored the website manually, you should see this when you click on that, select any right here.",
+      "zh": "如果已經手動探索過，按這裡的 Select 時，應該就能看到這個。"
+    },
+    {
+      "start": 271.41,
+      "end": 280.29,
+      "en": "If you don't see your target, you either have a problem in your context or you're going to not have navigated there manually.",
+      "zh": "如果看不到目標，可能是情境設定有問題，也可能是還沒有手動瀏覽過。"
+    },
+    {
+      "start": 280.29,
+      "end": 282.84000000000003,
+      "en": "Yet you can always easily do that.",
+      "zh": "這隨時都能很容易地補做。"
+    },
+    {
+      "start": 282.84000000000003,
+      "end": 285.12,
+      "en": "In quick start you will see a green button.",
+      "zh": "在 Quick Start 中會看到一個綠色按鈕。"
+    },
+    {
+      "start": 285.12,
+      "end": 288.81,
+      "en": "At least it's green at time of making Manual Explorer.",
+      "zh": "至少錄製時它是綠色的，叫 Manual Explore。"
+    },
+    {
+      "start": 288.81,
+      "end": 299.49,
+      "en": "In Manual Explorer you go through your website fully with preferably your admin and then some access control levels because you're going to need to know what they do.",
+      "zh": "透過 Manual Explore 完整瀏覽網站，最好先用管理員，再使用幾種存取權限，因為你需要了解它們能做什麼。"
+    },
+    {
+      "start": 299.49,
+      "end": 299.82,
+      "en": "Let's.",
+      "zh": "我們先……"
+    },
+    {
+      "start": 299.98,
+      "end": 301.28,
+      "en": "Never get ahead of ourselves.",
+      "zh": "別操之過急。"
+    },
+    {
+      "start": 301.29,
+      "end": 302.97,
+      "en": "Let's finish creating this one.",
+      "zh": "先把這個建好。"
+    },
+    {
+      "start": 302.97,
+      "end": 310.89,
+      "en": "So we select the post request post, log in with my parameters and URL to get login page.",
+      "zh": "選取 POST 登入請求及其參數，再設定取得登入頁面的 URL。"
+    },
+    {
+      "start": 310.89,
+      "end": 312.93,
+      "en": "Well, this could of course log in.",
+      "zh": "當然，這裡可以是 login"
+    },
+    {
+      "start": 312.93,
+      "end": 318.93,
+      "en": "Not PHP, but that might be different if your website is redirecting you differently.",
+      "zh": ".php，但如果網站的重新導向方式不同，網址也可能不同。"
+    },
+    {
+      "start": 318.93,
+      "end": 322.44,
+      "en": "And then we have those parameters in the log in request.",
+      "zh": "接著是登入請求中的參數。"
+    },
+    {
+      "start": 322.47,
+      "end": 329.88,
+      "en": "Now WhatsApp is asking us basically which of those parameters is the username is the username, which one is the password?",
+      "zh": "ZAP 其實是在問：哪些參數分別是使用者名稱與密碼？"
+    },
+    {
+      "start": 329.88,
+      "end": 337.11,
+      "en": "Password easy as well, but some applications might obfuscate this or might make the name a little bit more unreadable.",
+      "zh": "password 很容易辨認，但有些應用程式可能會混淆參數，或讓名稱比較難讀。"
+    },
+    {
+      "start": 337.40999999999997,
+      "end": 339.69,
+      "en": "We do it this way, so really easy.",
+      "zh": "我們用這種方式，很容易。"
+    },
+    {
+      "start": 339.69,
+      "end": 340.59000000000003,
+      "en": "Real simple.",
+      "zh": "非常簡單。"
+    },
+    {
+      "start": 340.59000000000003,
+      "end": 342.42,
+      "en": "We're not going to go to deep yet.",
+      "zh": "這裡先不談太深。"
+    },
+    {
+      "start": 342.45,
+      "end": 345.72,
+      "en": "Now we need to start by adding some users.",
+      "zh": "現在要開始新增使用者。"
+    },
+    {
+      "start": 345.72,
+      "end": 354.81,
+      "en": "I have two users here, an admin user, so I'm going to add them and I'm going to add another user for",
+      "zh": "我這裡有兩個使用者，先加入管理員，再加入另一個"
+    },
+    {
+      "start": 354.81,
+      "end": 362.28,
+      "en": "DEST, which basically username, admin password, admin username test, password dest.",
+      "zh": "test 使用者：管理員的使用者名稱與密碼都是 admin；測試使用者的使用者名稱與密碼都是 test。"
+    },
+    {
+      "start": 362.4,
+      "end": 366.93,
+      "en": "You see they get an identifier and you can see that they're enabled or not.",
+      "zh": "你會看到它們有識別碼，也能看到是否啟用。"
+    },
+    {
+      "start": 367.41,
+      "end": 369.45,
+      "en": "Now let's go on shall we.",
+      "zh": "接著繼續吧。"
+    },
+    {
+      "start": 369.45,
+      "end": 374.94,
+      "en": "Because we go to fourth user, then we go to session management authorization.",
+      "zh": "先經過 Forced User，再到工作階段管理與授權。"
+    },
+    {
+      "start": 374.94,
+      "end": 376.38,
+      "en": "All very interesting.",
+      "zh": "這些都很有意思。"
+    },
+    {
+      "start": 376.38,
+      "end": 378.63,
+      "en": "Custom page alert filters.",
+      "zh": "還有自訂頁面、警示篩選器。"
+    },
+    {
+      "start": 378.63,
+      "end": 380.34,
+      "en": "Bam Access control.",
+      "zh": "然後就是 Access Control。"
+    },
+    {
+      "start": 380.34,
+      "end": 388.92,
+      "en": "This is really interesting because here we can set our access rules for different specific levels that our users have.",
+      "zh": "這很有意思，因為能在這裡針對使用者的不同權限層級，設定存取規則。"
+    },
+    {
+      "start": 388.92,
+      "end": 395.58,
+      "en": "So for example, in this right here, this context, where is my website gone?",
+      "zh": "例如目前這個情境……我的網站去哪了？"
+    },
+    {
+      "start": 395.94,
+      "end": 396.72,
+      "en": "Where is it?",
+      "zh": "在哪裡？"
+    },
+    {
+      "start": 400.52,
+      "end": 402.08,
+      "en": "It must have missed something up.",
+      "zh": "應該是我弄錯了什麼。"
+    },
+    {
+      "start": 402.08,
+      "end": 404.8,
+      "en": "So expert come and clued in context.",
+      "zh": "回到網站的 Include in Context。"
+    },
+    {
+      "start": 404.81,
+      "end": 414.68,
+      "en": "There's nothing here yet, which is why, of course we're going to modify this one and I'm just going to paste the dead one in here.",
+      "zh": "這裡還沒有內容，所以要修改，直接把這個貼進來。"
+    },
+    {
+      "start": 414.68,
+      "end": 420.98,
+      "en": "So at regular expression expert dot com and like I said myself, I'm doing it wrong.",
+      "zh": "新增網站的正規表示式。就像我剛才自己說的，我這裡做錯順序了。"
+    },
+    {
+      "start": 421.01,
+      "end": 426.26,
+      "en": "Top to bottom now access control, lets see, it's still not filled in.",
+      "zh": "應該從上到下。再看 Access Control，還是沒有填入。"
+    },
+    {
+      "start": 426.26,
+      "end": 428.39,
+      "en": "So let's see what we're doing wrong here.",
+      "zh": "看看哪裡做錯了。"
+    },
+    {
+      "start": 428.39,
+      "end": 428.69,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 428.69,
+      "end": 429.68,
+      "en": "We just had to press.",
+      "zh": "原來只要按"
+    },
+    {
+      "start": 429.68,
+      "end": 430.28,
+      "en": "Okay.",
+      "zh": "OK。"
+    },
+    {
+      "start": 430.28,
+      "end": 434.42,
+      "en": "Sometimes you might notice that zap you might need to press okay again.",
+      "zh": "有時候在 ZAP 中，你會發現需要再按一次 OK。"
+    },
+    {
+      "start": 434.42,
+      "end": 438.47,
+      "en": "Then it takes this setting and then it'll update the setting.",
+      "zh": "它才會套用並更新設定。"
+    },
+    {
+      "start": 438.47,
+      "end": 444.65,
+      "en": "Meaning that sometimes the settings might not be updated in the screen directly in another tab.",
+      "zh": "也就是說，另一個分頁的畫面，有時不會立即反映設定變更。"
+    },
+    {
+      "start": 444.68,
+      "end": 447.71,
+      "en": "Make sure that you paid close attention to that.",
+      "zh": "務必仔細留意這一點。"
+    },
+    {
+      "start": 447.71,
+      "end": 451.43,
+      "en": "Anyway, so I've set my context correctly.",
+      "zh": "總之，我已經把情境設對了。"
+    },
+    {
+      "start": 451.43,
+      "end": 461.93,
+      "en": "Now it's going to take from all of those sites, only the ones that are in scope, and I'm going to see in my access control everything that falls under this.",
+      "zh": "現在會從所有網站中，只取範圍內的項目，並在存取控制中顯示符合的內容。"
+    },
+    {
+      "start": 462.08,
+      "end": 466.76,
+      "en": "By default, my administrator should be able to see everything.",
+      "zh": "預設情況下，管理員應該能存取所有內容。"
+    },
+    {
+      "start": 466.76,
+      "end": 470,
+      "en": "So we're going to set everything to allowed.",
+      "zh": "所以全部設定為 Allowed。"
+    },
+    {
+      "start": 470,
+      "end": 476.09000000000003,
+      "en": "My test user has the inherited values of the other user.",
+      "zh": "test 使用者目前繼承另一個使用者的值。"
+    },
+    {
+      "start": 476.12,
+      "end": 483.74,
+      "en": "So in this case we can see that they have access to everything as well.",
+      "zh": "所以這裡也能看到，它可以存取所有內容。"
+    },
+    {
+      "start": 483.74,
+      "end": 490.85,
+      "en": "But if I look real carefully here, I can see that I'm grabbing the assets, the images basically.",
+      "zh": "但仔細看，這裡也收集了 assets，基本上就是圖片等資源。"
+    },
+    {
+      "start": 490.85,
+      "end": 502.76,
+      "en": "And then from red site itself, you can see here that you're doing quite a few calls, but you also have a get called to edit contact with a specific identifier.",
+      "zh": "Red site 本身也有不少請求，還有一個帶特定識別碼、用來編輯聯絡人的 GET 請求。"
+    },
+    {
+      "start": 502.94,
+      "end": 506.18,
+      "en": "Now this should be denied by a default.",
+      "zh": "預設應該拒絕這個請求。"
+    },
+    {
+      "start": 506.24,
+      "end": 508.13,
+      "en": "Context should be allowed.",
+      "zh": "聯絡人頁面則應該允許。"
+    },
+    {
+      "start": 508.13,
+      "end": 509.9,
+      "en": "New contact, new order.",
+      "zh": "新增聯絡人、新增訂單呢？"
+    },
+    {
+      "start": 509.9,
+      "end": 516.32,
+      "en": "Well, no, because this user does not have rights to orders, not have rights to contacts.",
+      "zh": "不行，因為這個使用者沒有訂單與聯絡人的權限。"
+    },
+    {
+      "start": 516.32,
+      "end": 521.21,
+      "en": "So you need to know what users exist within your application.",
+      "zh": "所以你需要知道應用程式裡有哪些使用者。"
+    },
+    {
+      "start": 521.21,
+      "end": 526.97,
+      "en": "You need to create a user with credentials and that has that type of user.",
+      "zh": "建立有登入憑證，而且屬於那種使用者類型的帳號。"
+    },
+    {
+      "start": 527.27,
+      "end": 535.13,
+      "en": "And then you need to, of course, set everything for that user separately for all of the different end points.",
+      "zh": "然後針對每個使用者，分別設定所有不同端點的權限。"
+    },
+    {
+      "start": 535.13,
+      "end": 536.45,
+      "en": "And that's what I mean.",
+      "zh": "這就是我的意思。"
+    },
+    {
+      "start": 536.45,
+      "end": 539.18,
+      "en": "You really need to know what the hell you're doing here.",
+      "zh": "你真的必須清楚自己在做什麼。"
+    },
+    {
+      "start": 539.18,
+      "end": 540.53,
+      "en": "You can see assets.",
+      "zh": "這裡能看到 assets。"
+    },
+    {
+      "start": 540.53,
+      "end": 541.55,
+      "en": "Do I need assets?",
+      "zh": "我需要處理這些資源嗎？"
+    },
+    {
+      "start": 541.55,
+      "end": 542.33,
+      "en": "No, not really.",
+      "zh": "不太需要。"
+    },
+    {
+      "start": 542.33,
+      "end": 545.09,
+      "en": "But do you recognize what an asset is?",
+      "zh": "但你能辨認什麼是資源嗎？"
+    },
+    {
+      "start": 545.24,
+      "end": 547.97,
+      "en": "Of course I know her dad, but do you know that?",
+      "zh": "我當然知道，但你知道嗎？"
+    },
+    {
+      "start": 547.97,
+      "end": 550.13,
+      "en": "And you might have to go through the assets.",
+      "zh": "你可能也需要逐一查看資源。"
+    },
+    {
+      "start": 550.13,
+      "end": 551.72,
+      "en": "I have to go through them as well.",
+      "zh": "我也得檢查。"
+    },
+    {
+      "start": 551.87,
+      "end": 553.13,
+      "en": "Get secure image.",
+      "zh": "GET secure image。"
+    },
+    {
+      "start": 553.13,
+      "end": 553.46,
+      "en": "What?",
+      "zh": "什麼？"
+    },
+    {
+      "start": 553.85,
+      "end": 554.24,
+      "en": "What?",
+      "zh": "什麼？"
+    },
+    {
+      "start": 554.39,
+      "end": 555.08,
+      "en": "What is this?",
+      "zh": "這是什麼？"
+    },
+    {
+      "start": 555.08,
+      "end": 558.71,
+      "en": "Oh, that seems to be some kind of a capture stuff.",
+      "zh": "喔，看起來是某種 CAPTCHA 驗證碼。"
+    },
+    {
+      "start": 558.89,
+      "end": 559.28,
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "start": 559.31,
+      "end": 561.08,
+      "en": "Don't need that assets again.",
+      "zh": "不需要這個，又是資源。"
+    },
+    {
+      "start": 561.09,
+      "end": 564.59,
+      "en": "Don't need to specifically secure image read site index.",
+      "zh": "不用特別處理 secure image、Red site 的 index。"
+    },
+    {
+      "start": 564.59,
+      "end": 566.51,
+      "en": "These are all public things.",
+      "zh": "這些都是公開的內容。"
+    },
+    {
+      "start": 566.51,
+      "end": 570.59,
+      "en": "They should be authenticated or unauthenticated accessible.",
+      "zh": "不論有沒有通過身分驗證，都應該可以存取。"
+    },
+    {
+      "start": 570.62,
+      "end": 581.03,
+      "en": "But whenever I go and I see for example, get contacts, get invoices or authenticated user get invoices,",
+      "zh": "但如果看到 GET contacts、GET invoices，或已驗證使用者要取得 invoices，"
+    },
+    {
+      "start": 581.06,
+      "end": 583.94,
+      "en": "no, they shouldn't be able to see that added context.",
+      "zh": "不行，不應該能看到。還有 edit contact，"
+    },
+    {
+      "start": 583.94,
+      "end": 587.57,
+      "en": "They should definitely not be able to see that context of PHP.",
+      "zh": "絕對不應該能存取那個聯絡人 PHP 頁面。"
+    },
+    {
+      "start": 587.75,
+      "end": 590.33,
+      "en": "They should all get a denied on this.",
+      "zh": "這些都應該設定為 Denied。"
+    },
+    {
+      "start": 590.33,
+      "end": 597.65,
+      "en": "And now if I click okay and I'm actually going to run a context and that is what I mean.",
+      "zh": "現在按 OK，再執行情境測試，這就是我的意思。"
+    },
+    {
+      "start": 598.19,
+      "end": 600.14,
+      "en": "This is my context right now.",
+      "zh": "這就是我目前的情境。"
+    },
+    {
+      "start": 600.14,
+      "end": 603.14,
+      "en": "Context is hex four dot com.",
+      "zh": "情境是這個練習網站。"
+    },
+    {
+      "start": 603.14,
+      "end": 606.8,
+      "en": "I'm going to name this b c testing.",
+      "zh": "我要把它命名為 BAC testing。"
+    },
+    {
+      "start": 607.22,
+      "end": 608.12,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 609.58,
+      "end": 612.43,
+      "en": "And now suddenly be a sea test is here.",
+      "zh": "現在這裡突然就出現 BAC testing 了。"
+    },
+    {
+      "start": 612.43,
+      "end": 618.72,
+      "en": "I can run that and I can pick which users need to be included in the test.",
+      "zh": "可以執行它，並選擇測試要納入哪些使用者。"
+    },
+    {
+      "start": 618.73,
+      "end": 621.46,
+      "en": "I don't need to users for this.",
+      "zh": "這不一定需要兩個使用者。"
+    },
+    {
+      "start": 621.46,
+      "end": 628.63,
+      "en": "I can run this with one user as well as long as I know if they should be allowed or denied on a specific resource.",
+      "zh": "只要知道使用者對特定資源應該是允許還是拒絕，一個使用者也能測試。"
+    },
+    {
+      "start": 628.63,
+      "end": 631.72,
+      "en": "And I set that very, very carefully.",
+      "zh": "而且要非常謹慎地設定。"
+    },
+    {
+      "start": 631.75,
+      "end": 636.19,
+      "en": "Now you can run with all at the same time if you'd like that as well.",
+      "zh": "你也可以一次執行所有使用者的測試。"
+    },
+    {
+      "start": 636.22,
+      "end": 641.01,
+      "en": "And when it finds something, it asks you, How should I raise an alert?",
+      "zh": "發現問題時，它會問要如何提出警示。"
+    },
+    {
+      "start": 641.02,
+      "end": 645.34,
+      "en": "It might not raise alert if you don't want it to or it might raise alerts.",
+      "zh": "如果你不想要，可以不發出警示，也可以選擇發出。"
+    },
+    {
+      "start": 645.34,
+      "end": 646.09,
+      "en": "Yes, please.",
+      "zh": "要，請發出警示。"
+    },
+    {
+      "start": 646.09,
+      "end": 646.54,
+      "en": "For me.",
+      "zh": "對我來說，"
+    },
+    {
+      "start": 646.54,
+      "end": 647.07,
+      "en": "Hi.",
+      "zh": "選 High。"
+    },
+    {
+      "start": 647.08,
+      "end": 647.89,
+      "en": "And bam.",
+      "zh": "然後，"
+    },
+    {
+      "start": 647.95,
+      "end": 648.72,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 648.73,
+      "end": 648.97,
+      "en": "Now.",
+      "zh": "現在，"
+    },
+    {
+      "start": 648.97,
+      "end": 650.38,
+      "en": "Well, that's scanning.",
+      "zh": "它正在掃描。"
+    },
+    {
+      "start": 650.38,
+      "end": 656.83,
+      "en": "You can see that some results are coming in where you said, okay, this is specifically allowed.",
+      "zh": "你會看到結果陸續出現，也就是剛才明確設定為允許的項目。"
+    },
+    {
+      "start": 656.83,
+      "end": 663.25,
+      "en": "It might give you a green checkmark or it's going to give you a question mark where it has no clue what",
+      "zh": "可能顯示綠色勾號，也可能顯示問號，代表它不知道"
+    },
+    {
+      "start": 663.25,
+      "end": 669.58,
+      "en": "it's really allowed to see and what not inherent usually gives this type of result.",
+      "zh": "到底允許存取哪些內容；使用 Inherited 時通常會出現這類結果。"
+    },
+    {
+      "start": 669.58,
+      "end": 678.7,
+      "en": "But if we keep on running and running and running, we might eventually run upon something which we're not allowed to see either.",
+      "zh": "持續執行後，最終也可能碰到不應該能存取、卻能看到的內容。"
+    },
+    {
+      "start": 679.33,
+      "end": 682.66,
+      "en": "That becomes one of those alerts that we've been talking about.",
+      "zh": "這就會成為剛才提到的警示。"
+    },
+    {
+      "start": 682.66,
+      "end": 687.31,
+      "en": "As you can see here, access control issue and proper authentication.",
+      "zh": "例如這裡可以看到存取控制問題，以及不當身分驗證。"
+    },
+    {
+      "start": 687.31,
+      "end": 689.83,
+      "en": "So it's not easy.",
+      "zh": "所以這並不容易。"
+    },
+    {
+      "start": 689.83,
+      "end": 691.51,
+      "en": "It sure as hell is not.",
+      "zh": "真的不容易。"
+    },
+    {
+      "start": 691.63,
+      "end": 697.69,
+      "en": "But this is a very powerful tool because it allows you to repeatedly run these tests.",
+      "zh": "但這是很強大的工具，因為能反覆執行這些測試。"
+    },
+    {
+      "start": 697.69,
+      "end": 703.72,
+      "en": "And it's very clear that this has been made with pen testing in mind because you can easily rerun and",
+      "zh": "很明顯，它是為滲透測試而設計，因為你能一再"
+    },
+    {
+      "start": 703.72,
+      "end": 710.17,
+      "en": "rerun and rerun your access control checks and you should even run this with every single built.",
+      "zh": "重新執行存取控制檢查，甚至應該在每次建置時執行。"
+    },
+    {
+      "start": 710.17,
+      "end": 712.54,
+      "en": "My friends, don't be an idiot.",
+      "zh": "朋友們，別犯傻。"
+    },
+    {
+      "start": 712.54,
+      "end": 714.13,
+      "en": "Run this with your builds.",
+      "zh": "把它納入建置流程。"
+    },
+    {
+      "start": 714.13,
+      "end": 715.93,
+      "en": "Why am I saying this?",
+      "zh": "為什麼這麼說？"
+    },
+    {
+      "start": 715.93,
+      "end": 722.62,
+      "en": "Because if something changes, and especially when it concerns access control, you should know about it.",
+      "zh": "因為只要有變更，尤其涉及存取控制，你就應該知道。"
+    },
+    {
+      "start": 722.86,
+      "end": 727.54,
+      "en": "Now we can generate a beautiful report as well for this.",
+      "zh": "還可以產生漂亮的報告。"
+    },
+    {
+      "start": 727.81,
+      "end": 730.42,
+      "en": "I'll give you guys a little bit of a tour.",
+      "zh": "帶大家簡單看一下。"
+    },
+    {
+      "start": 730.42,
+      "end": 733.12,
+      "en": "As you can see, it says the method.",
+      "zh": "這裡會顯示方法。"
+    },
+    {
+      "start": 733.12,
+      "end": 743.2,
+      "en": "It says if the unaltered, unauthenticated is authorized or not, to access a specific page and if access",
+      "zh": "也會顯示未驗證使用者是否獲准存取特定頁面，以及是否"
+    },
+    {
+      "start": 743.2,
+      "end": 745.54,
+      "en": "control is applied or not.",
+      "zh": "套用了存取控制。"
+    },
+    {
+      "start": 745.54,
+      "end": 747.67,
+      "en": "So you can see exit control.",
+      "zh": "所以能看到存取控制的狀態。"
+    },
+    {
+      "start": 747.67,
+      "end": 756.91,
+      "en": "Sometimes it says unknown, invalid, valid, so we can see which ones it is allowed to authorize to",
+      "zh": "有時會顯示 Unknown、Invalid、Valid，因此能看出哪些項目允許存取，"
+    },
+    {
+      "start": 756.91,
+      "end": 761.41,
+      "en": "be authorized upon and which ones it should be authorized upon.",
+      "zh": "以及哪些項目本來就應該允許存取。"
+    },
+    {
+      "start": 761.41,
+      "end": 768.97,
+      "en": "So, for example, this one says yes, invalid, meaning that on the specific resource get red side",
+      "zh": "例如這個顯示 Yes、Invalid，表示在這個資源，也就是 GET Red site"
+    },
+    {
+      "start": 768.97,
+      "end": 778.72,
+      "en": "slash new contract dot php, the low privileged user was seeing something where they should have been denied show illegal.",
+      "zh": "的 new contact.php 頁面，低權限使用者看到了原本應該拒絕的內容。選 Show Illegal。"
+    },
+    {
+      "start": 778.72,
+      "end": 786.58,
+      "en": "So here you can see those that should have been denied show all or show valid or we can filter all in",
+      "zh": "這裡就能看到原本應該被拒絕的項目，也可以選 Show All、Show Valid，或進行篩選。"
+    },
+    {
+      "start": 786.58,
+      "end": 791.98,
+      "en": "all extremely useful functionality but really not easy to get a hang of.",
+      "zh": "整體來說非常實用，但真的不容易上手。"
+    },
+    {
+      "start": 791.98,
+      "end": 794.2,
+      "en": "So practice this and practice this.",
+      "zh": "所以要反覆練習。"
+    },
+    {
+      "start": 794.2,
+      "end": 794.77,
+      "en": "Well.",
+      "zh": "好。"
+    },
+    {
+      "start": 794.77,
+      "end": 797.26,
+      "en": "There are a lot of things that you can do.",
+      "zh": "你可以做的事情非常多。"
+    },
+    {
+      "start": 797.26,
+      "end": 801.4,
+      "en": "That's the wrong website on hacker red dot com slash red side.",
+      "zh": "這是錯的網站；應該到練習網站的 Red site。"
+    },
+    {
+      "start": 801.61,
+      "end": 808.48,
+      "en": "If you just click around here as the administrator, you can see that there are a lot of functions you can test.",
+      "zh": "用管理員身分到處點選，就會看到很多可以測試的功能。"
+    },
+    {
+      "start": 808.48,
+      "end": 814.84,
+      "en": "You can even see that there are specific contexts which should be public and which should not.",
+      "zh": "甚至能看到哪些項目應該公開，哪些不應公開。"
+    },
+    {
+      "start": 814.84,
+      "end": 819.22,
+      "en": "So there's a layer of complexity that's added there.",
+      "zh": "這也讓事情多了一層複雜度。"
+    },
+    {
+      "start": 819.34,
+      "end": 830.77,
+      "en": "I hope that brings a little bit of a clarity on how to use the Access control module in ZAP, because, my friends, I think it's one of the most amazing things that's out there.",
+      "zh": "希望這能讓你更了解如何使用 ZAP 的 Access Control 模組，因為朋友們，我覺得它是最棒的功能之一。"
+    },
+    {
+      "start": 830.77,
+      "end": 840.61,
+      "en": "And as you heard me boss before, I said Zap in this video, it's because they always confuse it with one of the things that it's always compared with.",
+      "zh": "剛才你也聽到了，我有時會把名稱說混，因為老是與它經常被拿來比較的另一個工具搞混。"
+    },
+    {
+      "start": 840.61,
+      "end": 843.46,
+      "en": "So that's why.",
+      "zh": "就是這個原因。"
+    },
+    {
+      "start": 843.49,
+      "end": 846.13,
+      "en": "Thank you very, very much for watching, my friend.",
+      "zh": "朋友，非常感謝你觀看。"
+    },
+    {
+      "start": 846.13,
+      "end": 853.69,
+      "en": "I just wanted to inform you about this wonderful, wonderful way of testing for your broken access control issues.",
+      "zh": "我只是想介紹這個測試存取控制失效的好方法。"
+    },
+    {
+      "start": 853.69,
+      "end": 859.45,
+      "en": "Now I'm testing for broken access control, but I can just as easily make to users on the same access",
+      "zh": "現在我測的是存取控制失效，但也能建立兩個相同權限層級的使用者，"
+    },
+    {
+      "start": 859.45,
+      "end": 868.72,
+      "en": "level, and I can have one of them make a specific resource and I can tell that the other one is not allowed to access that resource.",
+      "zh": "讓其中一人建立特定資源，再規定另一人不得存取該資源。"
+    },
+    {
+      "start": 869.59,
+      "end": 870.91,
+      "en": "A lot to unpack there.",
+      "zh": "這裡有很多值得消化的內容。"
+    },
+    {
+      "start": 870.91,
+      "end": 872.71,
+      "en": "So I've been going through this.",
+      "zh": "我剛才一路帶大家看過，"
+    },
+    {
+      "start": 872.71,
+      "end": 877.51,
+      "en": "I've been kind of reading through this in 15 minutes, but don't let that discourage you.",
+      "zh": "大約花了 15 分鐘，但不要因此氣餒。"
+    },
+    {
+      "start": 877.51,
+      "end": 881.59,
+      "en": "This is something that can take several hours to get really adept at.",
+      "zh": "這可能需要練習好幾個小時，才能真正熟練。"
+    },
+    {
+      "start": 881.59,
+      "end": 884.11,
+      "en": "So practice a little bit on right side.",
+      "zh": "所以可以在 Red site 上練習一下。"
+    },
+    {
+      "start": 884.11,
+      "end": 889.21,
+      "en": "Remember, Razzak restores every 30 minutes now, so enjoy my friends.",
+      "zh": "記得，這個練習站現在每 30 分鐘會重設一次。朋友們，玩得開心。"
+    },
+    {
+      "start": 889.21,
+      "end": 894.55,
+      "en": "I'm going to go back to feeling sick and I'll see you in the next one by amazing hackers.",
+      "zh": "我要繼續休養了，下一部影片見。各位厲害的駭客，再見。"
+    },
+    {
+      "start": 894.55,
+      "end": 895.24,
+      "en": "Much love.",
+      "zh": "愛你們。"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32142828",
+  "title": "001. Automatic scanning",
+  "section": 13,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e7f264e8789b53b53ae49f5b91f3a49180abfffe81dd2b19f0d091d311cfcf90",
+  "cues": [
+    {
+      "start": 0.67,
+      "end": 3.86,
+      "en": "So first of all, we're going to start with the automated scan.",
+      "zh": "首先，從自動掃描開始。"
+    },
+    {
+      "start": 3.88,
+      "end": 6.67,
+      "en": "Of course, click automated scan as usual.",
+      "zh": "照平常一樣，點選 Automated Scan。"
+    },
+    {
+      "start": 7.03,
+      "end": 9.16,
+      "en": "Then you can enter your email through it.",
+      "zh": "接著可以輸入 URL。"
+    },
+    {
+      "start": 9.46,
+      "end": 13.9,
+      "en": "That's pretty obvious that we can enter, for example, expert outcome expert.",
+      "zh": "很直觀，例如可以輸入講師提供的實驗網站網址，"
+    },
+    {
+      "start": 14.19,
+      "end": 15.01,
+      "en": "Dot com.",
+      "zh": "也就是剛才的網站（原字幕網域辨識不清）。"
+    },
+    {
+      "start": 15.46,
+      "end": 16.84,
+      "en": "Feel free to enter that as well.",
+      "zh": "你也可以使用同一個網址，"
+    },
+    {
+      "start": 16.84,
+      "end": 17.41,
+      "en": "Go to it.",
+      "zh": "前往測試。"
+    },
+    {
+      "start": 17.41,
+      "end": 22.63,
+      "en": "And you can use the traditional spider and the Ajax spider with Firefox Headless.",
+      "zh": "可以使用傳統爬蟲，或搭配 Firefox Headless 的 AJAX 爬蟲。"
+    },
+    {
+      "start": 22.66,
+      "end": 27.79,
+      "en": "You can start your attacks and as we do that, we can see as well.",
+      "zh": "接著開始攻擊；進行時也可以看到，"
+    },
+    {
+      "start": 27.79,
+      "end": 39.33,
+      "en": "If we go look at analysis, we can see scan policy manager and here we can basically modify how deep our scans are going to be so we can make changes to that.",
+      "zh": "到 Analyze 裡找到 Scan Policy Manager，基本上就能調整掃描深度。"
+    },
+    {
+      "start": 39.36,
+      "end": 46.53,
+      "en": "If you'd like, you can scan more deeply, you can change, test, rank, you can change the threshold.",
+      "zh": "如果想掃得更深入，可以變更測試強度，也能調整門檻。"
+    },
+    {
+      "start": 46.54,
+      "end": 49.21,
+      "en": "Feel free to play around with this a little bit.",
+      "zh": "可以稍微試試這些選項。"
+    },
+    {
+      "start": 49.57,
+      "end": 61.35,
+      "en": "I'm going to let my scan run for a moment and then I'm going to find some items and the site here, of course, which I can then add to my context as well.",
+      "zh": "我先讓掃描跑一會兒，接著就能在這裡的網站清單找到項目，也能把它們加入情境。"
+    },
+    {
+      "start": 61.36,
+      "end": 71.05,
+      "en": "Or as you guys might know, my context is also known as my my scope from burp suite.",
+      "zh": "你們可能也知道，這裡的情境相當於 Burp Suite 的範圍設定。"
+    },
+    {
+      "start": 71.05,
+      "end": 71.56,
+      "en": "Oh my God.",
+      "zh": "天啊。"
+    },
+    {
+      "start": 71.56,
+      "end": 73.69,
+      "en": "I almost forgot it myself.",
+      "zh": "我自己都差點忘了。"
+    },
+    {
+      "start": 74.05,
+      "end": 81.13,
+      "en": "But if we wait right click a zero, we can include it in context and we can create a new context.",
+      "zh": "在 URL 上按右鍵，就能選 Include in Context，並建立新情境。"
+    },
+    {
+      "start": 81.13,
+      "end": 86.38,
+      "en": "And we'll call this context authentication context.",
+      "zh": "將這個情境命名為 authentication context。"
+    },
+    {
+      "start": 86.38,
+      "end": 88.69,
+      "en": "Why you will see that later.",
+      "zh": "為什麼這樣命名，之後就會知道。"
+    },
+    {
+      "start": 89.02,
+      "end": 94.66,
+      "en": "So let's keep with this for now and we'll make some changes to this later as well.",
+      "zh": "目前先維持這樣，稍後再調整。"
+    },
+    {
+      "start": 95.2,
+      "end": 96.49000000000001,
+      "en": "For now, this is all good.",
+      "zh": "現在這些設定都沒問題。"
+    },
+    {
+      "start": 96.49000000000001,
+      "end": 97.9,
+      "en": "Everything is in scope.",
+      "zh": "所有內容都在範圍內。"
+    },
+    {
+      "start": 97.9,
+      "end": 99.1,
+      "en": "So that is perfect.",
+      "zh": "所以很好。"
+    },
+    {
+      "start": 99.4,
+      "end": 105.82,
+      "en": "And I've been in attack mode that would have been automatically attacked as well, of course, which it is now, of course, already been doing.",
+      "zh": "如果處於 Attack Mode，這些項目也會自動受到測試；當然，目前它已經在掃描了。"
+    },
+    {
+      "start": 106.33,
+      "end": 110.02000000000001,
+      "en": "So that's a little bit of the automatic attack for you.",
+      "zh": "以上就是自動攻擊的簡單示範。"
+    },
+    {
+      "start": 110.02000000000001,
+      "end": 116.56,
+      "en": "Feel free to again repeat on hex bird dot com as we move on to the next section.",
+      "zh": "你也可以在講師的實驗網站重做一次；接著進入下一節（原字幕網域辨識不清）。"
+    }
+  ]
+}

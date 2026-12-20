@@ -1,0 +1,145 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051428",
+  "title": "005. Fuzzing",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "45c9f50357d46ad04ccab6d63fd5f1a804f0cbdd93cef071e27cbbd87aff64f0",
+  "cues": [
+    {
+      "start": 0.9,
+      "end": 8.34,
+      "en": "Now let's talk a little bit about fuzzing, because if you do right click and we attack, we can also see fuzzing pop up.",
+      "zh": "現在來談談模糊測試。在目標上按右鍵，選 Attack，就能看到 Fuzzing。"
+    },
+    {
+      "start": 8.91,
+      "end": 18.48,
+      "en": "So fuzzing, by the way, if you didn't notice, you have this little loss here, you can always get further from there and you can start any further that way.",
+      "zh": "順帶一提，如果你沒注意到，這裡還有小按鈕，也可以從那裡開啟模糊測試器。"
+    },
+    {
+      "start": 18.48,
+      "end": 21.66,
+      "en": "HTP or web socket, ESD, even a web.",
+      "zh": "可以處理 HTTP、WebSocket 等類型（原字幕其餘類型辨識不清）。"
+    },
+    {
+      "start": 21.66,
+      "end": 25.8,
+      "en": "So a bit further, which is really clicking useful now.",
+      "zh": "這個模糊測試器非常實用。"
+    },
+    {
+      "start": 25.86,
+      "end": 34.38,
+      "en": "Right now I'm going to set up a further like this and then I can select basically in either text or in the body text.",
+      "zh": "我現在像這樣設定模糊測試器，然後就能在文字或本文中"
+    },
+    {
+      "start": 34.98,
+      "end": 43.2,
+      "en": "I can select one of these items of text and then I can add, as you can see, a first location to it.",
+      "zh": "選取一段文字，再替它加入一個模糊測試位置。"
+    },
+    {
+      "start": 43.71,
+      "end": 48.99,
+      "en": "On that first location, I need to add a payload as well, of course, which can be a string.",
+      "zh": "當然，這個位置還要加入測試載荷，可以是字串，"
+    },
+    {
+      "start": 49.35,
+      "end": 50.73,
+      "en": "It can be numbers.",
+      "zh": "也可以是數字，"
+    },
+    {
+      "start": 50.79,
+      "end": 51.93,
+      "en": "Can we, Jason?",
+      "zh": "或是 JSON。"
+    },
+    {
+      "start": 51.94,
+      "end": 59.79,
+      "en": "Sometimes you might just want to count from 1 to 9 if you're just going through identifiers and you",
+      "zh": "如果要依序測試識別碼，有時可能只想從 1 數到 9，"
+    },
+    {
+      "start": 59.79,
+      "end": 69.03,
+      "en": "can do it with an incremental of one, two, three, four, etc., even if you available and save that as well.",
+      "zh": "並以 1、2、3、4 等方式遞增；也可以儲存這些設定（此處原字幕部分內容不清）。"
+    },
+    {
+      "start": 69.03,
+      "end": 76.48,
+      "en": "If you want to save your payload list for later uses afterwards, you will have a first location added.",
+      "zh": "如果想留著測試載荷清單供日後使用，就可以儲存；之後便會加入一個模糊測試位置。"
+    },
+    {
+      "start": 76.53,
+      "end": 84.76,
+      "en": "You can again set up your options for concurrency when it comes to training and your message processors as well.",
+      "zh": "接著能設定執行緒的並行處理選項，以及訊息處理器。"
+    },
+    {
+      "start": 85.32,
+      "end": 89.03999999999999,
+      "en": "We can also set payload processors on here.",
+      "zh": "這裡也可以設定測試載荷處理器。"
+    },
+    {
+      "start": 89.07,
+      "end": 98.43,
+      "en": "For example, if our payload needs to be base64 encoded first, there definitely is a possibility to do that.",
+      "zh": "例如測試載荷必須先進行 Base64 編碼，就能在這裡處理。"
+    },
+    {
+      "start": 99.89,
+      "end": 100.7,
+      "en": "Thank you very much.",
+      "zh": "非常感謝。"
+    },
+    {
+      "start": 100.72999999999999,
+      "end": 101.78,
+      "en": "On to the next.",
+      "zh": "繼續下一堂。"
+    },
+    {
+      "start": 101.94,
+      "end": 103.87,
+      "en": "Oh, I almost forgot.",
+      "zh": "喔，差點忘了。"
+    },
+    {
+      "start": 103.88,
+      "end": 107.46000000000001,
+      "en": "We have an option to follow redirects as well.",
+      "zh": "也有跟隨重新導向的選項。"
+    },
+    {
+      "start": 107.50999999999999,
+      "end": 118.22999999999999,
+      "en": "For example, if I think htp that the point expert that I'm not going to find anything on HTP it's redirects",
+      "zh": "例如，若使用 HTTP 連到示範網站，在 HTTP 上可能找不到內容，因為它會重新導向"
+    },
+    {
+      "start": 118.78999999999999,
+      "end": 123.71,
+      "en": "IPS which is why I always need to follow that redirect if possible.",
+      "zh": "HTTPS，所以我會盡可能跟隨這個重新導向。"
+    },
+    {
+      "start": 124.73,
+      "end": 126.53,
+      "en": "All right, onto the next chapter.",
+      "zh": "好，進入下一章。"
+    }
+  ]
+}

@@ -1,0 +1,1207 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051854",
+  "title": "The advantages of OWASP Foundation ZAP",
+  "section": 14,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "630cb1f8c2349a69ada1b3f3663fbe534620491ffbb2caa9c3ce6435c550f1b4",
+  "cues": [
+    {
+      "start": 0.57,
+      "end": 1.05,
+      "en": "Hello.",
+      "zh": "大家好。"
+    },
+    {
+      "start": 1.05,
+      "end": 1.89,
+      "en": "Amazing hackers.",
+      "zh": "各位厲害的駭客。"
+    },
+    {
+      "start": 1.89,
+      "end": 3.45,
+      "en": "Hope you're doing well today.",
+      "zh": "希望大家今天都過得很好。"
+    },
+    {
+      "start": 3.48,
+      "end": 4.89,
+      "en": "Welcome back to The Channel.",
+      "zh": "歡迎回到頻道。"
+    },
+    {
+      "start": 4.92,
+      "end": 8.88,
+      "en": "Today I'd like to show you the genius of over seven.",
+      "zh": "今天想讓大家看看 OWASP ZAP 的巧妙之處。"
+    },
+    {
+      "start": 9,
+      "end": 13.47,
+      "en": "Now I love was possessed because unlike burp suite.",
+      "zh": "我很喜歡 OWASP ZAP，因為它和 Burp Suite 不一樣。"
+    },
+    {
+      "start": 14.07,
+      "end": 16.47,
+      "en": "It shows you a lot of other things.",
+      "zh": "它會顯示許多不同的資訊。"
+    },
+    {
+      "start": 16.51,
+      "end": 23.16,
+      "en": "It shows you context wise with the things it wants you to see or what it thinks is important to you at that moment.",
+      "zh": "依照情境，顯示它希望你看到，或認為你當下需要的重要資訊。"
+    },
+    {
+      "start": 23.83,
+      "end": 28.41,
+      "en": "Jeff has a few other features that are funny that you have to pay for in burp suite.",
+      "zh": "ZAP 還有其他不錯的功能，在 Burp Suite 中則需要付費。"
+    },
+    {
+      "start": 28.77,
+      "end": 30.81,
+      "en": "Some people don't want to pay for burp suite.",
+      "zh": "有些人不想付費使用 Burp Suite。"
+    },
+    {
+      "start": 30.81,
+      "end": 31.45,
+      "en": "I get that.",
+      "zh": "我能理解。"
+    },
+    {
+      "start": 31.47,
+      "end": 32.79,
+      "en": "I don't see the problem with.",
+      "zh": "我覺得這沒什麼問題。"
+    },
+    {
+      "start": 33.3,
+      "end": 35.64,
+      "en": "€400 and it fits perfectly.",
+      "zh": "400 歐元，我認為很合理。"
+    },
+    {
+      "start": 35.97,
+      "end": 38.52,
+      "en": "Or for like a bug bounty.",
+      "zh": "以漏洞獎金來說，"
+    },
+    {
+      "start": 39.06,
+      "end": 39.66,
+      "en": "It's like.",
+      "zh": "就像是，"
+    },
+    {
+      "start": 39.9,
+      "end": 41.37,
+      "en": "It's like a small bug bounty.",
+      "zh": "一筆小額的漏洞獎金。"
+    },
+    {
+      "start": 41.37,
+      "end": 43.83,
+      "en": "So it really depends for course.",
+      "zh": "所以當然還是要看情況。"
+    },
+    {
+      "start": 44.22,
+      "end": 49.74,
+      "en": "But if you don't want to pay, there are a lot of features that Zap can do for free for you.",
+      "zh": "但如果不想付費，ZAP 有很多功能能免費使用。"
+    },
+    {
+      "start": 50.07,
+      "end": 50.67,
+      "en": "Which is free.",
+      "zh": "而且是免費的。"
+    },
+    {
+      "start": 50.67,
+      "end": 53.07,
+      "en": "Can you ask you'd if you ask me.",
+      "zh": "要我說，這真的很棒。"
+    },
+    {
+      "start": 53.31,
+      "end": 55.14,
+      "en": "Like the automated scanning?",
+      "zh": "例如自動掃描。"
+    },
+    {
+      "start": 55.14,
+      "end": 55.62,
+      "en": "Of course.",
+      "zh": "當然。"
+    },
+    {
+      "start": 55.62,
+      "end": 57.66,
+      "en": "That's an awesome thing that you can do.",
+      "zh": "這是非常棒的功能。"
+    },
+    {
+      "start": 58.05,
+      "end": 62.85,
+      "en": "Automated scanning, you see, which you really want to attack.",
+      "zh": "使用自動掃描時，可以選擇真正想測試的目標。"
+    },
+    {
+      "start": 63.17,
+      "end": 67.5,
+      "en": "Now, as you can see, I am in protected or safe mode.",
+      "zh": "可以看到，我目前在 Protected 或 Safe 模式。"
+    },
+    {
+      "start": 67.86,
+      "end": 69.48,
+      "en": "I'm in protected mode.",
+      "zh": "目前是在 Protected 模式。"
+    },
+    {
+      "start": 69.94,
+      "end": 75.95,
+      "en": "WhatsApp has four modes, so protected, safe, standard and attack.",
+      "zh": "ZAP 有四種模式：Protected、Safe、Standard 和 Attack。"
+    },
+    {
+      "start": 76.42,
+      "end": 83.58,
+      "en": "Now, as you can see right here, you have safe, which is no potentially dangerous operations are permitted",
+      "zh": "這裡可以看到，Safe 模式不允許任何可能有危險的操作，"
+    },
+    {
+      "start": 84.03,
+      "end": 95.75999999999999,
+      "en": "like spidering, active scanning, fuzzing for browsing, breaking and resending requests then protected, which only allows you to do it on the URLs that are in scope.",
+      "zh": "例如爬蟲、主動掃描、模糊測試、強制瀏覽、中斷與重新傳送請求。Protected 模式則只允許對範圍內的 URL 進行這些操作。"
+    },
+    {
+      "start": 96.33,
+      "end": 99.50999999999999,
+      "en": "Mean you have standard can do anything.",
+      "zh": "接著是 Standard 模式，可以執行所有操作。"
+    },
+    {
+      "start": 99.87,
+      "end": 107.22,
+      "en": "And then we have the attack which new notes that are in scope or actively scanned as soon as they are discovered.",
+      "zh": "Attack 模式則會在發現範圍內的新節點時，立即對它進行主動掃描。"
+    },
+    {
+      "start": 108,
+      "end": 116.43,
+      "en": "Now, as you can see, we have a context in what receptors different than what we have in burp suite and burp suite.",
+      "zh": "這裡還有情境，這也是 ZAP 和 Burp Suite 不同的地方。在 Burp Suite 中，"
+    },
+    {
+      "start": 116.43,
+      "end": 119.72999999999999,
+      "en": "We're used to setting our scope and our proxy options.",
+      "zh": "我們習慣設定測試範圍與代理選項。"
+    },
+    {
+      "start": 119.72999999999999,
+      "end": 127.38,
+      "en": "And here we set our scope and our context and we can add context or you can just do this on the default",
+      "zh": "這裡則是設定測試範圍與情境。可以新增情境，也可以直接使用預設"
+    },
+    {
+      "start": 127.38,
+      "end": 133.02,
+      "en": "context, but you can see that we include, and I would exclude from scope.",
+      "zh": "情境。可以看到這裡的納入與排除範圍設定。"
+    },
+    {
+      "start": 133.02,
+      "end": 138.96,
+      "en": "And here we also have technology that we can set up in here and authentication.",
+      "zh": "這裡還能設定技術種類與身分驗證。"
+    },
+    {
+      "start": 138.96,
+      "end": 142,
+      "en": "So this is really important is authentication.",
+      "zh": "身分驗證這一項非常重要。"
+    },
+    {
+      "start": 142,
+      "end": 149.79,
+      "en": "So for later on we can set up different users in here and can set a first user in here.",
+      "zh": "之後可以在這裡設定不同使用者，先新增第一位使用者。"
+    },
+    {
+      "start": 150.21,
+      "end": 152.04,
+      "en": "Session Management.",
+      "zh": "Session Management，工作階段管理。"
+    },
+    {
+      "start": 152.04,
+      "end": 153.87,
+      "en": "How sessions are managed.",
+      "zh": "也就是如何管理工作階段。"
+    },
+    {
+      "start": 153.93,
+      "end": 157.23,
+      "en": "We can set it up in here authorization.",
+      "zh": "都能在這裡設定，還有授權。"
+    },
+    {
+      "start": 157.5,
+      "end": 168.27,
+      "en": "We can say so this panel, we can configure how authorization, unauthorized requests are handled by the Web application, not that you're going to need to head off.",
+      "zh": "這個面板可以設定 Web 應用程式如何處理未獲授權的請求，不過目前不太需要用到。"
+    },
+    {
+      "start": 168.27,
+      "end": 176.13,
+      "en": "And we have some access control things that you can set up in here, custom pages and alert filters, but you're going to be needing those.",
+      "zh": "這裡還能設定存取控制、自訂頁面與警示篩選，但不太常用到。"
+    },
+    {
+      "start": 176.46,
+      "end": 188.13,
+      "en": "Most of the time is this include and excluding right here, we can also exclude certain materials from scanner, but usually it's to include any exclude in context that we're going to use.",
+      "zh": "大多數時候會用到這裡的納入與排除。也能從掃描器排除特定項目，但通常使用的是情境的納入與排除設定。"
+    },
+    {
+      "start": 188.67,
+      "end": 194.13,
+      "en": "Then we have our sites right here and as we browse this is going to fill up with different sites.",
+      "zh": "接著是這裡的網站清單，瀏覽時就會填入不同網站。"
+    },
+    {
+      "start": 194.13,
+      "end": 195.54,
+      "en": "We can show that as well.",
+      "zh": "也可以示範一下。"
+    },
+    {
+      "start": 195.54,
+      "end": 204.09,
+      "en": "Of course, we can do some manual exploration and we can add a URL in here that might not be in scope right now.",
+      "zh": "當然，可以手動探索，並在這裡加入目前可能不在範圍內的 URL。"
+    },
+    {
+      "start": 204.17000000000002,
+      "end": 204.85,
+      "en": "Expert.",
+      "zh": "講師的實驗網站"
+    },
+    {
+      "start": 206.11,
+      "end": 206.77,
+      "en": "Dot com.",
+      "zh": "（原字幕的網域名稱辨識不清）。"
+    },
+    {
+      "start": 206.77,
+      "end": 209.17000000000002,
+      "en": "For example, we can launch our browser.",
+      "zh": "例如，可以啟動瀏覽器。"
+    },
+    {
+      "start": 209.8,
+      "end": 220.3,
+      "en": "It's not in scope, but I'm going to put it in standard mode so that again, the need to at the moment and you can see that it's filling up already.",
+      "zh": "它不在範圍內，但我會切換到 Standard 模式，方便目前操作。可以看到資料已經開始填入。"
+    },
+    {
+      "start": 220.3,
+      "end": 222.02,
+      "en": "That's what I want to see.",
+      "zh": "這就是我想看到的。"
+    },
+    {
+      "start": 222.04,
+      "end": 228.4,
+      "en": "Now, as I learned from my browser, it's actually going to launch Firefox and it's going to open some sites.",
+      "zh": "啟動瀏覽器時，實際上會啟動 Firefox 並開啟一些網站。"
+    },
+    {
+      "start": 228.88,
+      "end": 234.34,
+      "en": "I can open this in the request and the response viewer as well, of course, as usual.",
+      "zh": "當然，也能照常在請求與回應檢視器中開啟。"
+    },
+    {
+      "start": 234.82,
+      "end": 242.89,
+      "en": "And up here I have some options on how I want to set those fields, upset those give that look here",
+      "zh": "上方有一些選項，可以設定這些欄位的顯示方式，來看看。"
+    },
+    {
+      "start": 243.25,
+      "end": 253.84,
+      "en": "and as you can see it was is trying to show me a lot of things is important but I can always set it up myself and show other things I want to see in here.",
+      "zh": "可以看到，ZAP 會嘗試顯示它認為重要的資訊，但也能自行設定，顯示想看的其他內容。"
+    },
+    {
+      "start": 254.29,
+      "end": 256.33,
+      "en": "Same for this window.",
+      "zh": "這個視窗也是一樣。"
+    },
+    {
+      "start": 256.69,
+      "end": 260.56,
+      "en": "And I can change the look of this window as well, of course.",
+      "zh": "當然，也能調整這個視窗的外觀。"
+    },
+    {
+      "start": 261.46,
+      "end": 263.44,
+      "en": "And same for this window.",
+      "zh": "這個視窗同樣如此。"
+    },
+    {
+      "start": 263.53,
+      "end": 266.35,
+      "en": "Now let's say I want to attack one of these websites.",
+      "zh": "假設我想測試其中一個網站。"
+    },
+    {
+      "start": 266.35,
+      "end": 268.72,
+      "en": "I can literally right click it and attack it.",
+      "zh": "直接按右鍵，選擇測試功能即可。"
+    },
+    {
+      "start": 269.35,
+      "end": 271.75,
+      "en": "Now I can spider that website.",
+      "zh": "可以對該網站啟動爬蟲。"
+    },
+    {
+      "start": 271.75,
+      "end": 278.65,
+      "en": "I can perform an active scan on the website for browsing its content discovery.",
+      "zh": "也能執行主動掃描；強制瀏覽則用來探索內容。"
+    },
+    {
+      "start": 279.04,
+      "end": 280.69,
+      "en": "Then we have port scans.",
+      "zh": "還有連接埠掃描。"
+    },
+    {
+      "start": 280.69,
+      "end": 290.74,
+      "en": "I check ajax spiders and fuzzing as well for browsing or it's not started on this website.",
+      "zh": "AJAX 爬蟲和模糊測試也都有。不過目前這個網站尚未啟動強制瀏覽。"
+    },
+    {
+      "start": 292.45,
+      "end": 301.96,
+      "en": "So the first browsing as you can see, we can look for directories or we can look for directories and children.",
+      "zh": "強制瀏覽可以搜尋目錄，也能搜尋目錄與其子目錄。"
+    },
+    {
+      "start": 301.96,
+      "end": 311.56,
+      "en": "We can include this in the context as well or include this site in context, the whole website we can",
+      "zh": "也可以把它加入情境，或把整個網站加入情境。"
+    },
+    {
+      "start": 311.83,
+      "end": 314.59,
+      "en": "run specific applications on here.",
+      "zh": "還能對它執行特定應用程式。"
+    },
+    {
+      "start": 314.59,
+      "end": 317.02,
+      "en": "That's not usually going to be important.",
+      "zh": "通常不太需要用到。"
+    },
+    {
+      "start": 317.32,
+      "end": 319.81,
+      "en": "Neither is this flag as context.",
+      "zh": "Flag as Context 這項也是如此。"
+    },
+    {
+      "start": 319.81,
+      "end": 330.34,
+      "en": "Excluding from context is something that we might do as well we might want is we can open this with the recent request and we send editor.",
+      "zh": "也可能會把它從情境中排除。另外，可以用重新傳送請求的編輯器開啟它。"
+    },
+    {
+      "start": 331.33,
+      "end": 333.1,
+      "en": "You can do some more things.",
+      "zh": "還能做更多事。"
+    },
+    {
+      "start": 333.1,
+      "end": 338.83,
+      "en": "Of course we can exclude this from specific tools, show this in the history tab.",
+      "zh": "例如從特定工具中排除，或在 History 分頁中顯示。"
+    },
+    {
+      "start": 339.01,
+      "end": 341.2,
+      "en": "We also have a history tab down here.",
+      "zh": "下方也有 History 分頁。"
+    },
+    {
+      "start": 341.2,
+      "end": 343.51,
+      "en": "Of course we can shoot that directly.",
+      "zh": "當然，可以直接顯示在那裡。"
+    },
+    {
+      "start": 344.44,
+      "end": 352.33,
+      "en": "We can manage to history tags, export all URLs to file, explore, export the selected URLs to file.",
+      "zh": "可以管理歷史記錄標籤、將所有 URL 匯出成檔案，或只匯出選取的 URL。"
+    },
+    {
+      "start": 352.52,
+      "end": 355.12,
+      "en": "Break in here we can break.",
+      "zh": "這裡是 Break，可以中斷。"
+    },
+    {
+      "start": 355.12,
+      "end": 365.29,
+      "en": "Of course we can add a break point and you will know that as interrupt to this break point and burp suite that will be your interrupter.",
+      "zh": "當然，可以新增中斷點。這相當於你熟悉的 Burp Suite 攔截功能。"
+    },
+    {
+      "start": 365.89,
+      "end": 370.94,
+      "en": "We use breakpoints in here and WhatsApp.",
+      "zh": "在 ZAP 中，我們使用中斷點。"
+    },
+    {
+      "start": 371.23,
+      "end": 378.4,
+      "en": "There's, of course, a lot more of these attacks that you can do for free as well.",
+      "zh": "當然，還有更多這類測試功能可以免費使用。"
+    },
+    {
+      "start": 378.82,
+      "end": 384.22,
+      "en": "You can also open the technology tab to see what technology is being used.",
+      "zh": "也能開啟 Technology 分頁，查看使用了哪些技術。"
+    },
+    {
+      "start": 384.76,
+      "end": 386.98,
+      "en": "You can use the access control tab.",
+      "zh": "可以使用 Access Control 分頁。"
+    },
+    {
+      "start": 386.98,
+      "end": 394.06,
+      "en": "If you have set up that authentication and those users, you can test for access control as well.",
+      "zh": "如果已設定身分驗證與使用者，也能測試存取控制。"
+    },
+    {
+      "start": 394.54,
+      "end": 396.85,
+      "en": "We have an automation tab here as well.",
+      "zh": "這裡還有 Automation 分頁。"
+    },
+    {
+      "start": 396.85,
+      "end": 402.46,
+      "en": "If you want to add there automations in here, that's a possibility.",
+      "zh": "想新增自動化流程，也可以在這裡操作。"
+    },
+    {
+      "start": 402.46,
+      "end": 411.52,
+      "en": "Of course, if you find so you can form a sober job, you can perform a spider job, a delete job.",
+      "zh": "例如可以執行不同工作，包括爬蟲工作和刪除工作。"
+    },
+    {
+      "start": 411.52,
+      "end": 420.25,
+      "en": "I can't really think of something useful right now, but it is possible to add one of these automations in here, of course, and then you can play it.",
+      "zh": "我現在一時想不到有用的例子，不過當然可以新增自動化工作，再執行它。"
+    },
+    {
+      "start": 421.54,
+      "end": 426.43,
+      "en": "One of the breakpoints that we were talking about right now, we don't have any enabled.",
+      "zh": "這裡是剛才提到的中斷點，目前沒有啟用任何中斷點。"
+    },
+    {
+      "start": 426.52,
+      "end": 433.36,
+      "en": "Then we can start our visitor as well as we'd like to open this up.",
+      "zh": "如果想開啟，也可以啟動 Fuzzer。"
+    },
+    {
+      "start": 433.36,
+      "end": 437.83,
+      "en": "We can get a new fuzzing interface.",
+      "zh": "會看到新的模糊測試介面。"
+    },
+    {
+      "start": 437.83,
+      "end": 443.95,
+      "en": "I'm not going to start my third right now, but we can set up the options that we need in here.",
+      "zh": "目前先不啟動 Fuzzer，不過可以在這裡設定需要的選項。"
+    },
+    {
+      "start": 444.74,
+      "end": 446.29,
+      "en": "HTP sessions.",
+      "zh": "HTTP 工作階段。"
+    },
+    {
+      "start": 446.29,
+      "end": 452.29,
+      "en": "That's not something we're going to use right now or is also not something we're going to use.",
+      "zh": "目前不會用到這項，另一項現在也不會用。"
+    },
+    {
+      "start": 452.29,
+      "end": 455.11,
+      "en": "But it is available parameters.",
+      "zh": "不過這些功能都有提供。接著是 Parameters。"
+    },
+    {
+      "start": 455.11,
+      "end": 458.68,
+      "en": "This is the parameter lists are really useful.",
+      "zh": "這個參數清單非常實用。"
+    },
+    {
+      "start": 458.68,
+      "end": 463.09000000000003,
+      "en": "Of course, then you have a port scan option.",
+      "zh": "另外還有連接埠掃描選項。"
+    },
+    {
+      "start": 463.09000000000003,
+      "end": 466.09000000000003,
+      "en": "If I want to, I can perform a port scan on here.",
+      "zh": "需要的話，可以在這裡執行連接埠掃描。"
+    },
+    {
+      "start": 466.69,
+      "end": 470.14,
+      "en": "I can look for reflection and this is the addition, of course.",
+      "zh": "也能尋找反射內容，這也是其中一項功能。"
+    },
+    {
+      "start": 471.43,
+      "end": 474.49,
+      "en": "Then I have this spider in here as well.",
+      "zh": "另外還有爬蟲。"
+    },
+    {
+      "start": 475.96,
+      "end": 480.28,
+      "en": "And as test results, I'm sorry about this in the background movie.",
+      "zh": "還有測試結果。抱歉，背景有些聲音。"
+    },
+    {
+      "start": 480.88,
+      "end": 483.01,
+      "en": "That's my coffee maker going off.",
+      "zh": "那是我的咖啡機在運作。"
+    },
+    {
+      "start": 483.43,
+      "end": 488.02,
+      "en": "Now, you can set up your proxy as well.",
+      "zh": "也可以設定代理伺服器。"
+    },
+    {
+      "start": 489.69,
+      "end": 491.43,
+      "en": "And your local proxies.",
+      "zh": "以及本機代理伺服器。"
+    },
+    {
+      "start": 492.44,
+      "end": 495.11,
+      "en": "So if you go into the options.",
+      "zh": "到 Options 選項中，"
+    },
+    {
+      "start": 496.09,
+      "end": 500.69,
+      "en": "And local Brooks is right here we can set up to proceed with the port.",
+      "zh": "這裡的 Local Proxies 可以設定代理與連接埠。"
+    },
+    {
+      "start": 500.87,
+      "end": 511.84,
+      "en": "Is something that we all know from burb sweet as well and here we can also set up different scanned things so that we do an automatic scan.",
+      "zh": "這也是 Burp Suite 裡大家熟悉的功能。另外，執行自動掃描時，也能設定不同掃描項目。"
+    },
+    {
+      "start": 512.14,
+      "end": 515.6,
+      "en": "We can set up active scan, as you can see here.",
+      "zh": "這裡可以設定主動掃描。"
+    },
+    {
+      "start": 515.92,
+      "end": 524.17,
+      "en": "We can set up how many hosts we want to scan concurrently and how many scanning threats we want to launch per host.",
+      "zh": "可以設定同時掃描多少主機，以及每台主機啟動多少掃描執行緒。"
+    },
+    {
+      "start": 524.65,
+      "end": 531.88,
+      "en": "This is important because you will find that some hosts allow a certain amount of request per second.",
+      "zh": "這很重要，因為有些主機會限制每秒允許的請求數。"
+    },
+    {
+      "start": 532.42,
+      "end": 538.27,
+      "en": "Well, that's something that you can use that you can set up right here, of course.",
+      "zh": "當然，這裡就能做相關設定。"
+    },
+    {
+      "start": 538.78,
+      "end": 543.25,
+      "en": "Now, you also have scan policies, as you can see right here.",
+      "zh": "還有掃描原則，可以在這裡看到。"
+    },
+    {
+      "start": 543.82,
+      "end": 547.21,
+      "en": "So let's look to set up scan policies.",
+      "zh": "來看看掃描原則的設定。"
+    },
+    {
+      "start": 551.09,
+      "end": 551.32,
+      "en": "Uh.",
+      "zh": "嗯。"
+    },
+    {
+      "start": 558.16,
+      "end": 566.74,
+      "en": "And should be able to find them in here, because in here it can also set up some kind of rules maybe.",
+      "zh": "應該能在這裡找到，因為這裡也能設定一些規則。"
+    },
+    {
+      "start": 568.39,
+      "end": 575.71,
+      "en": "And this can policy basically define how it's going to scan and how it's not going to scan.",
+      "zh": "掃描原則基本上就是定義如何掃描，以及哪些方式不掃描。"
+    },
+    {
+      "start": 576.19,
+      "end": 580.3,
+      "en": "So we have passive scan rules, but that's not what I'm looking for.",
+      "zh": "這裡有被動掃描規則，不過不是我要找的。"
+    },
+    {
+      "start": 580.78,
+      "end": 584.77,
+      "en": "Active scan input vector is also not what I'm looking for.",
+      "zh": "Active Scan Input Vectors 也不是我要找的。"
+    },
+    {
+      "start": 584.77,
+      "end": 595.63,
+      "en": "But in here it is also useful because in here it will tell a verb sweeps or something perhaps was Zep, of course, where to look for parameters.",
+      "zh": "不過這項也很實用，它會告訴 Burp Suite……應該說 OWASP ZAP，要到哪些位置尋找參數。"
+    },
+    {
+      "start": 595.63,
+      "end": 598.54,
+      "en": "Here we can set up to it Spider as well.",
+      "zh": "這裡也能設定爬蟲。"
+    },
+    {
+      "start": 598.93,
+      "end": 603.79,
+      "en": "This is the MTC as a rough token plug in that we can set up in here.",
+      "zh": "這是可在此設定的防 CSRF 權杖附加元件。"
+    },
+    {
+      "start": 605.11,
+      "end": 607.18,
+      "en": "Let's see, where do we have that?",
+      "zh": "看看，在哪裡呢？"
+    },
+    {
+      "start": 607.3,
+      "end": 617.62,
+      "en": "We also have if I upload by mistake or GCP sessions keyword language local Roxy's on this.",
+      "zh": "這裡還有檔案上傳、HTTP 工作階段、鍵盤、語言、本機代理等項目。"
+    },
+    {
+      "start": 619.54,
+      "end": 623.41,
+      "en": "It should be in here configurator scripts the.",
+      "zh": "應該就在這裡，設定腳本的地方。"
+    },
+    {
+      "start": 624.79,
+      "end": 626.46,
+      "en": "Well, I can't seem to find.",
+      "zh": "嗯，我好像找不到。"
+    },
+    {
+      "start": 626.51,
+      "end": 628.69,
+      "en": "No, but it's in here somewhere.",
+      "zh": "找不到，不過就在某個地方。"
+    },
+    {
+      "start": 629.71,
+      "end": 633.01,
+      "en": "Basically, you can set up the active scan.",
+      "zh": "基本上可以設定主動掃描"
+    },
+    {
+      "start": 634.84,
+      "end": 639.91,
+      "en": "Policies can't really find them right now, but that's okay.",
+      "zh": "原則。目前一時找不到，不過沒關係。"
+    },
+    {
+      "start": 640.75,
+      "end": 642.63,
+      "en": "I'll show them when I find them.",
+      "zh": "找到之後會再示範。"
+    },
+    {
+      "start": 643.12,
+      "end": 647.29,
+      "en": "At the end of the video, solos can pull as you can set them up.",
+      "zh": "影片最後會展示掃描原則，你可以設定它們。"
+    },
+    {
+      "start": 647.44,
+      "end": 649.81,
+      "en": "You can see the default policy right now.",
+      "zh": "可以看到目前有預設原則。"
+    },
+    {
+      "start": 650.23,
+      "end": 652,
+      "en": "And I have an excess policy.",
+      "zh": "另外我還有一個 XSS 原則。"
+    },
+    {
+      "start": 652.93,
+      "end": 663.67,
+      "en": "My excess policy is looking for very deep into cross-site scripting and my scan policy for the default",
+      "zh": "我的 XSS 原則會深入檢查跨網站指令碼，而預設的掃描原則"
+    },
+    {
+      "start": 663.67,
+      "end": 666.79,
+      "en": "is basically what is performed by default.",
+      "zh": "就是工具預設會執行的內容。"
+    },
+    {
+      "start": 667.06,
+      "end": 669.19,
+      "en": "By default, but was to set up.",
+      "zh": "是 OWASP ZAP 的預設設定。"
+    },
+    {
+      "start": 670.44,
+      "end": 677.4,
+      "en": "Besides that, you also have your ad manager and here you can see which add ons you have installed.",
+      "zh": "除此之外，還有附加元件管理員，可以看到已安裝哪些附加元件。"
+    },
+    {
+      "start": 677.4,
+      "end": 682.44,
+      "en": "And in here you can also open the market place to look for other plug ins.",
+      "zh": "這裡也能開啟 Marketplace，尋找其他外掛。"
+    },
+    {
+      "start": 683.67,
+      "end": 686.79,
+      "en": "You also have the more options in here.",
+      "zh": "這裡還有更多選項。"
+    },
+    {
+      "start": 686.81,
+      "end": 694.23,
+      "en": "Check for updates show flash enabled fields said the break on all the requests and responses.",
+      "zh": "檢查更新、顯示相關欄位，以及設定對所有請求與回應中斷。"
+    },
+    {
+      "start": 694.35,
+      "end": 698.94,
+      "en": "So if you want to set your breakpoints, it's possible with one click of a button.",
+      "zh": "所以只要按一下按鈕，就能設定中斷。"
+    },
+    {
+      "start": 699.27,
+      "end": 706.86,
+      "en": "This is your enter button from Burp Suite as you might know it at Custom HTP Breakpoint.",
+      "zh": "這相當於你熟悉的 Burp Suite 攔截按鈕。也能新增自訂 HTTP 中斷點。"
+    },
+    {
+      "start": 706.86,
+      "end": 710.73,
+      "en": "It's also possible scan policy manager.",
+      "zh": "還有 Scan Policy Manager。"
+    },
+    {
+      "start": 710.73,
+      "end": 713.1,
+      "en": "That's what we were looking for here.",
+      "zh": "這就是我們剛才要找的功能。"
+    },
+    {
+      "start": 713.1,
+      "end": 722.28,
+      "en": "We can add different scanning policies and as you can see, client browsing like Dom cross-site scripting, information gathering.",
+      "zh": "可以新增不同掃描原則。這裡有用戶端瀏覽器相關項目，例如 DOM 跨網站指令碼，以及資訊蒐集。"
+    },
+    {
+      "start": 722.37,
+      "end": 727.41,
+      "en": "This is what it's looking for, miscellaneous, this is all it's looking for.",
+      "zh": "這些就是它會檢查的內容；還有 Miscellaneous，這裡列出要檢查的所有項目。"
+    },
+    {
+      "start": 727.41,
+      "end": 733.14,
+      "en": "And you can set it threshold, you can set list ranked and quality.",
+      "zh": "可以設定門檻、強度，還有品質資訊。"
+    },
+    {
+      "start": 733.38,
+      "end": 740.73,
+      "en": "Well, the quality is set, but you can set your threshold and your strength and my access policy.",
+      "zh": "品質是固定的，但門檻與強度可以設定。接著看我的 XSS 原則。"
+    },
+    {
+      "start": 741.69,
+      "end": 743.01,
+      "en": "Open it for you guys.",
+      "zh": "開啟給大家看。"
+    },
+    {
+      "start": 743.43,
+      "end": 746.58,
+      "en": "You can see that this is all Dom based.",
+      "zh": "可以看到，這些都是 DOM 相關項目。"
+    },
+    {
+      "start": 747.99,
+      "end": 752.97,
+      "en": "Almost have nothing on from this I almost have nothing on from injections.",
+      "zh": "這部分我幾乎都沒開啟，注入類別也幾乎沒有啟用。"
+    },
+    {
+      "start": 753.6,
+      "end": 756.48,
+      "en": "Just closet lifting is on right here.",
+      "zh": "只有這裡的跨網站指令碼是啟用的。"
+    },
+    {
+      "start": 757.17,
+      "end": 760.5,
+      "en": "And then some sequel injection stuff, some miscellaneous.",
+      "zh": "還有一些 SQL 注入項目，以及其他雜項。"
+    },
+    {
+      "start": 761.04,
+      "end": 763.8,
+      "en": "But I tried to put a lot of things off here.",
+      "zh": "不過我盡量把很多項目關掉了。"
+    },
+    {
+      "start": 763.8,
+      "end": 770.97,
+      "en": "Well, I should put my cross-site scripting a lot stronger so we can put this to I basically.",
+      "zh": "跨網站指令碼的掃描強度應該再提高，所以基本上可以把"
+    },
+    {
+      "start": 772.83,
+      "end": 775.92,
+      "en": "All of these cross-site scripting vulnerabilities.",
+      "zh": "所有這些跨網站指令碼弱點的設定"
+    },
+    {
+      "start": 777.31,
+      "end": 785.08,
+      "en": "We should put these to high thresholds and insane strict cross-site scripting scanning.",
+      "zh": "改為 High 門檻，以及 Insane 強度的跨網站指令碼掃描。"
+    },
+    {
+      "start": 785.71,
+      "end": 788.44,
+      "en": "But we can make any policy that we want.",
+      "zh": "不過，可以建立任何想要的原則。"
+    },
+    {
+      "start": 788.44,
+      "end": 793.03,
+      "en": "We can give it a name, we can import and export policies as well.",
+      "zh": "可以命名，也能匯入與匯出原則。"
+    },
+    {
+      "start": 793.81,
+      "end": 797.92,
+      "en": "And it's basically the advantages of SAP.",
+      "zh": "以上基本上就是 ZAP 的優點。"
+    },
+    {
+      "start": 798.04,
+      "end": 802.69,
+      "en": "Now with SAP also has this is something cool that I haven't shown you guys.",
+      "zh": "ZAP 還有一個很酷、尚未向大家展示的功能。"
+    },
+    {
+      "start": 803.23,
+      "end": 810.19,
+      "en": "If you start up or SAP the browser, you will see that WASP SAP has a hood which shows these things",
+      "zh": "啟動 ZAP 瀏覽器時，會看到 OWASP ZAP 的 HUD，顯示"
+    },
+    {
+      "start": 810.19,
+      "end": 816.34,
+      "en": "about the website that you're currently on the page as you're currently on the website in total.",
+      "zh": "目前頁面以及整個網站的相關資訊。"
+    },
+    {
+      "start": 817.36,
+      "end": 819.82,
+      "en": "And that's what I would like to say about SAP.",
+      "zh": "這就是我想介紹的 ZAP。"
+    },
+    {
+      "start": 819.82,
+      "end": 831.7,
+      "en": "Now, if we decide to close was SAP we and was that we might have a oh this is also something that might",
+      "zh": "如果決定關閉 OWASP ZAP……對了，還有一個可能"
+    },
+    {
+      "start": 831.7,
+      "end": 832.57,
+      "en": "be interesting.",
+      "zh": "很有意思的功能。"
+    },
+    {
+      "start": 832.57,
+      "end": 839.68,
+      "en": "We can generate a report that's counting report as you can see but as you close is that it will ask",
+      "zh": "可以產生報告，這裡可以看到報告功能。不過關閉 ZAP 時，它會詢問"
+    },
+    {
+      "start": 839.68,
+      "end": 848.8,
+      "en": "do you want to save SAP or do you want to discard all of the resources and discarding all the resources what it means.",
+      "zh": "要儲存 ZAP 工作階段，還是捨棄所有資源。所謂捨棄所有資源，意思是，"
+    },
+    {
+      "start": 848.8,
+      "end": 860.37,
+      "en": "But as was said, basically start it a business server and everything that I see right now, if I save things any session, it says saving session.",
+      "zh": "OWASP ZAP 啟動時基本上會啟動伺服器；現在看到的內容，如果儲存到工作階段，就會顯示正在儲存工作階段。"
+    },
+    {
+      "start": 860.37,
+      "end": 863.23,
+      "en": "That is because it was SAP is persistent.",
+      "zh": "因為 OWASP ZAP 能持續保存資料。"
+    },
+    {
+      "start": 864.08,
+      "end": 870.71,
+      "en": "So that is really interesting because everything that I do right now is persisted throughout my session.",
+      "zh": "這非常有意思，因為我目前做的所有操作，都會在工作階段中保存。"
+    },
+    {
+      "start": 871.22,
+      "end": 873.12,
+      "en": "In fact, close it down right now.",
+      "zh": "現在如果把它關閉，"
+    },
+    {
+      "start": 873.56,
+      "end": 883.16,
+      "en": "You can see that I have some more resources, current automation plan that I'm going to lose if I discard this because I haven't saved it yet.",
+      "zh": "可以看到，如果捨棄，就會失去目前的自動化計畫等資源，因為我還沒儲存。"
+    },
+    {
+      "start": 883.79,
+      "end": 884.87,
+      "en": "I can do that.",
+      "zh": "這是可以做到的。"
+    },
+    {
+      "start": 884.93,
+      "end": 888.35,
+      "en": "Automation of you can save.",
+      "zh": "在 Automation 中，可以另外儲存"
+    },
+    {
+      "start": 888.35,
+      "end": 891.5,
+      "en": "Just plan separately, but I don't really want to.",
+      "zh": "這份計畫，但我並不想儲存。"
+    },
+    {
+      "start": 891.83,
+      "end": 893.05,
+      "en": "It's nothing interesting.",
+      "zh": "沒有什麼重要的內容。"
+    },
+    {
+      "start": 893.06,
+      "end": 894.2,
+      "en": "The rest is saved.",
+      "zh": "其他內容已經儲存。"
+    },
+    {
+      "start": 894.2,
+      "end": 895.79,
+      "en": "So I'm going to discard this.",
+      "zh": "所以這裡選擇捨棄。"
+    },
+    {
+      "start": 896.21,
+      "end": 902.71,
+      "en": "As you can see, it's a shutting down the server and database and that's basically was SAP.",
+      "zh": "可以看到，伺服器與資料庫正在關閉。這基本上就是 OWASP ZAP。"
+    },
+    {
+      "start": 902.75,
+      "end": 905.6,
+      "en": "So thank you very much for watching.",
+      "zh": "非常感謝收看。"
+    },
+    {
+      "start": 906.08,
+      "end": 912.8,
+      "en": "I hope you enjoyed I hope I was able to show you some of the features and convince you to at least try",
+      "zh": "希望你喜歡，也希望我能展示一些功能，讓你願意至少試試看，"
+    },
+    {
+      "start": 912.8,
+      "end": 918.23,
+      "en": "it because it's really it's an interesting replacement for Burp Suite.",
+      "zh": "因為它真的是 Burp Suite 很有意思的替代方案。"
+    },
+    {
+      "start": 918.41,
+      "end": 927.65,
+      "en": "It has a lot of features available that Burp Suite would have and it allows you to do a basic pan test.",
+      "zh": "它提供許多 Burp Suite 也有的功能，能讓你完成基本的滲透測試。"
+    },
+    {
+      "start": 927.65,
+      "end": 933.95,
+      "en": "In my opinion, it definitely supports you with all of the features that you need for a basic pan test.",
+      "zh": "我認為，它確實具備進行基本滲透測試所需的各種支援功能。"
+    },
+    {
+      "start": 935.26,
+      "end": 941.8,
+      "en": "Now, in my opinion is was as good as burp suite when it comes to active scanning.",
+      "zh": "那麼在主動掃描方面，我認為 OWASP ZAP 和 Burp Suite 一樣好嗎？"
+    },
+    {
+      "start": 943.67,
+      "end": 944.66,
+      "en": "But of course not.",
+      "zh": "當然不是。"
+    },
+    {
+      "start": 945.14,
+      "end": 955.64,
+      "en": "You're kind of asking me to compare people from all observe who spent their free time and energy into making it to free time.",
+      "zh": "這等於要我比較 OWASP 的貢獻者，他們投入自己的閒暇時間與精力，打造這個工具，"
+    },
+    {
+      "start": 955.64,
+      "end": 957.77,
+      "en": "Free energy into making it to.",
+      "zh": "用業餘時間與心力製作工具。"
+    },
+    {
+      "start": 958.22,
+      "end": 963.17,
+      "en": "Whereas you have was where she observes suite, which is a big organization.",
+      "zh": "另一邊則是 Burp Suite 背後的大型組織。"
+    },
+    {
+      "start": 963.56,
+      "end": 971.18,
+      "en": "Of course there are going to be more advanced when it comes to that stuff that if they weren't, I would be very surprised.",
+      "zh": "當然，他們在這方面會更先進。如果不是，我反而會很驚訝。"
+    },
+    {
+      "start": 971.6,
+      "end": 978.95,
+      "en": "But that doesn't mean that you shouldn't try to at least use both, because both are looking for different",
+      "zh": "但這不代表你不應該至少試著同時使用兩者，因為它們會尋找不同的"
+    },
+    {
+      "start": 978.95,
+      "end": 984.83,
+      "en": "things or as observers scanning for different things and bird be scanning for different things.",
+      "zh": "問題；OWASP ZAP 和 Burp Suite 掃描的項目不同。"
+    },
+    {
+      "start": 985.7,
+      "end": 992.81,
+      "en": "You should at least try both and compare the results and see if there's nothing in there that's not in the birth suite, in my opinion.",
+      "zh": "我認為至少應該試試兩者，比較結果，看看是否有 Burp Suite 沒有找到的內容。"
+    },
+    {
+      "start": 993.83,
+      "end": 996.38,
+      "en": "I hope you hope you guys like this video.",
+      "zh": "希望大家喜歡這支影片。"
+    },
+    {
+      "start": 996.38,
+      "end": 997.34,
+      "en": "I hope you enjoy it.",
+      "zh": "希望你看得開心。"
+    },
+    {
+      "start": 997.34,
+      "end": 999.55,
+      "en": "Let me know which you are going to use.",
+      "zh": "告訴我你打算使用哪一個。"
+    },
+    {
+      "start": 999.56,
+      "end": 1004.96,
+      "en": "Are you going to use burp suite or are you going to use WhatsApp after this video?",
+      "zh": "看完這支影片後，你會用 Burp Suite，還是 OWASP ZAP？"
+    },
+    {
+      "start": 1005.47,
+      "end": 1009.16,
+      "en": "Thank you very much for watching and I will see you in the next one.",
+      "zh": "非常感謝收看，下支影片見。"
+    },
+    {
+      "start": 1009.58,
+      "end": 1009.97,
+      "en": "Bye.",
+      "zh": "再見。"
+    },
+    {
+      "start": 1009.97,
+      "end": 1010.99,
+      "en": "Amazing hackers.",
+      "zh": "各位厲害的駭客。"
+    }
+  ]
+}

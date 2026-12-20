@@ -1,0 +1,631 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32142834",
+  "title": "004. Broken Access Control",
+  "section": 13,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a999f8a5d9ff1662c6e435334323b00b3ac6881a19d80fc075c3ac00131a1a2a",
+  "cues": [
+    {
+      "start": 0.45,
+      "end": 10.29,
+      "en": "Now let's go for the big one because we also have an access control plug in installed and with this we can test, as the name says, access control.",
+      "zh": "現在來看重頭戲。我們也安裝了存取控制外掛，顧名思義，就是用來測試存取控制。"
+    },
+    {
+      "start": 10.62,
+      "end": 21.36,
+      "en": "But the beautiful thing is we can specify like five, six, seven, eight, ten users and we can test access to control all at the click of a single button once we have everything initialized.",
+      "zh": "最棒的是，可以指定五、六、七、八，甚至十個使用者；一切初始化完成後，只要按一下，就能測試所有使用者的存取控制。"
+    },
+    {
+      "start": 21.54,
+      "end": 23.07,
+      "en": "Very beautiful to set up.",
+      "zh": "這樣的設定很棒。"
+    },
+    {
+      "start": 23.49,
+      "end": 24.99,
+      "en": "So let's give that a try.",
+      "zh": "來試試看。"
+    },
+    {
+      "start": 25.35,
+      "end": 33.93,
+      "en": "If we move to hex dot com slash she's book for now just head expert dot com slash cheese book we can",
+      "zh": "先到這個練習網站的 Cheese book 頁面，"
+    },
+    {
+      "start": 33.93,
+      "end": 43.35,
+      "en": "see a few items and first of all I'm going to click around a little bit and I'm going to see if I can generate some data.",
+      "zh": "可以看到幾個項目。首先，我會到處點選，看看能不能產生一些資料。"
+    },
+    {
+      "start": 43.35,
+      "end": 47.25,
+      "en": "This is important because I need those URLs.",
+      "zh": "這很重要，因為我需要這些 URL。"
+    },
+    {
+      "start": 47.25,
+      "end": 54.76,
+      "en": "So if I have it, for example, if I know that this is my high privileged user and this is the number",
+      "zh": "例如，假設我知道這是高權限使用者，而這裡是測試項目的編號，"
+    },
+    {
+      "start": 54.76,
+      "end": 60.21,
+      "en": "of test, okay, I should be able to access that, but I can set that up later.",
+      "zh": "好，應該可以存取，但這些設定可以稍後再處理。"
+    },
+    {
+      "start": 61.05,
+      "end": 62.79,
+      "en": "I'm just going to click around.",
+      "zh": "我先到處點選。"
+    },
+    {
+      "start": 62.79,
+      "end": 67.68,
+      "en": "I'm just going to see that I have everything noted down.",
+      "zh": "確認所有內容都有記錄下來。"
+    },
+    {
+      "start": 67.68,
+      "end": 72.15,
+      "en": "Make sure that you've clicked on everything, that you've explored everything.",
+      "zh": "確保每個地方都點過、每個地方都探索過。"
+    },
+    {
+      "start": 72.48,
+      "end": 84.42,
+      "en": "Normally you can just start your spider as well if you're logged in, because now that I'm locked in, I can start my spider from here and I can have some more items in scope very easily.",
+      "zh": "如果已經登入，通常也可以直接啟動爬蟲。現在已登入，就能從這裡啟動，輕鬆把更多項目納入範圍。"
+    },
+    {
+      "start": 84.87,
+      "end": 88.5,
+      "en": "Now, as you will see, where is it?",
+      "zh": "接著你會看到……在哪裡？"
+    },
+    {
+      "start": 88.5,
+      "end": 89.82,
+      "en": "Slash cheese book.",
+      "zh": "就是 /cheese book。"
+    },
+    {
+      "start": 90.27,
+      "end": 93.3,
+      "en": "All of these URLs are filling up right now.",
+      "zh": "所有這些 URL 現在都陸續填進來了。"
+    },
+    {
+      "start": 93.93,
+      "end": 95.34,
+      "en": "All fine and dandy.",
+      "zh": "一切順利。"
+    },
+    {
+      "start": 96.21000000000001,
+      "end": 97.32,
+      "en": "What was that for?",
+      "zh": "這是為了什麼？"
+    },
+    {
+      "start": 97.32,
+      "end": 98.43,
+      "en": "You might be wondering.",
+      "zh": "你可能會想問。"
+    },
+    {
+      "start": 98.72999999999999,
+      "end": 107.4,
+      "en": "Well, now that I have all of my URLs in the set, I can very easily define a new context from this.",
+      "zh": "現在 ZAP 裡已經有所有 URL，就能很容易地以此定義新情境。"
+    },
+    {
+      "start": 107.4,
+      "end": 111.6,
+      "en": "So I right click it, I click create new context.",
+      "zh": "按右鍵，選擇建立新情境。"
+    },
+    {
+      "start": 111.96000000000001,
+      "end": 112.68,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 112.86,
+      "end": 114.18,
+      "en": "And that is like context.",
+      "zh": "這就是情境。"
+    },
+    {
+      "start": 114.18,
+      "end": 124.83,
+      "en": "I'm here for cheese book and here I have an inclusion in context which is only the cheese book URL and then I can define users on here.",
+      "zh": "這裡是 Cheese book，納入情境的範圍只有 Cheese book 的 URL，接著可以在這裡定義使用者。"
+    },
+    {
+      "start": 125.22,
+      "end": 128.79,
+      "en": "Now you might be wondering, okay, how do I define users?",
+      "zh": "你可能會問，要怎麼定義使用者？"
+    },
+    {
+      "start": 128.79,
+      "end": 133.44,
+      "en": "Well, first of all, you need to define how you authenticate on here.",
+      "zh": "首先，需要先定義在這裡進行身分驗證的方式。"
+    },
+    {
+      "start": 133.86,
+      "end": 139.26,
+      "en": "And we saw that we can authenticate with a form based authentication.",
+      "zh": "先前已看過，可以使用表單式身分驗證。"
+    },
+    {
+      "start": 139.59,
+      "end": 143.67000000000002,
+      "en": "Let's look at that again because we need that URL anyway.",
+      "zh": "再看一次，反正我們也需要那個 URL。"
+    },
+    {
+      "start": 143.67000000000002,
+      "end": 145.02,
+      "en": "And this is our hero.",
+      "zh": "這就是該 URL。"
+    },
+    {
+      "start": 145.02,
+      "end": 150.39,
+      "en": "And the fields in here, the data is username and password.",
+      "zh": "這裡欄位的資料是 username 與 password。"
+    },
+    {
+      "start": 150.78,
+      "end": 158.82,
+      "en": "I can see that if I look at my identifiers of my fields, one is username and the other one was password.",
+      "zh": "查看欄位的識別名稱，就能看到一個是 username，另一個是 password。"
+    },
+    {
+      "start": 159.54,
+      "end": 162.46,
+      "en": "If that is, it's not always them.",
+      "zh": "不過不一定每次都會相同。"
+    },
+    {
+      "start": 162.48,
+      "end": 166.47,
+      "en": "Those things are going to be the exact same as the parameters.",
+      "zh": "這些名稱會對應到參數。"
+    },
+    {
+      "start": 166.82999999999998,
+      "end": 178.5,
+      "en": "I can look at my network tab and look at the specific request as well, or I can literally just look and I can look here and these are my parameters now as you can see, username and password.",
+      "zh": "也可以查看 Network 分頁中的特定請求，或直接看這裡。這就是目前的參數：username 與 password。"
+    },
+    {
+      "start": 178.89,
+      "end": 183.45,
+      "en": "So when I'm here this year, I'm just going to copy that.",
+      "zh": "在這裡時，我就把這個 URL 複製下來。"
+    },
+    {
+      "start": 183.93,
+      "end": 191.4,
+      "en": "Then I'm going to go to my context for Cheese book and I'm going to go to the authentication and sell it to forum based authentication.",
+      "zh": "接著到 Cheese book 的情境，進入身分驗證，設定為 Form-based Authentication。"
+    },
+    {
+      "start": 192,
+      "end": 197.19,
+      "en": "Now I have to log in form and I know which parameters I need, right?",
+      "zh": "現在已經有登入表單，也知道需要哪些參數，對吧？"
+    },
+    {
+      "start": 197.19,
+      "end": 202.32,
+      "en": "Username and password, username and password.",
+      "zh": "就是 username 與 password，使用者名稱和密碼。"
+    },
+    {
+      "start": 202.89,
+      "end": 208.65,
+      "en": "And then the username parameters of course, username and password, interest password.",
+      "zh": "使用者名稱參數當然是 username，密碼參數是 password。"
+    },
+    {
+      "start": 209.19,
+      "end": 211.11,
+      "en": "So that's perfect already.",
+      "zh": "這樣就很完整了。"
+    },
+    {
+      "start": 211.11,
+      "end": 213.87,
+      "en": "I don't really have to set up anything more than that.",
+      "zh": "不太需要再設定其他東西。"
+    },
+    {
+      "start": 214.35,
+      "end": 220.53,
+      "en": "Only a couple of things that I have to do of course, is add users now and one of them is going to be",
+      "zh": "當然，還有幾件事要做，就是新增使用者。其中一個是"
+    },
+    {
+      "start": 220.53,
+      "end": 227.52,
+      "en": "the text user which has username test both or test you can throw in any user you'd like in here.",
+      "zh": "test 使用者，使用者名稱與密碼都是 test。你也可以加入任何想用的使用者。"
+    },
+    {
+      "start": 227.97,
+      "end": 237.81,
+      "en": "And I'm just going to add to one for now and then I'm going to click, okay, so all of this saves and open up my access control module.",
+      "zh": "目前先加入一個，然後按 OK 儲存所有設定，再開啟 Access Control 模組。"
+    },
+    {
+      "start": 238.56,
+      "end": 243.6,
+      "en": "Now in here I have to define what context I'm going to run this on right now.",
+      "zh": "在這裡，需要定義這次要對哪個情境執行。"
+    },
+    {
+      "start": 243.6,
+      "end": 252.15,
+      "en": "I'm going to run it on the cheese book context and then when it click Run, it's going to ask me What users do I want to run?",
+      "zh": "我會選 Cheese book 情境；按 Run 時，就會詢問要使用哪些使用者執行。"
+    },
+    {
+      "start": 252.15,
+      "end": 261.3,
+      "en": "This s and I can run this as a test user and the unauthenticated user, but you might be wondering what is that actually checking right now?",
+      "zh": "可以選 test 使用者與未驗證使用者。但你可能會問，目前到底在檢查什麼？"
+    },
+    {
+      "start": 261.3,
+      "end": 262.56,
+      "en": "What is the testing?",
+      "zh": "在測什麼？"
+    },
+    {
+      "start": 262.92,
+      "end": 272.22,
+      "en": "Well, we can set it up as well, because since we have the context in here, we can see, okay, what",
+      "zh": "這也可以設定。因為這裡已經有情境，可以看到"
+    },
+    {
+      "start": 272.22,
+      "end": 280.05,
+      "en": "is in context, all of these different items that are in context and then we can give it a run through.",
+      "zh": "情境內的所有不同項目，然後逐一檢查。"
+    },
+    {
+      "start": 281.52,
+      "end": 288.72,
+      "en": "As test indicated, for example, we can start it and it's going to populate that.",
+      "zh": "例如以 test 身分驗證的方式啟動，讓它填入項目。"
+    },
+    {
+      "start": 289.32,
+      "end": 292.2,
+      "en": "I've set up my scope incorrectly.",
+      "zh": "我把範圍設錯了。"
+    },
+    {
+      "start": 292.2,
+      "end": 292.92,
+      "en": "I've noticed.",
+      "zh": "剛才注意到了。"
+    },
+    {
+      "start": 293.52,
+      "end": 295.26,
+      "en": "So let's go back to the.",
+      "zh": "所以回到……"
+    },
+    {
+      "start": 297.06,
+      "end": 297.69,
+      "en": "Or is it?",
+      "zh": "在哪裡？"
+    },
+    {
+      "start": 299.53,
+      "end": 301.3,
+      "en": "Good that you guys see this as well.",
+      "zh": "讓大家也看到這種情況很有幫助。"
+    },
+    {
+      "start": 301.3,
+      "end": 303.79,
+      "en": "So include from context is gone.",
+      "zh": "Include in Context 的內容不見了。"
+    },
+    {
+      "start": 304.51,
+      "end": 307.34,
+      "en": "I don't know where it went in context.",
+      "zh": "不知道原本的情境內容去哪了。"
+    },
+    {
+      "start": 307.36,
+      "end": 309.52,
+      "en": "Just gonna copy this.",
+      "zh": "直接把這個複製下來。"
+    },
+    {
+      "start": 310.7,
+      "end": 317.42,
+      "en": "And then it's a little bit expert dot com slash g boop.",
+      "zh": "然後填入這個練習站的 Cheese book 路徑。"
+    },
+    {
+      "start": 317.84,
+      "end": 318.6,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 319.52,
+      "end": 321.44,
+      "en": "Add that to my context again.",
+      "zh": "重新把它加入情境。"
+    },
+    {
+      "start": 323.02,
+      "end": 325.54,
+      "en": "That is strange that we didn't have that anymore.",
+      "zh": "原本的設定竟然不見了，真奇怪。"
+    },
+    {
+      "start": 325.54,
+      "end": 327.07,
+      "en": "But now we should be.",
+      "zh": "但現在應該可以了。"
+    },
+    {
+      "start": 327.07,
+      "end": 332.92,
+      "en": "If we look at the access control rules, we should be able to see those again.",
+      "zh": "查看存取控制規則，應該就能再看到那些項目。"
+    },
+    {
+      "start": 332.93,
+      "end": 333.43,
+      "en": "Perfect.",
+      "zh": "很好。"
+    },
+    {
+      "start": 333.97,
+      "end": 334.72,
+      "en": "Know where that went?",
+      "zh": "不知道剛才跑去哪了。"
+    },
+    {
+      "start": 334.72,
+      "end": 339.22,
+      "en": "But now in you guys know how to troubleshoot this a little bit as well.",
+      "zh": "但現在大家也知道該怎麼稍微排除這種問題。"
+    },
+    {
+      "start": 339.22,
+      "end": 342.73,
+      "en": "If you don't see anything here but your site three is filled up.",
+      "zh": "如果這裡什麼都沒有，但網站樹狀清單已經有內容，"
+    },
+    {
+      "start": 343.09000000000003,
+      "end": 344.98,
+      "en": "Go look at your contexts.",
+      "zh": "就去檢查情境。"
+    },
+    {
+      "start": 345.4,
+      "end": 349.42,
+      "en": "So right now, everything here is inherited.",
+      "zh": "目前這裡的所有項目都是 Inherited。"
+    },
+    {
+      "start": 349.45,
+      "end": 350.40999999999997,
+      "en": "What does that mean?",
+      "zh": "這是什麼意思？"
+    },
+    {
+      "start": 350.74,
+      "end": 354.64,
+      "en": "It means that it is inherited from the item above it.",
+      "zh": "代表繼承上層項目的設定。"
+    },
+    {
+      "start": 354.79,
+      "end": 360.91,
+      "en": "Now this user is a specific user authenticated user.",
+      "zh": "現在這個是特定的已驗證使用者。"
+    },
+    {
+      "start": 361.27,
+      "end": 370.12,
+      "en": "Let's say that by default they are denied access to everything except to the login page and to the home page.",
+      "zh": "假設預設拒絕它存取所有內容，只有登入頁與首頁例外。"
+    },
+    {
+      "start": 370.24,
+      "end": 374.05,
+      "en": "So look and allow index.",
+      "zh": "所以允許 login 和 index。"
+    },
+    {
+      "start": 375.29,
+      "end": 378.17,
+      "en": "And register as well.",
+      "zh": "還有 register。"
+    },
+    {
+      "start": 379.08,
+      "end": 379.8,
+      "en": "There we go.",
+      "zh": "好了。"
+    },
+    {
+      "start": 381.54,
+      "end": 382.71,
+      "en": "And nothing else.",
+      "zh": "其他都不行。"
+    },
+    {
+      "start": 383.4,
+      "end": 388.17,
+      "en": "So everything by default is denied except for these items.",
+      "zh": "所以預設拒絕所有項目，只有這幾個例外。"
+    },
+    {
+      "start": 388.56,
+      "end": 390.96,
+      "en": "Now my test user is the other way around.",
+      "zh": "test 使用者則相反。"
+    },
+    {
+      "start": 390.97,
+      "end": 396.87,
+      "en": "He can normally access everything, but there are certain things that he cannot do.",
+      "zh": "通常可以存取所有內容，但有些事不能做。"
+    },
+    {
+      "start": 397.2,
+      "end": 400.95,
+      "en": "Like this create user he should not normally be able to do.",
+      "zh": "例如 create user，正常情況下不應該有權限執行。"
+    },
+    {
+      "start": 401.43,
+      "end": 404.75,
+      "en": "There might be some more items in the website as well.",
+      "zh": "網站上可能還有其他項目。"
+    },
+    {
+      "start": 404.79,
+      "end": 411.22,
+      "en": "Then it's up to me to go through the website to have a little bit of a look, see what I can find.",
+      "zh": "接著就得由我瀏覽網站，稍微查看能找到什麼。"
+    },
+    {
+      "start": 411.24,
+      "end": 420.63,
+      "en": "For example, if I go and look again at my apartment and username test and then I can view users right",
+      "zh": "例如再次回到應用程式，以 test 使用者查看，就能在這裡檢視使用者。"
+    },
+    {
+      "start": 420.63,
+      "end": 420.99,
+      "en": "here.",
+      "zh": "就在這裡。"
+    },
+    {
+      "start": 421.71,
+      "end": 426.6,
+      "en": "So if I click that, then I have another item in my scope.",
+      "zh": "按下去後，範圍內就多了一個項目。"
+    },
+    {
+      "start": 429.83,
+      "end": 438.98,
+      "en": "And if I said the access control to users of BHP, I should also get denied because the test user is",
+      "zh": "如果針對 users.php 設定存取控制，也應該被拒絕，因為 test 使用者"
+    },
+    {
+      "start": 438.98,
+      "end": 440.12,
+      "en": "not yet can use it.",
+      "zh": "不是那種具有相應權限的使用者。"
+    },
+    {
+      "start": 440.12,
+      "end": 442.28,
+      "en": "He shouldn't have access to this page.",
+      "zh": "它不應該能存取這個頁面。"
+    },
+    {
+      "start": 442.82,
+      "end": 451.46,
+      "en": "Now I can run this and when I do, if I can select my users, of course, and this is what I meant by",
+      "zh": "現在可以執行，當然要先選取使用者。這就是我說的，"
+    },
+    {
+      "start": 451.46,
+      "end": 455.93,
+      "en": "if I attend users, then I can test with ten users at the exact same time.",
+      "zh": "如果加入十個使用者，就能同時對十個使用者進行測試。"
+    },
+    {
+      "start": 456.47,
+      "end": 465.26,
+      "en": "And if it finds any violations of the things I've just defined, it's going to throw a high risk notification",
+      "zh": "如果發現違反剛才定義的規則，就會發出高風險通知，"
+    },
+    {
+      "start": 465.26,
+      "end": 473.9,
+      "en": "or high risk alert out there, which is freaking amazing because it allows me to test so many things by just defining them.",
+      "zh": "或高風險警示。這真的很棒，因為只要定義規則，就能測試這麼多內容。"
+    },
+    {
+      "start": 473.9,
+      "end": 478.31,
+      "en": "Once I can hand it over to my project and I can see you go.",
+      "zh": "定義一次後，就能交給專案，讓它繼續執行。"
+    },
+    {
+      "start": 478.43,
+      "end": 486.08,
+      "en": "You can keep on and keep on and keep on running this until infinity just reopen up this session and",
+      "zh": "你可以無限次反覆執行，只要重新開啟這個工作階段，"
+    },
+    {
+      "start": 486.08,
+      "end": 492.59,
+      "en": "by session I mean setup session, of course, then click run and you're automatically testing.",
+      "zh": "這裡指的當然是 ZAP 工作階段，再按 Run，就會自動進行測試。"
+    },
+    {
+      "start": 492.62,
+      "end": 493.7,
+      "en": "How cool is that?",
+      "zh": "是不是很酷？"
+    },
+    {
+      "start": 494.12,
+      "end": 498.02,
+      "en": "So that's it for the access control plugin for Zep.",
+      "zh": "ZAP 的存取控制外掛就介紹到這裡。"
+    },
+    {
+      "start": 498.05,
+      "end": 499.11,
+      "en": "Thank you very much.",
+      "zh": "非常感謝。"
+    },
+    {
+      "start": 499.13,
+      "end": 508.88,
+      "en": "And that's it for part one as well for the 40 free showcase of vulnerabilities in part to look at some",
+      "zh": "這也結束了第一部分，以及這次免費的弱點示範。第二部分會再看"
+    },
+    {
+      "start": 508.88,
+      "end": 514.37,
+      "en": "more issues with SAP on hex bird dot com and I'll see you guys in a bit.",
+      "zh": "練習網站上更多與 ZAP 相關的問題，等一下見。"
+    }
+  ]
+}

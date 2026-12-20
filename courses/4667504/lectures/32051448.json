@@ -1,0 +1,73 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051448",
+  "title": "008. Add-ons",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "41cf86cedc1009a95ee28b8c2219c29d5716ee7b5f5ea881ef1d6496f69a6e68",
+  "cues": [
+    {
+      "start": 1.8,
+      "end": 7.38,
+      "en": "We've seen this before a bit already, but we can also add an add ons as well, of course.",
+      "zh": "之前已經稍微看過，當然也能加入附加元件。"
+    },
+    {
+      "start": 7.8,
+      "end": 13.29,
+      "en": "There's quite a lot of add ons possible and as you can see, go through all of them.",
+      "zh": "可用的附加元件很多，可以逐一瀏覽。"
+    },
+    {
+      "start": 13.65,
+      "end": 17.49,
+      "en": "There's a few that I like, such as the X control tester.",
+      "zh": "有幾個我很喜歡，例如 Access Control Tester。"
+    },
+    {
+      "start": 17.79,
+      "end": 21.42,
+      "en": "That is one that I really like to scan as well.",
+      "zh": "這也是我很喜歡用來掃描的工具。"
+    },
+    {
+      "start": 22.17,
+      "end": 28.14,
+      "en": "But for the rest, I'm not a big fan of extensions and to think base functionality.",
+      "zh": "至於其他擴充功能，我沒有特別熱衷，因為我覺得基本功能"
+    },
+    {
+      "start": 28.53,
+      "end": 31.62,
+      "en": "It's already plenty of for what I need at that moment.",
+      "zh": "就已經足夠應付當時的需求。"
+    },
+    {
+      "start": 32.01,
+      "end": 39.5,
+      "en": "All-In-One Notes is also a good extension, of course, but for the rest it really depends on your personal preferences.",
+      "zh": "All-In-One Notes 當然也是不錯的擴充功能，其他就看個人偏好了。"
+    },
+    {
+      "start": 39.51,
+      "end": 45,
+      "en": "So I advise you to go through this, install some extensions and see where it goes.",
+      "zh": "建議瀏覽一下，安裝一些擴充功能，看看是否適合。"
+    },
+    {
+      "start": 45.51,
+      "end": 52.38,
+      "en": "Don't explore, install every single extension at once, of course, because that's going to be a huge memory hog.",
+      "zh": "當然，別一次安裝所有擴充功能，那會吃掉大量記憶體。"
+    },
+    {
+      "start": 52.77,
+      "end": 55.55,
+      "en": "You might need 32 gigabytes to run that thing.",
+      "zh": "可能得有 32 GB 記憶體才能跑得動。"
+    }
+  ]
+}

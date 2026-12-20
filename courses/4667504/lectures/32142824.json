@@ -1,0 +1,49 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32142824",
+  "title": "000 - Intro",
+  "section": 13,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "0e779f65679f33c9ce2ffd218c8a08dc6feecd0f2de07d7ed69bb4b143f90b57",
+  "cues": [
+    {
+      "start": 0.66,
+      "end": 1.11,
+      "en": "Hello.",
+      "zh": "大家好。"
+    },
+    {
+      "start": 1.17,
+      "end": 1.98,
+      "en": "Amazing hackers.",
+      "zh": "各位厲害的駭客。"
+    },
+    {
+      "start": 1.98,
+      "end": 3.18,
+      "en": "Hope you're all doing well today.",
+      "zh": "希望大家今天都過得很好。"
+    },
+    {
+      "start": 3.18,
+      "end": 10.32,
+      "en": "So we'll have a look at some practical demonstrations from Zepp as well, of course, because we can talk about all day long.",
+      "zh": "接著也會看看 ZAP 的實際示範，畢竟光說可以說上一整天。"
+    },
+    {
+      "start": 10.71,
+      "end": 14.58,
+      "en": "But I haven't built Oxford just to look pretty.",
+      "zh": "但我建立這個實驗網站，可不是只為了好看。"
+    },
+    {
+      "start": 14.58,
+      "end": 16.29,
+      "en": "So let's hack it, shall we?",
+      "zh": "所以，一起來測試它吧。"
+    }
+  ]
+}

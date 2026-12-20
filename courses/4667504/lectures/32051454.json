@@ -1,0 +1,97 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051454",
+  "title": "009. Manual browsing",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "56fa55f4a426b42c692c4d258a953a769334cb54b9336d2678825d1107cd3dbb",
+  "cues": [
+    {
+      "start": 1.11,
+      "end": 3.99,
+      "en": "Just like we seen automated scanning before.",
+      "zh": "就像先前看過的自動掃描一樣，"
+    },
+    {
+      "start": 3.99,
+      "end": 6.09,
+      "en": "We can also do manual scanning.",
+      "zh": "我們也可以進行手動掃描。"
+    },
+    {
+      "start": 6.48,
+      "end": 14.11,
+      "en": "A manual scanning will release which will enable us to get to know our heads.",
+      "zh": "手動掃描會啟用一個介面，讓我們認識 HUD，"
+    },
+    {
+      "start": 14.13,
+      "end": 17.79,
+      "en": "It's our heads up display whenever we go to website.",
+      "zh": "也就是瀏覽網站時出現的抬頭顯示介面。"
+    },
+    {
+      "start": 18.24,
+      "end": 22.11,
+      "en": "On the right side we will see some information about the site.",
+      "zh": "右邊會顯示網站相關資訊。"
+    },
+    {
+      "start": 22.11,
+      "end": 27.63,
+      "en": "On the left side, we will see some information about the page that we're on.",
+      "zh": "左邊則會顯示目前頁面的相關資訊。"
+    },
+    {
+      "start": 27.99,
+      "end": 34.95,
+      "en": "So information about the vulnerabilities that have been found that we can start to like the spider from",
+      "zh": "例如已發現的弱點資訊，也可以從這裡啟動爬蟲。"
+    },
+    {
+      "start": 34.95,
+      "end": 44.52,
+      "en": "this also really useful again, we can use Firefox or Chrome or we can set up our own browser or system",
+      "zh": "這同樣很實用。可以使用 Firefox、Chrome，或設定自己的瀏覽器，甚至系統瀏覽器"
+    },
+    {
+      "start": 44.52,
+      "end": 50.73,
+      "en": "even to go to the site, go right to the options menu.",
+      "zh": "前往網站。再到 Options 選單，"
+    },
+    {
+      "start": 51.15,
+      "end": 54.72,
+      "en": "We have some proxy local proxies as well.",
+      "zh": "裡面也有 Local Proxies。"
+    },
+    {
+      "start": 54.72,
+      "end": 57.27,
+      "en": "This is where you set up your proxy settings.",
+      "zh": "代理伺服器就是在這裡設定。"
+    },
+    {
+      "start": 57.63,
+      "end": 65.19,
+      "en": "If you want to change anything like your port number, for example, that is definitely a possibility.",
+      "zh": "例如想更改連接埠號碼，也完全可以。"
+    },
+    {
+      "start": 65.64,
+      "end": 68.7,
+      "en": "So that's where you change those items.",
+      "zh": "這些項目都在這裡調整。"
+    },
+    {
+      "start": 68.97,
+      "end": 75.36,
+      "en": "We can manually browse and we zap that as a possibility as well.",
+      "zh": "我們可以手動瀏覽，ZAP 也提供這項功能。"
+    }
+  ]
+}

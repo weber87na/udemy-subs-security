@@ -1,0 +1,103 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051406",
+  "title": "003. Site Tree",
+  "section": 4,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "808ddf38198f6bdbac1515a3251502277ca8bc4c9ea13117bc40138979a5daab",
+  "cues": [
+    {
+      "start": 0.67,
+      "end": 6.81,
+      "en": "Well, let's have a look at that side three at the left over here, because as you can see, when I'm",
+      "zh": "來看看左邊的網站樹狀清單，因為你可以看到，當我"
+    },
+    {
+      "start": 6.81,
+      "end": 14.16,
+      "en": "automatically scanning or manually exploring my application, then I can actually fill up my site three.",
+      "zh": "自動掃描或手動探索應用程式時，就會逐漸填入網站樹狀清單。"
+    },
+    {
+      "start": 14.46,
+      "end": 25.5,
+      "en": "And while I do that, I can right click it and I can perform an attack, for example, or I can automatically include it in context or the whole site.",
+      "zh": "這時可以按右鍵，例如執行攻擊，或將它加入情境，也可以納入整個網站。"
+    },
+    {
+      "start": 25.51,
+      "end": 34.32,
+      "en": "Of course, then I can run certain applications as they're configured to do so, or desktop native applications",
+      "zh": "當然，也能依設定執行特定應用程式，或桌面原生應用程式，"
+    },
+    {
+      "start": 34.32,
+      "end": 43.08,
+      "en": "like Linux, Mac OS flagging as contexts we can exclude as contexts of note.",
+      "zh": "例如 Linux、macOS 的程式。也可以將節點標記到情境中，或從情境排除。"
+    },
+    {
+      "start": 43.29,
+      "end": 48.87,
+      "en": "We cannot exclude this from the default context automatically, but we can include it.",
+      "zh": "這裡無法直接從 Default Context 自動排除，但可以加入。"
+    },
+    {
+      "start": 48.87,
+      "end": 53.04,
+      "en": "We will have to make another context to exclude automatically.",
+      "zh": "若要自動排除，就必須另外建立一個情境。"
+    },
+    {
+      "start": 53.58,
+      "end": 60.75,
+      "en": "Then we can open this year and the system's browser copy dos euros to the clipboard, which it can then",
+      "zh": "接著可以在系統瀏覽器開啟這個 URL，或把這些 URL 複製到剪貼簿，"
+    },
+    {
+      "start": 60.75,
+      "end": 71.61,
+      "en": "feed into other tools later on, such as, I don't know, SQL Matt for automatic testing we can leave this note, export all the URLs to a file.",
+      "zh": "之後交給其他工具，例如 sqlmap 進行自動測試。也能刪除這個節點，將所有 URL 匯出成檔案。"
+    },
+    {
+      "start": 71.94,
+      "end": 78.84,
+      "en": "Export only the selected URLs to the file we can break on there, which remember is the intercept.",
+      "zh": "或只匯出選取的 URL；也能在這裡設定中斷，記得這就是攔截功能。"
+    },
+    {
+      "start": 79.26,
+      "end": 89.16,
+      "en": "We can invoke certain scripts, we can add this script as well, and then we can expand and collapse all of the nodes.",
+      "zh": "可以呼叫特定指令碼，也能加入指令碼，再將所有節點展開或收合。"
+    },
+    {
+      "start": 89.16,
+      "end": 91.53,
+      "en": "That is not something too special.",
+      "zh": "這些都沒有什麼特別的。"
+    },
+    {
+      "start": 91.95,
+      "end": 96.36,
+      "en": "We can refresh the sites three and we can save the raw request.",
+      "zh": "可以重新整理網站樹狀清單，並儲存原始請求。"
+    },
+    {
+      "start": 96.66,
+      "end": 103.86,
+      "en": "And as you can see, our body depending on which notes we are and we can save this amount as well.",
+      "zh": "也可以依所在節點儲存本文，另外還能儲存這個項目（原字幕此處名稱不清）。"
+    },
+    {
+      "start": 104.28,
+      "end": 106.62,
+      "en": "So that's in our site three.",
+      "zh": "以上就是網站樹狀清單。"
+    }
+  ]
+}

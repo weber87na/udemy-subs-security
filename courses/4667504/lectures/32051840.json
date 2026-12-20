@@ -1,0 +1,79 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051840",
+  "title": "5 ways ZAP is better then Burp Suite",
+  "section": 14,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "e55a821ccab626b998ffe4ebadeb89adc11d824614e9814a41797275173a5624",
+  "cues": [
+    {
+      "start": 0.78,
+      "end": 4.65,
+      "en": "So let's talk about things that USB ZAP does better than burp suite.",
+      "zh": "來聊聊 OWASP ZAP 有哪些地方做得比 Burp Suite 好。"
+    },
+    {
+      "start": 4.98,
+      "end": 12.81,
+      "en": "Now obviously automated scanning for free is one of them, but you can also see this zap inside of my",
+      "zh": "很明顯，免費的自動掃描就是其中之一。另外也能看到我的"
+    },
+    {
+      "start": 12.81,
+      "end": 20.13,
+      "en": "screen right there in there and here I can very easily add this site to my scope as well.",
+      "zh": "畫面裡有 ZAP，在這裡也能輕鬆把網站加入測試範圍。"
+    },
+    {
+      "start": 20.16,
+      "end": 24.84,
+      "en": "From the left side, I can just click it and as you can see, it's out of scope right now.",
+      "zh": "從左側直接點選即可，可以看到目前還在範圍外。"
+    },
+    {
+      "start": 25.21,
+      "end": 27.63,
+      "en": "And current domain to scope is added.",
+      "zh": "將目前網域加入範圍，已經加入了。"
+    },
+    {
+      "start": 27.81,
+      "end": 38.94,
+      "en": "Please, while I'm exploring, you can see on the left side right there the statistics about the page related vulnerabilities found and what severity are.",
+      "zh": "探索網站時，左側會顯示目前頁面相關的弱點統計，以及發現的弱點與嚴重程度。"
+    },
+    {
+      "start": 39.24,
+      "end": 42.69,
+      "en": "And on the right side, we can see the same thing about the entire website.",
+      "zh": "右側也有相同資訊，不過是整個網站的統計。"
+    },
+    {
+      "start": 43.26,
+      "end": 45.72,
+      "en": "We can directly start spidering from here.",
+      "zh": "可以直接從這裡啟動爬蟲。"
+    },
+    {
+      "start": 48.95,
+      "end": 51.13,
+      "en": "And Zepp works contextually.",
+      "zh": "而且 ZAP 會依情境運作。"
+    },
+    {
+      "start": 51.14,
+      "end": 55.79,
+      "en": "So that means it's showing you only the things that it thinks are relevant at that time.",
+      "zh": "也就是只顯示它認為當下相關的資訊。"
+    },
+    {
+      "start": 56.12,
+      "end": 59.93,
+      "en": "Those are a few things that SAP gets better than better, in my opinion.",
+      "zh": "以上就是我認為 ZAP 做得比 Burp Suite 好的一些地方。"
+    }
+  ]
+}

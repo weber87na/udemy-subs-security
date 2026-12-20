@@ -1,0 +1,73 @@
+{
+  "courseId": "4667504",
+  "lectureId": "32051430",
+  "title": "006. Directory brute forcing",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1232bb5b736a2680fad0f8ffaa21e444932bd8a3d2fd79d368f13f474bedc2df",
+  "cues": [
+    {
+      "start": 0.64,
+      "end": 6.64,
+      "en": "Now we can also do something called Direct Route four and we have to right click again.",
+      "zh": "也能進行目錄暴力搜尋，同樣先按右鍵。"
+    },
+    {
+      "start": 7,
+      "end": 13.93,
+      "en": "This is paid button burp suite by the way we can there student pro that is we can right click and we",
+      "zh": "順帶一提，這在 Burp Suite 裡是付費功能，也就是 Pro 版才有。在右鍵選單中，"
+    },
+    {
+      "start": 13.93,
+      "end": 23.68,
+      "en": "can see first we are the site or directory and these are basically your directory route for things.",
+      "zh": "可以看到 Forced Browse Site 和 Forced Browse Directory，這些就是目錄暴力搜尋功能。"
+    },
+    {
+      "start": 23.68,
+      "end": 30.13,
+      "en": "You can pick a word list, you can pick a specific site and it's going to start working on that.",
+      "zh": "可以選擇字典檔與特定網站，接著工具就會開始處理。"
+    },
+    {
+      "start": 30.34,
+      "end": 34.54,
+      "en": "What is the difference between a site and a first Browse directory?",
+      "zh": "那麼，Forced Browse Site 與 Forced Browse Directory 有什麼不同？"
+    },
+    {
+      "start": 34.93,
+      "end": 42.25,
+      "en": "As you can see, there is a whole lot of difference there when it comes to settings and that is because",
+      "zh": "可以看到，兩者的設定差異很大，這是因為"
+    },
+    {
+      "start": 42.25,
+      "end": 48.25,
+      "en": "your Dirigo site is going to browse the entire site.",
+      "zh": "網站模式會搜尋整個網站，"
+    },
+    {
+      "start": 48.25,
+      "end": 53.56,
+      "en": "Where is your directory is literally going to just browse the one of those directories.",
+      "zh": "而目錄模式只會搜尋其中一個目錄。"
+    },
+    {
+      "start": 53.98,
+      "end": 58.45,
+      "en": "And of course we have the ability to browse there children as well.",
+      "zh": "當然，也可以連同子目錄一起搜尋。"
+    },
+    {
+      "start": 58.87,
+      "end": 69.01,
+      "en": "It's kind of in the name of course, but if you're not fully aware of it now, you know what those mean moments into the interrupt era.",
+      "zh": "名稱本身就有提示；如果原本不清楚，現在就知道它們的意思了。接著來看攔截功能。"
+    }
+  ]
+}
