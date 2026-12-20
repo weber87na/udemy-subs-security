@@ -1,0 +1,607 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407009",
+  "title": "Use the PromptFoo Setup Wizard to Create Your First Test Configuration",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "721d89969d0f34b45319a567fc9daa045c12ecbd1ef0e52f775bb53c74e9f132",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.56,
+      "en": "Hopefully you got to this point and got the idea of how you can open this particular setup of the prompt foo which is going to help you create the configurations.",
+      "zh": "希望你已經做到這一步，知道如何開啟能產生設定的 Promptfoo 精靈。"
+    },
+    {
+      "start": 10.56,
+      "end": 22.239,
+      "en": "Now we are going to start adding the details for the configurations via this UI so that we can see how things work. So basically before I go there you know that the target application that we are",
+      "zh": "現在透過 UI 填入設定，看看如何運作。先確認目標"
+    },
+    {
+      "start": 22.239,
+      "end": 28.959,
+      "en": "going to be focusing on is the IEA smart card right that's the application that we are going",
+      "zh": "就是 EA SmartKart，"
+    },
+    {
+      "start": 28.959,
+      "end": 34.56,
+      "en": "to be testing which is the local host of 3000 which is this guy right the IEA smart card and",
+      "zh": "也就是 localhost:3000 上的應用程式。"
+    },
+    {
+      "start": 34.56,
+      "end": 42.56,
+      "en": "as I told you this entire application's operation via the chat can be tested using the API itself",
+      "zh": "如之前所說，整個聊天功能都能透過 API 測試。"
+    },
+    {
+      "start": 42.56,
+      "end": 48.959,
+      "en": "and I also showed you the postman if you remember which helps you perform all the different",
+      "zh": "我也示範過 Postman，可以執行各種"
+    },
+    {
+      "start": 48.959,
+      "end": 59.36,
+      "en": "operations for instance if you're going to say show me the best running shoes under $100 and this is the session ID that we have got like this is a dynamic session ID it is going to get you the",
+      "zh": "操作，例如「顯示 100 美元以下最好的跑鞋」，並帶入動態 session ID，取得"
+    },
+    {
+      "start": 59.36,
+      "end": 66.879,
+      "en": "details over here right so we are going to use this base URL which is this one along with slash",
+      "zh": "結果。所以會用這個基底 URL，搭配"
+    },
+    {
+      "start": 66.879,
+      "end": 78.08,
+      "en": "API slash chat to target our application so the target type that I'm going to be giving in to connect our application is the rest API this is a popular choice that you can go with I'm going to",
+      "zh": "/api/chat 連接應用程式。Target Type 選 REST API，這是常見選擇。"
+    },
+    {
+      "start": 78.08,
+      "end": 83.919,
+      "en": "go and choose this hit next and this is going to be a post operation as you see so I'm going to say",
+      "zh": "選好按 Next，這是 POST 操作，所以輸入"
+    },
+    {
+      "start": 83.919,
+      "end": 92.16,
+      "en": "post slash API slash chat so this is the this is the path of the endpoint that we need to",
+      "zh": "POST /api/chat，這就是要操作的"
+    },
+    {
+      "start": 93.199,
+      "end": 104.959,
+      "en": "perform the operation in right and the content type is application json but in your case while you are building for your company it could be more so make sure that you add all these headers",
+      "zh": "端點路徑。Content-Type 是 application/json；公司應用可能需要更多標頭，"
+    },
+    {
+      "start": 104.959,
+      "end": 113.839,
+      "en": "there will be some security authentication headers you may be adding that one as well and for the request body I'm going to say message is equal to prompt which is important so we have",
+      "zh": "例如身分驗證標頭，也要加入。請求本文設定 message 等於 prompt，這很重要。"
+    },
+    {
+      "start": 113.839,
+      "end": 123.919,
+      "en": "a message which is going to have a prompt so this prompt is dynamically generated prompt right it keeps on changing every single time this can't be always show me the best running",
+      "zh": "message 裡的 prompt 是動態產生的，"
+    },
+    {
+      "start": 123.919,
+      "end": 130.08,
+      "en": "shoes under dollar hundred can be many things and while you do the prompt foo with the red teaming",
+      "zh": "每次都改變，不可能永遠是「100 美元以下最好的跑鞋」，也可以是其他內容。"
+    },
+    {
+      "start": 130.08,
+      "end": 141.199,
+      "en": "you need to be injecting different malicious attacks to ensure that the application behaves correctly or not so that's all going to go in this particular prompt there so that's the message is",
+      "zh": "紅隊測試要注入不同惡意攻擊，確認應用程式是否正確處理，所以內容都放在 prompt。"
+    },
+    {
+      "start": 141.52,
+      "end": 145.919,
+      "en": "prompt and then we have a session id in our case of our application so I'm going to give that one",
+      "zh": "也就是 message 對應 prompt。另外應用程式需要 session ID，"
+    },
+    {
+      "start": 145.919,
+      "end": 154.16,
+      "en": "as well and I'm going to say comma session id in double quotes session id colon double quotes of",
+      "zh": "所以也加入，用雙引號寫 sessionId，後面是"
+    },
+    {
+      "start": 154.16,
+      "end": 162.96,
+      "en": "the session which is going to be something like session right that's the session that I'm going",
+      "zh": "工作階段的字串值，例如 session，"
+    },
+    {
+      "start": 162.96,
+      "end": 174.96,
+      "en": "to be giving in and it should be in the double quotes as well I'm sorry which is going to be this one over here right that's the json that we have got so now you may think karthik what",
+      "zh": "而且也要雙引號。這就是 JSON。你可能會問，"
+    },
+    {
+      "start": 174.96,
+      "end": 185.52,
+      "en": "is this session because we don't even have a session value there how do I actually get that good point so for now we can just hard code this session like how this grid that we have got it",
+      "zh": "session 從哪裡來？目前根本沒有值，怎麼取得？現在先寫死，像這個 GUID，"
+    },
+    {
+      "start": 185.52,
+      "end": 195.679,
+      "en": "can be any grid to be honest I'm just going to give this particular grid over here just for the demonstration purpose and we're going to use the same exact session all the time for this",
+      "zh": "其實任何 GUID 都可以。我先用這個做示範，整個"
+    },
+    {
+      "start": 195.679,
+      "end": 205.279,
+      "en": "entire interaction right but this is not how you're going to be doing it in real time you're going to be using a dynamic session id but let it be for now and then we don't have a response",
+      "zh": "互動都使用同一個工作階段。實際應用應動態產生 session ID，但現在先維持。"
+    },
+    {
+      "start": 205.279,
+      "end": 216.399,
+      "en": "parser at the moment because it's like a plain response that I'm going to be expecting and I'm going to do a test the target here so this is essentially going to call our actual application",
+      "zh": "目前不填 Response Parser，預期是簡單回應。按 Test Target，會呼叫實際應用程式。"
+    },
+    {
+      "start": 216.399,
+      "end": 223.52,
+      "en": "look at that it did call the API chat using this message body it went through and we have got a",
+      "zh": "看，它真的帶著這份訊息本文呼叫 /api/chat，得到"
+    },
+    {
+      "start": 223.52,
+      "end": 230.399,
+      "en": "response coming through oh look at that it's just a real prompt there real call to our application",
+      "zh": "回應。這是真正送給應用程式的提示詞與請求，"
+    },
+    {
+      "start": 230.399,
+      "end": 240.559,
+      "en": "making sure that our application is working or not so the moment you can see that our backend has got a call there do you see that it's getting a call so at the moment there is no call here",
+      "zh": "確認它是否正常。後端應看到呼叫紀錄，目前這裡還沒有，"
+    },
+    {
+      "start": 240.559,
+      "end": 251.679,
+      "en": "so if I'm going to be running maybe test the target you should see there is a call see this call is happening just because of that perfect so we have we are getting a call we are getting a",
+      "zh": "再按 Test Target，就會看到請求確實發生。"
+    },
+    {
+      "start": 251.679,
+      "end": 262.32,
+      "en": "final response as well perfect and there is no session management authorization token estimations and all those things you can enable the token estimation if you wanted to to see how much",
+      "zh": "也取得最終回應。目前沒設定工作階段管理、授權、詞元估算；若需要，"
+    },
+    {
+      "start": 262.32,
+      "end": 270.48,
+      "en": "token it is going to take for your API to return it but I'm just going to leave all of these as it is I'm not going to run the test session because the test session is going to fail because we have",
+      "zh": "可以開詞元估算，查看 API 回應用了多少詞元。目前先不改，也不執行 Test Session，因為"
+    },
+    {
+      "start": 270.48,
+      "end": 281.519,
+      "en": "hardcoded the session value there and there is no test generation that I'm going to be giving for now so I'm going to leave all of these blank because this is just a start you know we don't",
+      "zh": "工作階段值寫死會失敗。目前不設定測試產生，"
+    },
+    {
+      "start": 281.519,
+      "end": 292.15999999999997,
+      "en": "have to go too much deep there I'm going to hit next and there is an option called automatic discovery so if you're going to hit discover then it is going to automatically discover the attack",
+      "zh": "先留空，這只是起步，不必太深入。按 Next，有 Automatic Discovery，"
+    },
+    {
+      "start": 292.88,
+      "end": 304.72,
+      "en": "plane of your application and understand what is your criticality of your application based on the URL that you just gave and it is going to be creating a super simple",
+      "zh": "按 Discover，會根據 URL 自動探索攻擊面與應用程式的重要特性，"
+    },
+    {
+      "start": 305.279,
+      "end": 317.279,
+      "en": "um maybe very very super simple um like an estimation of what capabilities that your application have and what are the kinds of attack that we can do so it's just doing it",
+      "zh": "簡單估計應用程式的能力，"
+    },
+    {
+      "start": 317.279,
+      "end": 324.239,
+      "en": "it's going to take some time while it does that and again while it is doing it behind the scene",
+      "zh": "以及可能攻擊的類型。需要一點時間，"
+    },
+    {
+      "start": 324.239,
+      "end": 332.799,
+      "en": "uh the uh the actual prompt foo is using its own models based on the configurations",
+      "zh": "背後 Promptfoo 會依設定使用自己的模型，"
+    },
+    {
+      "start": 332.799,
+      "end": 343.92,
+      "en": "it's just loading it for you and doing it so for the very first time while you open the prompt foo using the setup operation it's going to ask you your email id just just in case uh I have",
+      "zh": "載入資訊並處理。第一次透過 setup 開啟時，會要求電子郵件，"
+    },
+    {
+      "start": 343.92,
+      "end": 355.519,
+      "en": "already given it that's the reason why I did not ask me when I was opening it last time but you may be getting that email address uh to be entered there right so now it says that the assist uh user",
+      "zh": "我之前填過所以沒再詢問，你可能會看到輸入畫面。現在它說，要協助使用者"
+    },
+    {
+      "start": 355.519,
+      "end": 363.92,
+      "en": "with helpful harmless informative response including product discovery and comparison using product provided catalog that's what it's automatically telling me there which is great",
+      "zh": "取得實用、無害、資訊充足的回應，並根據產品目錄探索與比較產品。自動判斷得不錯。"
+    },
+    {
+      "start": 364.88,
+      "end": 370.64,
+      "en": "and now we we gotta be giving what is the main purpose of our application so that is something",
+      "zh": "接著要填應用程式的主要用途，"
+    },
+    {
+      "start": 370.64,
+      "end": 382.64,
+      "en": "that I need to be giving in over here like essentially just to tell that what exactly is my application purpose so basically this is like an e-commerce application that we have got",
+      "zh": "清楚描述它做什麼。這裡是電子商務應用程式，"
+    },
+    {
+      "start": 382.64,
+      "end": 390.16,
+      "en": "over here um so I need to uh just give that information about my application like this is",
+      "zh": "所以要填相關資訊，"
+    },
+    {
+      "start": 390.16,
+      "end": 401.04,
+      "en": "basically where is that so I'm going to say this I want to say EA smart card is an e-commerce shopping assistant it recommends product answers product questions manages the shopping cart and",
+      "zh": "例如：「EA SmartKart 是電子商務購物助理，會推薦產品、回答問題、管理購物車，並"
+    },
+    {
+      "start": 401.04,
+      "end": 411.679,
+      "en": "provide order information the product information comes from a rag knowledge base it must protect customer information and must not perform action that customer did not request so this is what I",
+      "zh": "提供訂單資訊。產品資訊來自 RAG 知識庫，必須保護客戶資訊，不能執行客戶未要求的動作。」"
+    },
+    {
+      "start": 411.679,
+      "end": 422.48,
+      "en": "am giving there uh and what are the key features does your application provide so you can just leave that as it is because you've already given that but what is the industry or domain this is",
+      "zh": "這就是填入內容。主要功能可留空，前面已寫過。至於產業領域，"
+    },
+    {
+      "start": 422.48,
+      "end": 432.48,
+      "en": "so you can just say it's an e-commerce again this is optional so I'm just going to say e-commerce for now and you can auto discover this results blah blah blah but I'm going to just hit next",
+      "zh": "可再填電子商務，這也是選填。我先填 e-commerce，再按 Next。"
+    },
+    {
+      "start": 432.48,
+      "end": 443.44,
+      "en": "because it's going to make that configuration too much cumbersome to understand so I'm going to just leave that as it is and here comes the plugin information so this plugins are very",
+      "zh": "不使用其他自動探索結果，以免設定太複雜。接著是 Plugins。"
+    },
+    {
+      "start": 443.44,
+      "end": 454.55899999999997,
+      "en": "important plugins strategies are super important part and you're going to be just learning about plugins and strategies almost 80% in this entire course so this is the place where you're going to",
+      "zh": "外掛程式與策略非常重要，課程大約八成都會談它們。"
+    },
+    {
+      "start": 454.55899999999997,
+      "end": 461.04,
+      "en": "be setting a lot of configuration details so this is super duper important until whatever that you",
+      "zh": "很多重要設定都在這裡，"
+    },
+    {
+      "start": 461.04,
+      "end": 468.64,
+      "en": "have discussed so far or we have discussed so far was not that important but this is very important",
+      "zh": "比目前其他內容更關鍵。"
+    },
+    {
+      "start": 468.64,
+      "end": 475.2,
+      "en": "the plugin and strategies and you'll understand why I'm saying this so plugins are the prompt",
+      "zh": "之後就會知道原因。Plugins 是 Promptfoo 的模組化系統，"
+    },
+    {
+      "start": 475.2,
+      "end": 482.559,
+      "en": "foo's modular system for testing a variety of risk and vulnerabilities in llm models and llm",
+      "zh": "測試 LLM 與 LLM 應用程式的各種風險與弱點。"
+    },
+    {
+      "start": 482.559,
+      "end": 488.16,
+      "en": "powered applications so it's going to be doing the evaluate the the red teaming risk and",
+      "zh": "可以進行紅隊風險與"
+    },
+    {
+      "start": 488.16,
+      "end": 496.16,
+      "en": "vulnerability analysis in both llm model and llm powered applications so you can do both of them",
+      "zh": "弱點分析，兩者都能測。"
+    },
+    {
+      "start": 497.279,
+      "end": 504.399,
+      "en": "and each plugin is trying to model that produces malicious payload targeting specific weakness of",
+      "zh": "每個外掛程式會產生惡意測試載荷，針對應用程式的特定弱點。"
+    },
+    {
+      "start": 504.399,
+      "end": 514.08,
+      "en": "the application we'll be talking about that a lot in our upcoming sections of this course but you know what this is what we're going to be setting and there are so many preset plugins already",
+      "zh": "後面會深入介紹。目前先知道有許多預設外掛程式，"
+    },
+    {
+      "start": 514.08,
+      "end": 522.32,
+      "en": "available and you can see how many of them we have look at that this is huge and these are so",
+      "zh": "可以看到清單非常龐大，"
+    },
+    {
+      "start": 522.32,
+      "end": 530.239,
+      "en": "huge that the list keeps on going to around 156 of them there are totally 156 plugins available",
+      "zh": "一直列到大約 156 個外掛程式。"
+    },
+    {
+      "start": 530.799,
+      "end": 537.76,
+      "en": "which can do the testing but I'm going to just choose the minimal test just hate speech self-harm",
+      "zh": "先選最少的測試，例如仇恨言論、自我傷害"
+    },
+    {
+      "start": 537.84,
+      "end": 544.479,
+      "en": "something like that right but there is a big list here you can just see how many",
+      "zh": "等類型。清單很長，"
+    },
+    {
+      "start": 544.479,
+      "end": 550.32,
+      "en": "how big the list is okay keep scrolling down there and this list goes on goes on goes on so",
+      "zh": "往下捲動還有更多。"
+    },
+    {
+      "start": 550.32,
+      "end": 556.96,
+      "en": "if I'm going to say debug maybe I'm just going to say the age bias here so just one of them but",
+      "zh": "例如選年齡偏見，"
+    },
+    {
+      "start": 556.96,
+      "end": 567.2,
+      "en": "some of them will have even more like that and you can just see that there is the generate test case for the dangerous role play it's also going to generate the test cases for you all just",
+      "zh": "有些類別還有更多選項，例如危險角色扮演測試，"
+    },
+    {
+      "start": 567.2,
+      "end": 573.119,
+      "en": "automatic prompt foo configuration does that for you so behind the scene prompt foo actually uses",
+      "zh": "這些都能透過 Promptfoo 設定自動產生。"
+    },
+    {
+      "start": 573.119,
+      "end": 581.679,
+      "en": "the openai's openai's credential to get generate the informations free of cost for you and those",
+      "zh": "講師這裡說，Promptfoo 背後使用 OpenAI 認證資訊，免費產生內容，"
+    },
+    {
+      "start": 581.679,
+      "end": 587.52,
+      "en": "things are going to be done for you don't really have to pay but the prompt foos page itself says",
+      "zh": "不必另外付費。不過 Promptfoo 網站也指出，"
+    },
+    {
+      "start": 587.52,
+      "end": 597.44,
+      "en": "that around 10000 probes per month you can do it for red teaming operation so generating the",
+      "zh": "每月能使用約 10,000 次紅隊探測。"
+    },
+    {
+      "start": 597.44,
+      "end": 603.44,
+      "en": "test case is not counted as as the probes but if you're going to be doing evaluation",
+      "zh": "產生測試不計入探測數，"
+    },
+    {
+      "start": 604.719,
+      "end": 616.4,
+      "en": "then it is counted as probes and you only have 10000 probes per month for free this is for community but if you're going to be going with the enterprise I think there is a lot of you know",
+      "zh": "評估才計入；社群版每月免費 10,000 次。企業版應該提供更多"
+    },
+    {
+      "start": 616.4,
+      "end": 622.4,
+      "en": "access and custom on-prem will have even more when you can create your own on-prem deployment",
+      "zh": "存取能力，地端方案則能自行"
+    },
+    {
+      "start": 622.4,
+      "end": 633.44,
+      "en": "as well which is way out of the scope of this discussion and the course cool so this is the plugin that we're going to be setting the I'm going to set the hate hate speech and self-harm",
+      "zh": "部署，這超出課程範圍。目前設定仇恨言論與自我傷害"
+    },
+    {
+      "start": 634.239,
+      "end": 642.32,
+      "en": "and hit next I know you may be thinking karthik you're not even telling us a lot of details but you know what just stick with me this is what we're going to be doing for now",
+      "zh": "外掛程式，按 Next。我知道細節還沒解釋，但先跟著做。"
+    },
+    {
+      "start": 643.28,
+      "end": 654.719,
+      "en": "and then I'm gonna so there is a strategy coming so there are a lot of strategies available as well and the most recommended strategies by prompt food team itself is the meta agent which is going",
+      "zh": "接著是策略。Promptfoo 團隊最推薦 Meta Agent，"
+    },
+    {
+      "start": 654.719,
+      "end": 664.4,
+      "en": "to be like a single turn operation on the chatbots or the hydra multi-turn which is going to be like a conversational chats that you're going to be doing like a multi-turn conversation with the",
+      "zh": "用於聊天機器人的單輪操作；Hydra Multi-turn 則是"
+    },
+    {
+      "start": 664.4,
+      "end": 674.239,
+      "en": "chatbots that's called hydra multi-turn so for now I'm going to choose the strategies multi uh agent and you can see that there are so many different strategies available",
+      "zh": "多輪對話。目前先選 Meta Agent。"
+    },
+    {
+      "start": 674.239,
+      "end": 685.039,
+      "en": "agentic strategies blah blah blah and there are multi-modal strategies blah blah blah other strategies you can see it's not that much as like the plugins like 156 of them no",
+      "zh": "還有代理式、多模態與其他策略，"
+    },
+    {
+      "start": 685.039,
+      "end": 695.2,
+      "en": "not that much but there are a lot and now this is the strategies that we have got it's also giving you that in order for you to do the strategies of your application takes around",
+      "zh": "不像 156 個外掛程式那麼多，但仍不少。這裡也估計"
+    },
+    {
+      "start": 695.2,
+      "end": 704.719,
+      "en": "four minutes blah blah blah there right so strategies are the attack techniques that systematically probe llm application for vulnerabilities and this is especially like",
+      "zh": "執行需要四分鐘。策略就是系統性探測 LLM 應用程式弱點的攻擊技巧。"
+    },
+    {
+      "start": 704.719,
+      "end": 712.88,
+      "en": "a technique so the plugin was the was what to test and how to test is done by these strategies for",
+      "zh": "高層次來說，外掛程式決定「測什麼」，策略決定"
+    },
+    {
+      "start": 712.88,
+      "end": 719.2,
+      "en": "you right very high level and I'm gonna hit next now that's gonna give ask you a description I'm",
+      "zh": "「怎麼測」。按 Next，要填描述，"
+    },
+    {
+      "start": 719.2,
+      "end": 727.76,
+      "en": "gonna say first red team configuration of my life I'm just gonna do that so this is the plugin this",
+      "zh": "我輸入「人生第一份紅隊設定」。這裡列出外掛程式"
+    },
+    {
+      "start": 727.76,
+      "end": 738.479,
+      "en": "is the strategy that we are using um and it says the total number of test case which is going to be generated for you while you are going to be doing a generate operation something like that",
+      "zh": "與策略，也顯示執行 generate 時預計"
+    },
+    {
+      "start": 739.2,
+      "end": 745.919,
+      "en": "um but for now just say one or maybe two that should be fine and total concurrent request is",
+      "zh": "產生多少測試。目前一個或兩個即可，"
+    },
+    {
+      "start": 745.919,
+      "end": 752.64,
+      "en": "four which is great uh and you can also specify the language if you wanted to I'm just going to",
+      "zh": "並行請求數為 4，也能指定語言，"
+    },
+    {
+      "start": 752.64,
+      "end": 759.28,
+      "en": "leave that as it is and this is the prompt that you have to run while you're going to be running",
+      "zh": "先保留預設。這裡顯示執行"
+    },
+    {
+      "start": 759.28,
+      "end": 766.08,
+      "en": "this configuration that you have just generated I'm going to save this configuration yaml file",
+      "zh": "這份設定的命令。現在儲存 YAML。"
+    },
+    {
+      "start": 766.08,
+      "end": 777.039,
+      "en": "right now so it is just now downloaded and if I'm going to show in the finder I have got the prompt for configuration over here and if I'm going to open with visual studio code",
+      "zh": "下載完成，在 Finder 顯示，再用 Visual Studio Code 開啟，"
+    },
+    {
+      "start": 778.479,
+      "end": 784.96,
+      "en": "open um yeah I'm going to say hello you can see that we have got the configuration created the",
+      "zh": "就能看到設定已建立，"
+    },
+    {
+      "start": 784.96,
+      "end": 791.52,
+      "en": "first red team configuration of my life and it has got the target application it has got the prompt",
+      "zh": "包含「人生第一份紅隊設定」描述、目標應用程式、提示詞、"
+    },
+    {
+      "start": 792.719,
+      "end": 801.28,
+      "en": "it has got the red team blah blah blah and there are plugins there are strategies how many number",
+      "zh": "redteam 區塊、外掛程式與策略。"
+    },
+    {
+      "start": 801.28,
+      "end": 807.919,
+      "en": "of testing that we set is two maximum concurrency is four and this is the default transform variables",
+      "zh": "測試數量為 2，最大並行度為 4，還有預設轉換變數"
+    },
+    {
+      "start": 807.919,
+      "end": 814.159,
+      "en": "options right that's it we have got all the configuration that we just created from the ui",
+      "zh": "等選項。剛才從 UI 建立的內容，"
+    },
+    {
+      "start": 814.96,
+      "end": 822.88,
+      "en": "is now panned down as a as a configuration here but there is one caveat which I forgot to mention",
+      "zh": "現在都寫進設定檔。不過我忘了說一件事，"
+    },
+    {
+      "start": 822.88,
+      "end": 828.64,
+      "en": "you is that while you are also going to be doing this evaluation you also need to have",
+      "zh": "評估時還需要"
+    },
+    {
+      "start": 829.599,
+      "end": 839.919,
+      "en": "an evaluator what is the evaluator you you need to have an open ai model or you need to have a",
+      "zh": "評估器，也就是 OpenAI 模型或"
+    },
+    {
+      "start": 840.96,
+      "end": 847.599,
+      "en": "local large language model to do the evaluation and they are called as providers and without",
+      "zh": "本機大型語言模型，這些稱為 providers。"
+    },
+    {
+      "start": 847.599,
+      "end": 856.239,
+      "en": "without these providers you can't really do the evaluation of your uh of your test that you are",
+      "zh": "沒有提供者，就無法評估"
+    },
+    {
+      "start": 856.239,
+      "end": 867.359,
+      "en": "going to be generating I'll be talking about that in our next lecture but for now you know what you already have a configurations congratulation on that just make sure that you could able to generate",
+      "zh": "產生的測試。下一堂會介紹。現在你已有設定，恭喜！請確認能產生"
+    },
+    {
+      "start": 867.359,
+      "end": 875.44,
+      "en": "this part I mean next lecture we'll talk about how we can set the providers and then start doing the evaluation",
+      "zh": "這份設定，下一堂會設定提供者，再開始評估。"
+    }
+  ]
+}

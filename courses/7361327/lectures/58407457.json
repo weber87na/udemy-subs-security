@@ -1,0 +1,235 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407457",
+  "title": "Connect Promptfoo to Your App Through an HTTP API",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "df0ff73eb173661436f61fb2fe16a61536dc7b7f655d8587cb7c796a0303e281",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.96,
+      "en": "so we have been talking about the targets as i told you before so i don't really have to go through a lot because we are already covering a lot of different variables that is required",
+      "zh": "之前已談過 targets，大多常用設定都介紹了，"
+    },
+    {
+      "start": 8.96,
+      "end": 19.84,
+      "en": "essentially you are going to be using this a lot more than you would actually with other additional fields in the targets in the configuration we have already done most of",
+      "zh": "實際上，比起其他額外欄位，你會更常用這些設定，"
+    },
+    {
+      "start": 19.84,
+      "end": 25.92,
+      "en": "them that you use 99% in your application testing but there are a few more important",
+      "zh": "涵蓋應用程式測試九成九的情況。不過還有幾個重要"
+    },
+    {
+      "start": 26.319,
+      "end": 32.88,
+      "en": "um important properties that you can use as well if you wanted to and one of them is the",
+      "zh": "屬性可以使用，其中一個"
+    },
+    {
+      "start": 32.88,
+      "end": 41.84,
+      "en": "validation status so you can just say validation sorry validation status something like this",
+      "zh": "是狀態驗證。我先說成 validation status，"
+    },
+    {
+      "start": 41.84,
+      "end": 50.479,
+      "en": "and this validation status you can actually set a status is greater than or equal to 200",
+      "zh": "可以設定 status 大於或等於 200，"
+    },
+    {
+      "start": 50.479,
+      "end": 60.4,
+      "en": "which means this is what is the actual expectation that you are looking for and make sure that the status is less than 300 so this is something like a javascript code that",
+      "zh": "並且小於 300，這就是預期範圍，相當於傳入一段 JavaScript。"
+    },
+    {
+      "start": 60.4,
+      "end": 66,
+      "en": "you are sending in over here for the validation status just to see sorry it's not validation",
+      "zh": "用來驗證狀態。更正名稱，"
+    },
+    {
+      "start": 66,
+      "end": 73.519,
+      "en": "it's validate status i'm sorry just to see that uh the validate status is always uh returning you",
+      "zh": "應該是 validateStatus，"
+    },
+    {
+      "start": 73.519,
+      "end": 80.16,
+      "en": "200 not beyond that so that it's not uh working as expected so you can do that one as well",
+      "zh": "確認回傳成功狀態；講師這裡又簡稱為 200。"
+    },
+    {
+      "start": 80.72,
+      "end": 86.08,
+      "en": "if you wanted to so this is another way of you doing it and in our company what we do is like",
+      "zh": "需要時可以這樣設定。公司裡常見的另一種做法，"
+    },
+    {
+      "start": 86.08,
+      "end": 93.12,
+      "en": "the url doesn't have to be hardcoded in here maybe that url can come from an env file so you can also",
+      "zh": "是不把 URL 寫死，而是從 .env 讀取，"
+    },
+    {
+      "start": 93.12,
+      "end": 100.319,
+      "en": "give something like this like env.backendurl and then default to this one so this could be even",
+      "zh": "例如 env.BACKEND_URL，並設定預設值，"
+    },
+    {
+      "start": 100.319,
+      "end": 106.63900000000001,
+      "en": "more better as well so this is another way of how you can do this one and i'm actually modifying",
+      "zh": "這樣可能更好，是另一種方式。我現在都修改"
+    },
+    {
+      "start": 106.63900000000001,
+      "end": 113.919,
+      "en": "all this code within the section two files over here so it will be better i believe if we have",
+      "zh": "section2 的檔案，不過為了方便參考，"
+    },
+    {
+      "start": 113.919,
+      "end": 119.919,
+      "en": "a section three just for the reference purpose that you can use it for so what i'm going to do",
+      "zh": "最好建立 section3，"
+    },
+    {
+      "start": 119.919,
+      "end": 126.319,
+      "en": "is go here create a folder called a section two i'm sorry section three something like that",
+      "zh": "所以到這裡新增資料夾，原先說 section2，更正為 section3，"
+    },
+    {
+      "start": 127.12,
+      "end": 134.639,
+      "en": "and i'm going to move in this casendo code paste it over here and we can just say",
+      "zh": "再把 Crescendo 設定複製過來，"
+    },
+    {
+      "start": 135.679,
+      "end": 145.839,
+      "en": "prompt full config of probably uh what do you want to name this as probably a target something like",
+      "zh": "設定檔名稱可以加上 target，"
+    },
+    {
+      "start": 145.839,
+      "end": 152.16,
+      "en": "that so that way it's even more straightforward just for you to understand and this guy we can",
+      "zh": "讓用途更清楚。原本那份"
+    },
+    {
+      "start": 152.16,
+      "end": 160,
+      "en": "just leave that as it is completely you don't need this discussion that we were doing here",
+      "zh": "先維持，不需要這裡的討論內容。"
+    },
+    {
+      "start": 160,
+      "end": 171.91899999999998,
+      "en": "i'm going to close them all just reduce the confusion and we are here right so you can see that this is the url that we can actually use in target as well so this env.backendurl when it",
+      "zh": "關閉其他檔案減少混淆。這就是 target 使用的 URL，其中 env.BACKEND_URL"
+    },
+    {
+      "start": 171.91899999999998,
+      "end": 178.07999999999998,
+      "en": "comes in is going to be from the env file that you have got so i'm going to copy this env paste it",
+      "zh": "會從 .env 讀取。我把 .env 複製"
+    },
+    {
+      "start": 178.16,
+      "end": 185.52,
+      "en": "over here because you need to be holding that in every single root directory and this is the",
+      "zh": "過來，因為每個根目錄都需要一份。"
+    },
+    {
+      "start": 185.52,
+      "end": 193.36,
+      "en": "backend url that you need to put in the env file which is going to be this one and you can put the",
+      "zh": "這裡設定 BACKEND_URL，"
+    },
+    {
+      "start": 193.36,
+      "end": 203.919,
+      "en": "local host of 8080 so this is the place where you're gonna bring in your backend url but it's going to be defaulting it to 8080 anyways so yeah that's that's the difference that you can think of",
+      "zh": "填 localhost:8080；即使沒有設定，預設也會是 8080。"
+    },
+    {
+      "start": 204.88,
+      "end": 212.96,
+      "en": "so that is another way of how you can do the do use the targets and there is one more one more",
+      "zh": "這是另一種使用 target 的方式。還有另一個"
+    },
+    {
+      "start": 212.96,
+      "end": 224.559,
+      "en": "variable that you can use which is called as max retries then you can say if the application is down for some reason and maybe it's taking some time to you know we get up and running then you can",
+      "zh": "欄位叫 maxRetries，若應用程式暫時停機，或需要時間"
+    },
+    {
+      "start": 224.559,
+      "end": 234.399,
+      "en": "set the max retries to two or three it depends on how you want to configure it while you're running it in the pipeline so you can set that one as well as a max retries so these are the things",
+      "zh": "啟動，可以設為 2 或 3，依照管線執行需求調整。"
+    },
+    {
+      "start": 234.399,
+      "end": 239.75900000000001,
+      "en": "that you can do and the remaining stuff remains pretty much exactly the same as well i'll just",
+      "zh": "其餘內容保持不變。先停止，"
+    },
+    {
+      "start": 239.75900000000001,
+      "end": 251.279,
+      "en": "stop this and go to the cd section 3 and if you are going to be doing the npx prompt foo red team",
+      "zh": "再 cd section3，若執行 npx promptfoo redteam"
+    },
+    {
+      "start": 251.839,
+      "end": 263.04,
+      "en": "generate of the c generate hyphen c prompt foo target and out as the prompt foo target dot red",
+      "zh": "generate -c，指定 target 設定檔，再用輸出參數"
+    },
+    {
+      "start": 263.04,
+      "end": 269.519,
+      "en": "team dot yaml something like that and you can see that it is still going to do the same exact thing",
+      "zh": "指定 target.redteam.yaml，仍會執行同樣的操作。"
+    },
+    {
+      "start": 269.519,
+      "end": 275.839,
+      "en": "i'm not going to be running it because we have already seen the the actual code running in our",
+      "zh": "因為上一節已看過執行，所以這裡不再跑，"
+    },
+    {
+      "start": 275.839,
+      "end": 287.44,
+      "en": "last section but just wanted to show you how the red team file is going to be generated for that and what difference does it make you see that the red team over here this is the target that we",
+      "zh": "只是展示生成的 redteam 檔案有什麼差異。"
+    },
+    {
+      "start": 287.44,
+      "end": 296.799,
+      "en": "have got it has got the same exact details that we have put in in the target file over there right so these are the targets that you want to understand you need to understand while you're",
+      "zh": "可以看到，裡面的 target 和原本設定一樣。"
+    },
+    {
+      "start": 296.799,
+      "end": 299.359,
+      "en": "working with the prompt foo configurations",
+      "zh": "這就是使用 Promptfoo 設定時，應了解的 targets。"
+    }
+  ]
+}

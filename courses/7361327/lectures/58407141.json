@@ -1,0 +1,139 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407141",
+  "title": "Explore the Building Blocks of a Promptfoo Test Configuration",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1dab6b3025e1f007be3690543edaf60a593b752449855cab0b20bca6d1a90e92",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.119,
+      "en": "Welcome to the next section of our course and in this section we'll be talking about getting into the details of prompt foo. So this is the place where we're going to be understanding a lot more",
+      "zh": "歡迎來到下一節，這一節要深入了解 Promptfoo，認識更多"
+    },
+    {
+      "start": 11.119,
+      "end": 21.92,
+      "en": "details about prompt foo and how things are going to be working. So we are going to get serious about prompt foo from this particular section because in our last section we actually saw",
+      "zh": "細節與運作方式。上一節只是概觀，從這一節開始要認真研究 Promptfoo。"
+    },
+    {
+      "start": 21.92,
+      "end": 32.799,
+      "en": "everything from thousand foot high but now in this section we are going to see how we can get into the nitty-gritty details of the prompt foo. So we already saw in our last section just a recap that",
+      "zh": "上一節從高處看整體，這節則深入細節。先回顧一下，"
+    },
+    {
+      "start": 32.799,
+      "end": 40.72,
+      "en": "we generated a prompt foo config.yaml file and we saw how the prompt foo as promised is fully",
+      "zh": "我們產生了 promptfooconfig.yaml，也看到 Promptfoo 如同所說，完全是"
+    },
+    {
+      "start": 40.72,
+      "end": 48.479,
+      "en": "a spec driven rather than a code driven tool and also we saw how we can modify our own targets,",
+      "zh": "規格驅動，而非程式碼驅動。也稍微調整了測試目標、"
+    },
+    {
+      "start": 48.479,
+      "end": 60.08,
+      "en": "plugins, strategies a bit by commenting the jailbreak hydra to not generate those test cases in the redteam.yaml file while we were generating while we were running in local",
+      "zh": "外掛程式與策略，例如註解掉 jailbreak:hydra，避免在 redteam.yaml 產生那些測試案例。記得當時使用本機"
+    },
+    {
+      "start": 60.08,
+      "end": 67.36,
+      "en": "olama if you remember and also we saw how we can run the same test in local olama as well as in the",
+      "zh": "Ollama，也看到相同測試可以在本機 Ollama，或"
+    },
+    {
+      "start": 68,
+      "end": 79.199,
+      "en": "cloud model of the openai in the prompt foo using the free 10,000 probes that you can do per month over there. We discussed all of these in our last section if you have really not watched our last",
+      "zh": "Promptfoo 的 OpenAI 雲端模型執行，並使用每月一萬次免費探測。上一節都介紹過，若還沒看，"
+    },
+    {
+      "start": 79.199,
+      "end": 88.959,
+      "en": "section I highly recommend to watch that section because it is that one is very important for you setting the stage. So this is something that we discussed in our last section but in this",
+      "zh": "非常建議先看，因為它奠定了重要基礎。"
+    },
+    {
+      "start": 88.959,
+      "end": 99.68,
+      "en": "particular section we are going to go more detail like in depth about the specs and understand how to work with all of these. I really love this image as you can see it's all generated using",
+      "zh": "這一節會深入規格與操作。我很喜歡這張 ChatGPT 產生的圖，"
+    },
+    {
+      "start": 100.319,
+      "end": 111.279,
+      "en": "chat gpt the image is so realistic it's also showing me the targets the configuration specification like a red team providers plugins strategies oh my god this is so detailed I love",
+      "zh": "畫得很逼真，還呈現測試目標、設定規格、紅隊提供者、外掛程式與策略，細節很多。"
+    },
+    {
+      "start": 111.279,
+      "end": 121.279,
+      "en": "it so this is the details that we are going to be discussing in this particular section that the panda which is holding this specification is what we are going to be discussing in this entire",
+      "zh": "圖中的熊貓拿著的規格，就是整節要討論的內容。"
+    },
+    {
+      "start": 121.279,
+      "end": 131.919,
+      "en": "section because as I told you this configuration or the prompt foo config.yaml is the heart and soul of this entire tool so if you don't have an idea about this particular configuration it's",
+      "zh": "如同先前所說，promptfooconfig.yaml 是整個工具的核心；不了解這份設定，"
+    },
+    {
+      "start": 131.919,
+      "end": 140.639,
+      "en": "going to be super hard for you to understand how this tool really works so this is the place we're going to be focusing in this particular section and we are going to be talking about all of these",
+      "zh": "就很難理解工具如何運作，因此這一節會聚焦在這裡，"
+    },
+    {
+      "start": 140.639,
+      "end": 146.32,
+      "en": "as you are seeing over here we'll be talking about what is the reason the purpose exists in the",
+      "zh": "包括設定裡為什麼要有 purpose，"
+    },
+    {
+      "start": 146.32,
+      "end": 157.279,
+      "en": "configuration file and what are plugins what are policies what are strategies providers targets we already talked about the attack generation execution and response if you remember because",
+      "zh": "以及外掛程式、政策、策略、提供者、測試目標。記得我們已談過攻擊產生、執行與回應，"
+    },
+    {
+      "start": 157.279,
+      "end": 168.07999999999998,
+      "en": "they are the one which we were doing using that you know the npx prompt foo run command but you can also do something called as generate command and there is also called as eval command which",
+      "zh": "先前使用 npx promptfoo 的 run 命令，也可以使用 generate 命令，以及"
+    },
+    {
+      "start": 168.07999999999998,
+      "end": 178.72,
+      "en": "does the evaluation and there is this response we're going to be coming from those this probe that is going to be sent and getting the response from your application you can also do that we have",
+      "zh": "進行評估的 eval 命令。探測送到應用程式後，就會取得回應。"
+    },
+    {
+      "start": 178.72,
+      "end": 188.399,
+      "en": "seen it in our last section a bit that's the reason why I put a tick there and we'll be also seeing how we can do assertions and gradings viewing the result and report we already saw that",
+      "zh": "上一節稍微看過，所以這裡打了勾。另外也會介紹斷言與評分，以及查看結果與報告，"
+    },
+    {
+      "start": 188.399,
+      "end": 196.47899999999998,
+      "en": "in a super high level in our section we'll be doing the same thing even here and we see how we can improve it as well these are the things that we are going to be discussing in this particular",
+      "zh": "上一節只是概觀，這節會繼續操作並改善。"
+    },
+    {
+      "start": 196.47899999999998,
+      "end": 207.75900000000001,
+      "en": "section it's going to be super amazing I think this section is the most important unskippable section in this entire course so please stick with me you'll be so excited to see how things are going to work",
+      "zh": "這些就是本節內容。我認為這是整門課最重要、不能跳過的一節，請跟著我了解運作方式。"
+    }
+  ]
+}

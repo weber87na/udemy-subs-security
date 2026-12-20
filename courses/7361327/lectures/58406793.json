@@ -1,0 +1,349 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406793",
+  "title": "Meet Promptfoo: A Tool for Testing AI Applications",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "fde2dedcfc1507433980ee11341f4a57f063a2527c4ef9c8ebb28e0b1046a183",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.279,
+      "en": "Welcome to the next section of our course and in this section we'll be talking about the introduction to PromptFu and how we can do the setup as well as how we can do an execution",
+      "zh": "歡迎來到下一節。這節會介紹 Promptfoo、設定方式，以及如何執行，"
+    },
+    {
+      "start": 11.279,
+      "end": 17.959,
+      "en": "like a simple execution of PromptFu with our AI application that we have got.",
+      "zh": "例如利用現有 AI 應用程式，執行簡單的 Promptfoo 測試。"
+    },
+    {
+      "start": 17.959,
+      "end": 27.2,
+      "en": "So we are going to be talking about the PromptFu and how we can set up everything from the complete ground up because this course assumes that you have zero idea about PromptFu and",
+      "zh": "我們會從頭設定 Promptfoo，因為課程假設你完全不認識它，"
+    },
+    {
+      "start": 27.2,
+      "end": 29.92,
+      "en": "you are starting everything from the scratch.",
+      "zh": "一切都從零開始。"
+    },
+    {
+      "start": 29.92,
+      "end": 35.599,
+      "en": "And in this particular lecture we are going to see the entire section in a super high",
+      "zh": "這堂課會先以很高的"
+    },
+    {
+      "start": 35.599,
+      "end": 45.599,
+      "en": "level like a thousand foot overview of PromptFu helping you understand the overall workflow and its key business block before diving into the details.",
+      "zh": "角度概覽 Promptfoo，先了解整體流程與主要組成，再深入細節。"
+    },
+    {
+      "start": 45.599,
+      "end": 49.08,
+      "en": "So this is where things are going to be very very interesting.",
+      "zh": "接下來會很有意思。"
+    },
+    {
+      "start": 49.08,
+      "end": 58.08,
+      "en": "And this is the place where you are going to be understanding everything so much detailed like how things are going to be working in PromptFu even before you get into the super",
+      "zh": "在深入 Promptfoo 的"
+    },
+    {
+      "start": 58.119,
+      "end": 60.959,
+      "en": "nitty gritty details of the PromptFu itself.",
+      "zh": "各種細節之前，你會先了解它大致如何運作。"
+    },
+    {
+      "start": 60.959,
+      "end": 68.68,
+      "en": "So this this section is going to set the stage of what you are going to be learning in the PromptFu in upcoming sections of the course.",
+      "zh": "這節會替後續 Promptfoo 課程打好基礎。"
+    },
+    {
+      "start": 68.68,
+      "end": 75.16,
+      "en": "So we are going to set up the PromptFu and then we'll write few things and then we'll see how things are going to be working.",
+      "zh": "我們會設定 Promptfoo、撰寫一些內容，再看看運作結果。"
+    },
+    {
+      "start": 75.16,
+      "end": 78,
+      "en": "So what exactly is PromptFu in first place?",
+      "zh": "首先，什麼是 Promptfoo？"
+    },
+    {
+      "start": 78,
+      "end": 86.4,
+      "en": "Well PromptFu is an open source CLI and library for evaluating and red teaming the large language model application.",
+      "zh": "Promptfoo 是開放原始碼 CLI 與程式庫，用來評估大型語言模型應用程式及進行紅隊測試。"
+    },
+    {
+      "start": 86.4,
+      "end": 94.4,
+      "en": "When I say large language model application it can be an AI chatbot, a RAG application or AI agent, MCP servers whatever that you call it.",
+      "zh": "所謂大型語言模型應用程式，可以是 AI 聊天機器人、RAG 應用、AI 代理程式或 MCP 伺服器。"
+    },
+    {
+      "start": 94.4,
+      "end": 101.239,
+      "en": "They're all AI applications and we'll be testing these applications using PromptFu.",
+      "zh": "這些都屬於 AI 應用程式，我們會用 Promptfoo 測試。"
+    },
+    {
+      "start": 101.239,
+      "end": 105.4,
+      "en": "And pretty much like DeepEval if you have already watched my other course in Udemy which",
+      "zh": "這和 DeepEval 有些類似。如果看過我在 Udemy 的另一門課，"
+    },
+    {
+      "start": 105.4,
+      "end": 113.839,
+      "en": "talks about DeepEval and how we can do the evaluation of the large language model using a DeepEval.",
+      "zh": "就知道那門課介紹如何用 DeepEval 評估大型語言模型。"
+    },
+    {
+      "start": 113.839,
+      "end": 123.72,
+      "en": "The same exact application that you are going to be seeing in this particular course is the same application that I used for evaluating with the DeepEval as well like how you can",
+      "zh": "這門課使用的應用程式，與之前 DeepEval 評估課程是同一個，當時示範如何"
+    },
+    {
+      "start": 123.72,
+      "end": 127.339,
+      "en": "use different matrices to do the evaluation of your large language model application.",
+      "zh": "透過不同評估指標檢查大型語言模型應用程式。"
+    },
+    {
+      "start": 127.339,
+      "end": 134.199,
+      "en": "The same exact application is used in here for doing the red teaming operation with PromptFu.",
+      "zh": "這裡則用同一個應用程式，透過 Promptfoo 進行紅隊測試。"
+    },
+    {
+      "start": 134.199,
+      "end": 142.119,
+      "en": "And PromptFu supports up to 157 plugins as of today during the recording across six categories",
+      "zh": "錄製當時，Promptfoo 支援 157 個外掛程式，分為六大類，"
+    },
+    {
+      "start": 142.119,
+      "end": 153.72,
+      "en": "especially on the brand compliance, legal data set, security access controls, trust and safety and custom security controls that you can define as well.",
+      "zh": "包括品牌合規、法律、資料集、安全存取控制、信任與安全，以及自行定義的資安控制。"
+    },
+    {
+      "start": 153.72,
+      "end": 163.279,
+      "en": "And it will help you generate the dynamic attack probes tailored to your applications using specialized uncensored models.",
+      "zh": "它能透過專門的未經審查模型，產生針對應用程式的動態攻擊探測。"
+    },
+    {
+      "start": 163.279,
+      "end": 167.88,
+      "en": "So all the models that we get right now are censored models so they can't really do some",
+      "zh": "目前一般取得的模型多經過內容限制，因此無法替你產生某些"
+    },
+    {
+      "start": 167.88,
+      "end": 175.399,
+      "en": "rogue prompt for you or perform a rogue operation on that but in PromptFu these company guys",
+      "zh": "惡意提示詞或執行惡意操作；但 Promptfoo 團隊"
+    },
+    {
+      "start": 175.399,
+      "end": 182.039,
+      "en": "have got the uncensored model as well so every time you ask it to do an attack to your application",
+      "zh": "也有未經審查的模型，因此當你要求對應用程式進行攻擊時，"
+    },
+    {
+      "start": 182.039,
+      "end": 193,
+      "en": "this PromptFu is going to use the uncensored model to generate the attack probes so that it can attack your application to see if your application has got any security flaws in it.",
+      "zh": "Promptfoo 就會利用它產生攻擊探測，檢查應用程式是否有資安缺口。"
+    },
+    {
+      "start": 193,
+      "end": 194,
+      "en": "Which is pretty amazing.",
+      "zh": "這很厲害。"
+    },
+    {
+      "start": 194,
+      "end": 198.44,
+      "en": "That's what we are going to be seeing in this particular section and how PromptFu is so much amazing.",
+      "zh": "這一節會實際看看這些功能，以及 Promptfoo 的用途。"
+    },
+    {
+      "start": 198.44,
+      "end": 205.47899999999998,
+      "en": "That's what exactly PromptFu is all about in a nutshell really and we are going to be talking about PromptFu anyways even more.",
+      "zh": "這大致就是 Promptfoo 的核心概念，後面還會繼續深入。"
+    },
+    {
+      "start": 205.47899999999998,
+      "end": 211.039,
+      "en": "And PromptFu is pretty much like a configuration in a nutshell.",
+      "zh": "簡單來說，Promptfoo 主要依靠設定。"
+    },
+    {
+      "start": 211.039,
+      "end": 220.52,
+      "en": "So in PromptFu for red teaming all the red team tests are generated via a PromptFu config.yaml file.",
+      "zh": "紅隊測試會透過 promptfooconfig.yaml 設定檔產生。"
+    },
+    {
+      "start": 220.52,
+      "end": 230.91899999999998,
+      "en": "So this PromptFu config.yaml file is something that you are going to be hearing a lot and then we will be using this configuration to perform a lot of different operations.",
+      "zh": "這個檔名會經常出現，我們也會利用它執行各種操作。"
+    },
+    {
+      "start": 230.91899999999998,
+      "end": 239.96,
+      "en": "So PromptFu red teaming is primarily a configuration driven or a specification first rather than",
+      "zh": "所以 Promptfoo 紅隊測試主要以設定或規格為先，"
+    },
+    {
+      "start": 239.96,
+      "end": 241.479,
+      "en": "a code driven tool.",
+      "zh": "而不是由程式碼驅動。"
+    },
+    {
+      "start": 241.479,
+      "end": 253.119,
+      "en": "So you are not going to be writing any code here to perform the red teaming operation using the PromptFu rather you are going to be doing every single thing using configuration files.",
+      "zh": "這裡不需要撰寫程式來進行紅隊測試，所有內容都透過設定檔完成。"
+    },
+    {
+      "start": 253.119,
+      "end": 261.839,
+      "en": "So like a yaml file, like a configuration for the target, for the plugins, for the strategies and for the purpose that I have mentioned over here.",
+      "zh": "例如 YAML 裡的測試目標、外掛程式、策略，以及這裡列出的用途。"
+    },
+    {
+      "start": 261.839,
+      "end": 270.119,
+      "en": "So all of these are going to be defined and then you are going to be attacking your application under test using this PromptFu configuration.",
+      "zh": "定義這些內容後，就能用 Promptfoo 設定攻擊受測應用程式。"
+    },
+    {
+      "start": 270.119,
+      "end": 272.44,
+      "en": "So this is how the configuration is going to look like.",
+      "zh": "設定大致長這樣。"
+    },
+    {
+      "start": 272.44,
+      "end": 280.359,
+      "en": "And I mean I'm not going to go into the details of any of these in this particular section because in our next section we'll be addressing everything in super broader detail.",
+      "zh": "這節不會詳解每一項，下一節才會更全面說明。"
+    },
+    {
+      "start": 280.359,
+      "end": 284.959,
+      "en": "That's why I'm going to limit everything but this section is going to already set a stage for you.",
+      "zh": "因此目前先限制範圍，替後續打好基礎。"
+    },
+    {
+      "start": 284.959,
+      "end": 291,
+      "en": "That's why I said like thousand foot high you can see what PromptFu is going to be doing for you.",
+      "zh": "這就是所謂從高處概覽，先了解 Promptfoo 能做什麼。"
+    },
+    {
+      "start": 291,
+      "end": 293.55899999999997,
+      "en": "And the agenda of this section is going to look something like this.",
+      "zh": "本節的安排如下。"
+    },
+    {
+      "start": 293.55899999999997,
+      "end": 303.279,
+      "en": "We are going to be setting up the PromptFu with the Node.js and then we'll be creating a super simple PromptFu configuration and how to run the PromptFu by generating the",
+      "zh": "先用 Node.js 設定 Promptfoo，再建立簡單設定，並示範如何執行："
+    },
+    {
+      "start": 303.279,
+      "end": 314.2,
+      "en": "test from the PromptFu config.yaml file and converts into a red team.yaml file which has got which will have all your test cases in there and then we'll be evaluating the red",
+      "zh": "從 promptfooconfig.yaml 產生測試，輸出包含所有測試案例的 redteam.yaml，接著"
+    },
+    {
+      "start": 314.2,
+      "end": 318.76,
+      "en": "team.yaml file against your actual application under test.",
+      "zh": "利用 redteam.yaml 評估實際的受測應用程式。"
+    },
+    {
+      "start": 318.76,
+      "end": 327.04,
+      "en": "I know it sounds pretty confusing for the very first time because you're just starting the PromptFu but just bear with me just believe me these things are going to start making",
+      "zh": "第一次接觸，聽起來可能很混亂，但請相信我，隨著課程進行，這些內容"
+    },
+    {
+      "start": 327.04,
+      "end": 335.839,
+      "en": "more sense while we are going to get along this course and even in this section at least in the end of this particular section you'll have all these ideas very very clearly.",
+      "zh": "會越來越清楚；至少到本節結束時，你會明白這些概念。"
+    },
+    {
+      "start": 335.839,
+      "end": 346.359,
+      "en": "And we'll also be reviewing the reports like how things are going to be and we'll be understanding how PromptFus work with the remote generation of the test cases because every time you generate",
+      "zh": "我們也會檢視報告，並了解 Promptfoo 如何遠端產生測試案例。每次從"
+    },
+    {
+      "start": 346.359,
+      "end": 356.679,
+      "en": "any test case using the PromptFu config.yaml file it generates the red team.yaml file which will have all the beautiful test cases like a probes which can be used to attack your",
+      "zh": "promptfooconfig.yaml 產生測試，都會得到 redteam.yaml，其中包含用來攻擊"
+    },
+    {
+      "start": 356.679,
+      "end": 364.92,
+      "en": "application but where exactly they are generated from they are generated from the remote remote prompt which are remote AI models which are generating it for you.",
+      "zh": "應用程式的探測案例。它們究竟從哪裡來？就是由遠端 AI 模型產生。"
+    },
+    {
+      "start": 365.48,
+      "end": 375.88,
+      "en": "I'll be talking about that one as well and then you may be thinking Karthik can we remove that remote evaluation of the large language model application with the local models.",
+      "zh": "我也會說明這部分。你可能會問，能不能用本機模型，取代遠端大型語言模型評估？"
+    },
+    {
+      "start": 375.88,
+      "end": 379.079,
+      "en": "We'll also be doing that in this particular section using OLAMMA.",
+      "zh": "這節也會透過 Ollama 示範。"
+    },
+    {
+      "start": 379.079,
+      "end": 388.359,
+      "en": "So all of these discussions we'll be doing this particular section so this section is going to be already amazing. So at the end of this section you'll have all this information believe me it's",
+      "zh": "以上都是本節會討論的內容。結束時，你會掌握這些資訊，"
+    },
+    {
+      "start": 388.359,
+      "end": 394.119,
+      "en": "going to be super amazing. Once again thank you so much for making it up to this section.",
+      "zh": "內容會很精彩。再次感謝你學到這裡。"
+    },
+    {
+      "start": 394.119,
+      "end": 397.799,
+      "en": "We'll be talking about more detail in this particular section so join in.",
+      "zh": "接下來一起深入了解。"
+    }
+  ]
+}

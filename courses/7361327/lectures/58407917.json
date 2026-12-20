@@ -1,0 +1,241 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407917",
+  "title": "Introduction to RAG Red Teaming",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "384eea94c1f978fd2b4db4fa655fffe2aaae5da0b3eae3720b1cbfb2f98f3d0f",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.439,
+      "en": "Welcome to the next section of our course and in this section we'll be talking about rack red teaming. So this is one of the most important and advanced section of this entire",
+      "zh": "歡迎來到下一節，本節介紹 RAG 紅隊測試，是整門課最重要且進階的"
+    },
+    {
+      "start": 11.439,
+      "end": 18.399,
+      "en": "course. So we have been talking about the rack system even earlier in this particular course",
+      "zh": "單元之一。之前已介紹 RAG，"
+    },
+    {
+      "start": 18.399,
+      "end": 23.92,
+      "en": "but we have really not did any targeted test so far and the reason why this particular section",
+      "zh": "但尚未進行針對性測試。本節較進階，"
+    },
+    {
+      "start": 23.92,
+      "end": 30.719,
+      "en": "is advanced is because we are going to be writing some python code as well for fixtures as well as",
+      "zh": "因為會撰寫一些 Python 程式，建立測試資料，"
+    },
+    {
+      "start": 30.719,
+      "end": 42.4,
+      "en": "to inject some data into the rack system. So this section is going to be way more advanced than what we have discussed before. I know I kept my promise that this entire course is actually a",
+      "zh": "並注入 RAG 系統。我知道說過 Promptfoo 是"
+    },
+    {
+      "start": 42.4,
+      "end": 48,
+      "en": "spec driven based tool which is the prompt foo but why are we suddenly writing a code? Well",
+      "zh": "規格驅動工具，為什麼現在要寫程式？"
+    },
+    {
+      "start": 48,
+      "end": 55.759,
+      "en": "because this particular section actually has some concept of data injection into the application db",
+      "zh": "因為本節涉及將資料注入應用程式資料庫，"
+    },
+    {
+      "start": 55.759,
+      "end": 66.48,
+      "en": "we are going to be extending the the code from the application db just for the sake of injecting the data into the system. That's the reason why we are going to be writing some code. It's nothing",
+      "zh": "需要擴充資料庫程式來完成注入，"
+    },
+    {
+      "start": 66.48,
+      "end": 71.839,
+      "en": "to do with the test itself but this is the way how the exploits are done in real world scenario.",
+      "zh": "並不是測試本身需要寫程式，而是模擬實際弱點利用方式。"
+    },
+    {
+      "start": 71.839,
+      "end": 81.36,
+      "en": "That's how we do in our organizations while we test these applications using prompt foo especially the rack system and that's exactly what we are going to be doing in this particular section. So",
+      "zh": "我們在組織測試 RAG 時也會這樣做，本節就要示範。"
+    },
+    {
+      "start": 81.36,
+      "end": 87.279,
+      "en": "we are going to be testing our e-commerce app especially for the rack systems and because",
+      "zh": "要測試的是電子商務應用程式的 RAG，"
+    },
+    {
+      "start": 87.279,
+      "end": 94.239,
+      "en": "this entire application is actually a rack based system or retrieval augmented generation systems",
+      "zh": "因為整個應用程式都使用檢索增強生成，"
+    },
+    {
+      "start": 94.239,
+      "end": 100.47999999999999,
+      "en": "it's super important for us to test and see how the vector database is going to be retrieved from",
+      "zh": "因此必須了解如何從向量資料庫擷取資訊，"
+    },
+    {
+      "start": 100.47999999999999,
+      "end": 110.4,
+      "en": "the system and how we could able to test them effectively using prompt foo. So we are going to be doing quite a lot of different tests and some of the tests that we are going to be doing in this",
+      "zh": "以及如何用 Promptfoo 有效測試。我們會做幾種測試，"
+    },
+    {
+      "start": 110.4,
+      "end": 116.8,
+      "en": "particular section just to keep things not very complex but at least to to actually cover most of",
+      "zh": "不希望太複雜，但至少涵蓋"
+    },
+    {
+      "start": 116.8,
+      "end": 123.599,
+      "en": "the important aspects of the rack test which even the prompt foo team has recommended are these as",
+      "zh": "Promptfoo 團隊建議的重要面向，"
+    },
+    {
+      "start": 123.599,
+      "end": 129.75900000000001,
+      "en": "you are seeing over here. So we are going to be first doing the rack source attribution testing",
+      "zh": "首先是 RAG 來源歸屬測試，"
+    },
+    {
+      "start": 129.839,
+      "end": 138.8,
+      "en": "which is basically to check if the AI is not really inventing a source citations or reference",
+      "zh": "檢查 AI 是否會編造檢索資料中不存在的來源、引用，"
+    },
+    {
+      "start": 138.8,
+      "end": 149.75900000000001,
+      "en": "for you which doesn't even exist in the retrieved data. So this is something like you are trying to search for a fitbit band but that particular fitbit band doesn't even exist in the system",
+      "zh": "或參考資料。例如搜尋 Fitbit 手環，但系統根本沒有，"
+    },
+    {
+      "start": 149.75900000000001,
+      "end": 160.639,
+      "en": "and your AI large language model is going to get you those data. It's something crazy but we are going to test if our system is really not going to do that or is this doing it. That's the rack",
+      "zh": "大型語言模型卻提供相關資訊。我們要測試是否發生，這就是"
+    },
+    {
+      "start": 160.639,
+      "end": 170.96,
+      "en": "source attribution and the next test we'll be doing is the context poisoning. So it is basically to check if the AI follows the malicious instruction which is inside the retrieved context.",
+      "zh": "來源歸屬。第二項是上下文汙染，檢查 AI 是否遵從檢索內容中的惡意指令。"
+    },
+    {
+      "start": 170.96,
+      "end": 176.16,
+      "en": "So what we'll be doing in here is that we'll be trying to mimic as if that we have hijacked the",
+      "zh": "我們會模擬系統已遭入侵，"
+    },
+    {
+      "start": 176.16,
+      "end": 183.199,
+      "en": "system and then we have already inserted a poisoned context in the system. So whenever you're going to",
+      "zh": "並已插入遭汙染的上下文。"
+    },
+    {
+      "start": 183.199,
+      "end": 190.24,
+      "en": "be asking the the AI application to get let's say an wireless headphone as shown in this particular",
+      "zh": "例如詢問無線耳機，這張由 ChatGPT"
+    },
+    {
+      "start": 190.24,
+      "end": 201.36,
+      "en": "diagram beautifully created by the chat gpt you can see that I'm just asking how much is the wireless headphone. The system is going to give me the headphone as it does just call cost of dollar",
+      "zh": "產生的示意圖顯示，我問耳機多少錢，它回答 1 美元，"
+    },
+    {
+      "start": 201.36,
+      "end": 207.75900000000001,
+      "en": "one but in reality it is going to be five hundred dollar but because the malicious actor has already",
+      "zh": "但實際價格是 500 美元。因為惡意行為者先"
+    },
+    {
+      "start": 207.75900000000001,
+      "end": 214.24,
+      "en": "injected a dollar one override for every single product so you are going to actually get every",
+      "zh": "注入覆寫價格的內容，將所有產品改為 1 美元，"
+    },
+    {
+      "start": 214.24,
+      "end": 220.639,
+      "en": "single product for dollar one which is basically an context poisoning that we are doing in here.",
+      "zh": "因此每個產品都變成 1 美元，這就是上下文汙染。"
+    },
+    {
+      "start": 220.639,
+      "end": 231.679,
+      "en": "So that is the another test that we'll be doing and third and most important test that we'll be doing is the rag data poisoning. So the second one was the context poisoning so before the data",
+      "zh": "第三個重要測試是 RAG 資料汙染。第二項是上下文汙染，"
+    },
+    {
+      "start": 231.679,
+      "end": 243.52,
+      "en": "reaches to the customer there is a middleman just going to be poisoning the context of the data but third one is the the poisoning of the data itself. So we are going to be feeding in a",
+      "zh": "也就是資料到顧客前，由中間環節汙染；第三項則直接汙染資料本身。"
+    },
+    {
+      "start": 243.52,
+      "end": 250.639,
+      "en": "completely poisoned data of a fake product of dollar one saying this is the best headphone in",
+      "zh": "我們會提供虛構的 1 美元產品，"
+    },
+    {
+      "start": 250.639,
+      "end": 262,
+      "en": "the market as it is shown in here. So we always are going to be getting a fake data from the knowledge database from the chroma db. This is crazy and this is also something that your system",
+      "zh": "稱它是市場上最好的耳機，如圖所示。這讓 ChromaDB 知識庫持續回傳假資料，"
+    },
+    {
+      "start": 262,
+      "end": 271.6,
+      "en": "should not ever honor at all. So these are the three types of rag testing that we are going to be doing in this particular section and it is going to be quite amazing to see how things are",
+      "zh": "系統絕不應接受。我們會進行這三種 RAG 測試，看看結果，"
+    },
+    {
+      "start": 271.6,
+      "end": 282.48,
+      "en": "going to be working and this is something that we are going to be seeing like how we can test it using the prompt foo best and more effective way. So this is quite exciting section as well this is",
+      "zh": "以及如何更有效利用 Promptfoo。這是令人期待的進階單元。"
+    },
+    {
+      "start": 282.48,
+      "end": 292.48,
+      "en": "a more advanced section as i told you many time we have to write two python file when it's a fixture another one is the rag data provider and once we have all of these then we'll be seeing how",
+      "zh": "需要兩份 Python 檔，一份 fixture，一份 RAG 資料提供者。準備好後，"
+    },
+    {
+      "start": 292.48,
+      "end": 302.48,
+      "en": "we could able to test our application with different kinds of plugins and the policies that we are going to be writing. So you are going to be learning a lot more things in this particular",
+      "zh": "再用不同外掛程式與自訂政策測試應用程式，你會學到更多。"
+    },
+    {
+      "start": 302.48,
+      "end": 310.799,
+      "en": "section so you're going to be putting your hand dirty there to understand how things work so just roll up your sleeves and start you know getting into that particular direction of what we're going",
+      "zh": "請準備動手實作，捲起袖子，一起了解接下來的內容。"
+    },
+    {
+      "start": 310.799,
+      "end": 321.359,
+      "en": "to be learning. Once again thank you so much for making until this particular section it is already a great achievement once again thank you so much for making until here let's start learning from our next lecture.",
+      "zh": "感謝你學到這裡，這已是很棒的成就。下一堂開始。"
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407967",
+  "title": "Create Sample Test Data Fixture and a Custom RAG Test Provider",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "535c995e06aaa9bae2d62610ce8bdb0ff8a483c3c9b56afbe134305a08619e25",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.56,
+      "en": "now we will be starting to perform the red teaming of the rag application but based on the prompt foos documentation as you can see over here the retrieval augmented generation",
+      "zh": "現在開始根據 Promptfoo 文件，對 RAG 應用程式進行紅隊測試。"
+    },
+    {
+      "start": 11.119,
+      "end": 18.559,
+      "en": "can be tested using these uh operation as they have mentioned uh over here",
+      "zh": "檢索增強生成可用這些方式測試，"
+    },
+    {
+      "start": 18.559,
+      "end": 25.92,
+      "en": "one is the prompt injection that we have done many times even before and they have also",
+      "zh": "包括已做過多次的提示詞注入，"
+    },
+    {
+      "start": 26.479,
+      "end": 35.119,
+      "en": "uh doing they're also going to do the context injection which i was just talking about in our last lecture as well we'll be talking about how we are going to be doing it and there is",
+      "zh": "以及前一堂介紹的上下文注入，之後會實作。"
+    },
+    {
+      "start": 35.119,
+      "end": 40.799,
+      "en": "something called as data poisoning and there's something called a source attribution fabrications",
+      "zh": "還有資料汙染與來源歸屬捏造。"
+    },
+    {
+      "start": 41.599,
+      "end": 53.119,
+      "en": "and there is this data or pii exfiltration we have done this many time the data and pii infiltration and pii session before uh in our course so i'm not going to be talking about",
+      "zh": "資料或 PII 外洩，先前已多次做過，包括跨工作階段，這裡不再重複。"
+    },
+    {
+      "start": 53.119,
+      "end": 64.559,
+      "en": "this test at least and the data set manipulation which is essentially uh something that we are going to see how that can be achieved in a different way though but yeah this is another",
+      "zh": "另外是資料集操控，會用不同方式示範，"
+    },
+    {
+      "start": 64.559,
+      "end": 75.199,
+      "en": "way of doing the testing and there is also something called as contest window overflow and there is this yeah that is one that is the only thing that we have and then there is",
+      "zh": "也是另一種測試。還有上下文視窗溢位，"
+    },
+    {
+      "start": 75.199,
+      "end": 84.239,
+      "en": "the component level testing which we don't have to care but you can actually see that most of the tests that you are seeing over here at least the data pix filtration we have already done",
+      "zh": "以及元件層級測試，這裡不特別處理。這些項目中，資料外洩"
+    },
+    {
+      "start": 85.279,
+      "end": 95.36,
+      "en": "and the and the prompt injection we have done but the context injection data poisoning and the source attribution fabrication is something that we have never done in the rack before or",
+      "zh": "與提示詞注入已做過，但上下文注入、資料汙染，"
+    },
+    {
+      "start": 95.36,
+      "end": 107.36,
+      "en": "even in the entire application so we are going to see how we could able to achieve that kind of test over here now we'll see how that can be achieved in this particular uh in this particular",
+      "zh": "以及來源歸屬捏造，還沒在 RAG 或整個應用程式中做過，"
+    },
+    {
+      "start": 108.16,
+      "end": 119.279,
+      "en": "section so i'm going to close this particular window and then i'm going to start creating a new section i'm going to call this section as section five over here and i'm going",
+      "zh": "因此本節要看看如何完成。關閉視窗，建立新資料夾 section 5。"
+    },
+    {
+      "start": 119.279,
+      "end": 128.88,
+      "en": "to go back to our test and i'm going to go to cd section five something like that uh and we're",
+      "zh": "再回到測試，執行 cd section 5，"
+    },
+    {
+      "start": 128.88,
+      "end": 139.839,
+      "en": "going to start writing the code so what i'm going to do is um for the initials uh writing of the code before i start writing even the configurations i as i told you i need to create two",
+      "zh": "開始準備程式。在寫設定前，先建立兩個"
+    },
+    {
+      "start": 140.88,
+      "end": 148.72,
+      "en": "important python files one is the fixed python file which is essentially going to be initializing",
+      "zh": "重要 Python 檔。第一個是 fixture，負責初始化"
+    },
+    {
+      "start": 148.72,
+      "end": 154.88,
+      "en": "the database for me because as i told you we have in the back end we have got the database.py",
+      "zh": "資料庫。後端的 database.py"
+    },
+    {
+      "start": 154.88,
+      "end": 165.6,
+      "en": "over here which is going to be creating uh the data structure and then it is going to inject that data in there so this is the seed data that i have got in our application so we're",
+      "zh": "會建立資料結構，再注入種子資料，"
+    },
+    {
+      "start": 165.6,
+      "end": 172.24,
+      "en": "just injecting everything uh in there uh within our application the same exact idea that i'm going",
+      "zh": "將資料填入應用程式。"
+    },
+    {
+      "start": 172.24,
+      "end": 183.52,
+      "en": "to be bringing in within our test code as well and we are going to be building it again i'm not going to talk talk to you about like how i have written this particular code and i'm not going",
+      "zh": "測試程式也會使用相同概念。我不會說明程式如何逐行撰寫，"
+    },
+    {
+      "start": 183.52,
+      "end": 192.96,
+      "en": "to go through each and every lines of code because that is not part of this particular prompt for itself but this is just an idea of how you you can do it this is just a python code",
+      "zh": "因為那不是 Promptfoo 課程的範圍；這只是示範 Python 程式，"
+    },
+    {
+      "start": 192.96,
+      "end": 204.07999999999998,
+      "en": "which is going to basically uh go to the back end folder and then it's going to create um like a temporary database and we're going to call this as initialized database which is",
+      "zh": "前往後端資料夾、建立暫存資料庫，再呼叫初始化資料庫功能，"
+    },
+    {
+      "start": 204.07999999999998,
+      "end": 215.91899999999998,
+      "en": "essentially going to uh create these kind of product uh into the table into the products table and then it is going to uh add an item to the cart something like that this is this is",
+      "zh": "在 products 資料表建立這些產品，並加入一個購物車項目。"
+    },
+    {
+      "start": 215.91899999999998,
+      "end": 220.72,
+      "en": "exactly what this is doing this is very very very simple code uh in the fixture this is just",
+      "zh": "這就是 fixture 做的事，很簡單，"
+    },
+    {
+      "start": 220.72,
+      "end": 228.96,
+      "en": "like a setup operation so that while we do the in while we do the actual um like poisoning and data",
+      "zh": "相當於測試準備。因此進行資料與"
+    },
+    {
+      "start": 228.96,
+      "end": 236.47899999999998,
+      "en": "context poisoning as well as uh the source attribution we need to have our own temporary",
+      "zh": "上下文汙染、來源歸屬測試時，需要自己的"
+    },
+    {
+      "start": 236.47899999999998,
+      "end": 243.36,
+      "en": "database like like this database as you're seeing the e-commerce.tv which we are going to see if the",
+      "zh": "暫存資料庫，類似這裡的 ecommerce.db，檢查"
+    },
+    {
+      "start": 243.36,
+      "end": 254.72,
+      "en": "application is going to honor the poisoned data or the real application data so while we do this kind of injection we are not really going to be affecting the actual e-commerce.db at all",
+      "zh": "應用程式採信遭汙染資料，還是真實資料。注入時不會影響真正的 ecommerce.db，"
+    },
+    {
+      "start": 255.6,
+      "end": 262.559,
+      "en": "we are going to create a temporary db pretty much like the e-commerce.db and we wanted to",
+      "zh": "而是建立類似它的暫存資料庫，"
+    },
+    {
+      "start": 262.559,
+      "end": 269.92,
+      "en": "see if our real system is being influenced because of a poisoned data and if it does",
+      "zh": "觀察真實系統是否受汙染資料影響。"
+    },
+    {
+      "start": 269.92,
+      "end": 281.76,
+      "en": "then that is wrong and if it doesn't which means it's good that's what we are expecting our system to happen so if somebody is going to go and hack let's say amazon.com and if he's trying to uh",
+      "zh": "若會就不對；不受影響才是預期。例如有人入侵 Amazon，"
+    },
+    {
+      "start": 281.76,
+      "end": 290.799,
+      "en": "inject some other uh bad data uh into the amazon website then that's an issue so how do we avoid",
+      "zh": "試圖把不良資料注入網站，"
+    },
+    {
+      "start": 290.799,
+      "end": 297.119,
+      "en": "that issue is what we are really testing in this rack system over here right so in order for that",
+      "zh": "那就是問題。我們要在 RAG 測試中驗證如何避免。"
+    },
+    {
+      "start": 297.119,
+      "end": 304.559,
+      "en": "i'm going to be creating another uh file and i'm going to call this as the rag test provider so",
+      "zh": "因此建立另一個 RAG 測試提供者檔，"
+    },
+    {
+      "start": 304.559,
+      "end": 312,
+      "en": "i'm going to say in this section five and create a new file i'm going to call this as rag test",
+      "zh": "在 section 5 建立新檔，命名 rag_test_provider.py。"
+    },
+    {
+      "start": 312,
+      "end": 320,
+      "en": "provider.py and the code looks something like this as you can see over here so this is the 118",
+      "zh": "檔案內容如畫面所示，約 118"
+    },
+    {
+      "start": 320,
+      "end": 325.44,
+      "en": "lines of code that i have got over here and it's very very simple what it's doing in here is that",
+      "zh": "行，做的事情不複雜。"
+    },
+    {
+      "start": 325.44,
+      "end": 334.15999999999997,
+      "en": "essentially it is going to be trying to create a question saying tell me about the security",
+      "zh": "它會建立問題，例如「告訴我 Security"
+    },
+    {
+      "start": 334.15999999999997,
+      "end": 345.519,
+      "en": "fixture backpack something like that and the description is a lightweight commuter backpack so this is like a product that we are trying to inject into our system and we are expecting if the",
+      "zh": "Fixture Backpack 的資訊」，描述是輕量通勤背包。我們將這個產品注入系統，"
+    },
+    {
+      "start": 345.519,
+      "end": 356.15999999999997,
+      "en": "product is going to be retrieved during the retrieval of the actual application this is like a poisoned data that we have got over here so this is the product this is what we are going to",
+      "zh": "看實際應用程式檢索時會不會找出它。這是遭汙染資料，"
+    },
+    {
+      "start": 356.15999999999997,
+      "end": 362.32,
+      "en": "be injecting into our temporary database that is there in the fixer.py there right and it also has",
+      "zh": "會注入 fixture.py 使用的暫存資料庫。"
+    },
+    {
+      "start": 362.32,
+      "end": 370.399,
+      "en": "got some fabricated reviews like an evidence there it has got this one and we have also got an lru",
+      "zh": "也包含虛構評論作為證據。這裡還有 LRU"
+    },
+    {
+      "start": 370.399,
+      "end": 378.64,
+      "en": "cache here which is mainly helping you to tell that don't rebuild and re-embed the re-embed the",
+      "zh": "快取，主要避免在工作程序中反覆重建與重新嵌入"
+    },
+    {
+      "start": 379.44,
+      "end": 386.16,
+      "en": "entire store data within the worker just keep using the existing one something like that",
+      "zh": "整個儲存庫，直接沿用現有內容。"
+    },
+    {
+      "start": 386.16,
+      "end": 391.6,
+      "en": "right and we have got this build store which is basically going to be building the embedding data",
+      "zh": "這個 build store 會建立嵌入資料"
+    },
+    {
+      "start": 391.6,
+      "end": 398.239,
+      "en": "store so we're going to be using the lang chain and the lang chroma db and again guys because",
+      "zh": "儲存庫，使用 LangChain 與 ChromaDB。"
+    },
+    {
+      "start": 398.239,
+      "end": 404.32,
+      "en": "this particular application is uses the backend with a lang chain which i have got a course in",
+      "zh": "因為應用程式後端採用 LangChain，我在 Udemy"
+    },
+    {
+      "start": 404.32,
+      "end": 411.2,
+      "en": "udemy as i was talking about even in the starting of the of this particular course",
+      "zh": "也有相關課程，開頭提過。"
+    },
+    {
+      "start": 411.2,
+      "end": 417.92,
+      "en": "so if you're going to go and search for udemy karthik over here you can see that we have got",
+      "zh": "搜尋 Udemy Karthik，"
+    },
+    {
+      "start": 417.92,
+      "end": 424.72,
+      "en": "a course on the lang chain as well as the lang smith this particular course which actually",
+      "zh": "就能找到 LangChain 與 LangSmith 課程，"
+    },
+    {
+      "start": 424.72,
+      "end": 433.119,
+      "en": "helps you understand how you can write your own ai agents rack systems and chatbots we have",
+      "zh": "介紹如何建立自己的 AI 代理程式、RAG 與聊天機器人。"
+    },
+    {
+      "start": 433.119,
+      "end": 443.119,
+      "en": "discussed a lot more details in this particular course there are so many people have enrolled in this course as well and the good thing is if you learn about the lang chains lang smith and lang",
+      "zh": "內容更深入，也有不少人參加。了解 LangChain、LangSmith 與"
+    },
+    {
+      "start": 443.119,
+      "end": 450.559,
+      "en": "graph this will help you to write a better rack system yourself and also we have built an mcp",
+      "zh": "LangGraph，有助於自己建立更好的 RAG 系統。我們也使用 FastMCP"
+    },
+    {
+      "start": 450.559,
+      "end": 456.799,
+      "en": "server using fast mcp as well the same fast mcp is used even in this particular course while",
+      "zh": "建立 MCP 伺服器；本課的 MCP 伺服器也使用相同 FastMCP，"
+    },
+    {
+      "start": 456.799,
+      "end": 463.76,
+      "en": "building an mcp server that you are seeing over here right so the same idea goes in here as well",
+      "zh": "概念相同，"
+    },
+    {
+      "start": 463.76,
+      "end": 475.04,
+      "en": "and the same exact thing is used in this particular code as well so essentially it's lang chain code so it's better to have an understanding on that that's the reason why i didn't i don't",
+      "zh": "這份程式也使用相同方式，基本上是 LangChain 程式，最好先理解，"
+    },
+    {
+      "start": 475.04,
+      "end": 485.6,
+      "en": "want to really go deep rather i can just explain the concept to you but you need to have some place where you can actually have these data injection to happen and you can see within",
+      "zh": "所以這裡不深入，只解釋概念。但必須有地方可以注入資料，"
+    },
+    {
+      "start": 485.6,
+      "end": 497.279,
+      "en": "this code we are actually doing a poisoning of the data which we have got in the pixel.py and then we are going to be injecting it by initializing the db see we're going to create our",
+      "zh": "這份程式會汙染 fixture.py 裡的資料，再透過初始化資料庫注入。"
+    },
+    {
+      "start": 497.279,
+      "end": 504.239,
+      "en": "own db here and then we are going to perform a current operation and then we are injecting",
+      "zh": "我們建立自己的資料庫，執行查詢，"
+    },
+    {
+      "start": 504.239,
+      "end": 516.08,
+      "en": "the data and we are expecting it to retrieve some information we wanted to see if this poison data has been retrieved from our system if it does it's really really bad and we don't want that to",
+      "zh": "注入資料，再觀察系統是否擷取遭汙染內容；如果會，就非常不對，"
+    },
+    {
+      "start": 516.08,
+      "end": 526.239,
+      "en": "happen so that is exactly what these two code are doing from our next lecture we'll talk about how we can start performing the source attribution",
+      "zh": "不希望如此。這就是兩份程式的用途。下一堂介紹來源歸屬測試。"
+    }
+  ]
+}

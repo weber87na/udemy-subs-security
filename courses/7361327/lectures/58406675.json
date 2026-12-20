@@ -1,0 +1,223 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406675",
+  "title": "Explore AI Red Teaming Tools and Review What You Learned",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5c175e6ce126a4f38b84d8c2604fcac0e55c8e90231bab5d20bb1bc4447e5e92",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.96,
+      "en": "Before we wind up this particular section, I want to give you a bit of a heads up about the different types of tools available to perform the red teaming and security testing of your",
+      "zh": "結束這一節之前，先介紹幾種能為應用程式進行紅隊測試與資安測試的"
+    },
+    {
+      "start": 10.96,
+      "end": 22.639,
+      "en": "application. And as of today, there are quite a few popular tools available and one of them is PromptFu. And PromptFu is actually on the top position today because it's also so popular that",
+      "zh": "工具。目前有幾個常見選項，其中之一就是 Promptfoo。講師在這裡認為它居於領先地位，也提到"
+    },
+    {
+      "start": 22.639,
+      "end": 28.399,
+      "en": "it's been acquired by OpenAI as I was talking about before. And OpenAI has got this tool and",
+      "zh": "它正被 OpenAI 收購，"
+    },
+    {
+      "start": 28.399,
+      "end": 34.799,
+      "en": "they're using it for doing exclusive testing of their AI models before they get released to the",
+      "zh": "並由 OpenAI 用來專門測試模型，再向"
+    },
+    {
+      "start": 34.799,
+      "end": 46,
+      "en": "general public. And they took this decision even before the Hugging Face incident has happened in their own system while they were doing the testing with the AI agents. And they ran 10,000",
+      "zh": "大眾發布。講師說，這項決定早於他先前提到的 Hugging Face 事件，也就是測試 AI 代理程式時，約一萬個"
+    },
+    {
+      "start": 46,
+      "end": 53.119,
+      "en": "AI agents simultaneously and the AI agent created a messaging board and they started hacking the",
+      "zh": "代理程式同時執行，建立留言板，並開始入侵"
+    },
+    {
+      "start": 54,
+      "end": 60.4,
+      "en": "Hugging Face server including the OpenAI server itself which was to be honest a terrible incident.",
+      "zh": "Hugging Face，甚至 OpenAI 自己的伺服器。講師形容那是嚴重事件。"
+    },
+    {
+      "start": 61.119,
+      "end": 67.839,
+      "en": "And now companies are scrambling with the safety of their own application because what if these",
+      "zh": "現在公司都很關心應用程式安全，因為一旦這些"
+    },
+    {
+      "start": 67.839,
+      "end": 78.559,
+      "en": "rogue agents just go wild and start doing all these scary things that is happening at the moment. That's the reason why every company is starting to do security testing of their own",
+      "zh": "失控代理程式開始任意執行操作，就可能發生嚴重問題。所以各公司會在"
+    },
+    {
+      "start": 78.559,
+      "end": 83.199,
+      "en": "application not the AI application but their own application even before it gets to public.",
+      "zh": "應用程式交到大眾手中之前，先做資安測試，不只是 AI 應用程式而已。"
+    },
+    {
+      "start": 83.839,
+      "end": 90.16,
+      "en": "But yeah that is the state right now. But security testing of the AI application is also very",
+      "zh": "這就是講師對當下情況的描述。不過，AI 應用程式的資安測試也"
+    },
+    {
+      "start": 90.16,
+      "end": 102,
+      "en": "important so that they don't in turn make their own application look quite bad. So security testing is super duper important. And one of the tools as I told you is the PromptFu is very very popular",
+      "zh": "非常重要，避免它反過來讓自己的應用程式陷入問題。如同剛才說的，Promptfoo 是很常見的"
+    },
+    {
+      "start": 102,
+      "end": 107.919,
+      "en": "tool and it's an open source CLI library for evaluating and red teaming of the large language",
+      "zh": "開放原始碼 CLI 程式庫，可用來評估與紅隊測試大型語言模型"
+    },
+    {
+      "start": 107.919,
+      "end": 115.199,
+      "en": "model applications and can target APIs, RAC systems, agents and model providers. When I say",
+      "zh": "應用程式，目標可以是 API、RAG 系統、代理程式或模型提供者。"
+    },
+    {
+      "start": 115.199,
+      "end": 126.8,
+      "en": "model provider it can be of any model providers that you can use. Its current documentation lists around 157 red teaming plugins across six categories. And again don't worry about the",
+      "zh": "所謂模型提供者，可以是你使用的各種模型。錄製當時的文件列出六大類、約 157 個紅隊測試外掛程式。"
+    },
+    {
+      "start": 126.8,
+      "end": 137.279,
+      "en": "plugins, strategies, targets that we'll be talking exclusively in this entire course. It is so amazing to understand everything. But yeah this is the PromptFu. I have only given like a super high",
+      "zh": "不用擔心，外掛程式、策略與測試目標，課程都會專門說明，了解之後會很有意思。目前只是從高層次介紹 Promptfoo，因為後面有"
+    },
+    {
+      "start": 137.279,
+      "end": 143.839,
+      "en": "level of PromptFu because we have an exclusive section just talking about PromptFu. So I'm not",
+      "zh": "一整節專門講它，"
+    },
+    {
+      "start": 143.839,
+      "end": 155.75900000000001,
+      "en": "going to talk about PromptFu like what exactly is PromptFu, how the configuration works and the agents plugins and things. That's something we'll be talking later on. But yeah this is one of the",
+      "zh": "所以現在不會詳細說明 Promptfoo 是什麼、設定如何運作，以及代理程式與外掛程式等內容，這些之後再談。"
+    },
+    {
+      "start": 155.75900000000001,
+      "end": 166.32,
+      "en": "tools that you have got very popular. And some other tools that we have got in the markets which are very very popular as well is the DeepEval Red Teaming. Because if you have learned my other",
+      "zh": "它就是其中一個很常見的工具。市場上還有其他常見選項，例如 DeepEval Red Teaming。"
+    },
+    {
+      "start": 166.32,
+      "end": 172.24,
+      "en": "course in DeepEval for evaluating your large language model applications then DeepEval Red",
+      "zh": "如果你上過我介紹 DeepEval、評估大型語言模型應用程式的"
+    },
+    {
+      "start": 172.24,
+      "end": 184.24,
+      "en": "Teaming could be so much interesting as well. You can just use it without going to another tool like PromptFu in that matter. But the good thing is PromptFu tool is a spec driven tool. So you don't",
+      "zh": "課程，也可能會對 DeepEval Red Teaming 很有興趣，不一定要另外換成 Promptfoo。不過，Promptfoo 的優點是以規格驅動，"
+    },
+    {
+      "start": 184.24,
+      "end": 190.08,
+      "en": "really have to write even a single line of code like how we did the evaluation in DeepEval where",
+      "zh": "不像先前使用 DeepEval 評估時，"
+    },
+    {
+      "start": 190.08,
+      "end": 201.36,
+      "en": "we write a lot of Python code to do the evaluation. But in here with the Red Teaming of the PromptFu we don't even have to write a single line of code. It's so straightforward. That is the power of the",
+      "zh": "需要寫許多 Python 程式；在這裡用 Promptfoo 做紅隊測試，幾乎不用寫程式，就能直接操作，這就是"
+    },
+    {
+      "start": 201.36,
+      "end": 207.75900000000001,
+      "en": "PromptFu itself. And you also have got some popular tools like NVIDIA Garak which is very very good",
+      "zh": "Promptfoo 的力量。另外還有 NVIDIA garak，"
+    },
+    {
+      "start": 207.75900000000001,
+      "end": 219.75900000000001,
+      "en": "for the evaluation of the Gen AI apps. And there is this Microsoft Pirate which is also super good in terms of evaluating the large language model applications. Well I say evaluating the Red",
+      "zh": "很適合評估生成式 AI 應用程式；也有 Microsoft PyRIT，同樣適合評估大型語言模型，"
+    },
+    {
+      "start": 219.75900000000001,
+      "end": 225.199,
+      "en": "Teaming of the large language model applications. So these are the tools that we have got for Red",
+      "zh": "更精確地說，是為大型語言模型應用程式進行紅隊測試。以上都是"
+    },
+    {
+      "start": 225.199,
+      "end": 231.839,
+      "en": "Teaming. But the full focus of this entire course as of today during the time of recording is going",
+      "zh": "紅隊測試工具。不過這門課錄製當下的完整重點，"
+    },
+    {
+      "start": 231.839,
+      "end": 238.96,
+      "en": "to be PromptFu and we have extensive coverage of PromptFu tool. How exactly can we configure",
+      "zh": "會放在 Promptfoo，深入介紹這個工具，包括如何設定，"
+    },
+    {
+      "start": 238.96,
+      "end": 250.08,
+      "en": "the PromptFu and how we can use it within our application under test which is the e-commerce application under test to perform this operation. I'm quite excited for you to learn all of these.",
+      "zh": "以及如何對受測的電商應用程式進行操作。我很期待你學會這些內容。"
+    },
+    {
+      "start": 250.08,
+      "end": 257.2,
+      "en": "So starting our next section we'll talk about how we can configure the local large language model",
+      "zh": "下一節開始，會先介紹如何使用 Ollama 設定本機大型語言模型，"
+    },
+    {
+      "start": 257.2,
+      "end": 268.239,
+      "en": "using OLAMA followed by that we'll talk about how we can actually start you know configuring the application right in our local machine and running the PromptFu in our local machine",
+      "zh": "接著在本機設定應用程式、執行 Promptfoo，"
+    },
+    {
+      "start": 268.239,
+      "end": 272.799,
+      "en": "and understanding all the concepts of PromptFu, Rack testing, AI agent testing. There are so many",
+      "zh": "並了解 Promptfoo、RAG 測試與 AI 代理程式測試的各種概念。"
+    },
+    {
+      "start": 272.799,
+      "end": 281.44,
+      "en": "things to cover. So with this lecture we are done with the introduction of the Red Teaming and how",
+      "zh": "還有很多內容要介紹。這堂課結束後，紅隊測試的入門介紹，"
+    },
+    {
+      "start": 281.44,
+      "end": 291.519,
+      "en": "things are working in real world scenario. There are so many documentation then you can that you can learn and understand which I'm gonna leave it in your hand to read it through as a homework.",
+      "zh": "以及它在實際情境如何運作，就先告一段落。有很多文件可閱讀理解，我會留給你作為課後作業。"
+    },
+    {
+      "start": 292.32,
+      "end": 297.44,
+      "en": "But we are going to be discussing a lot more detail from our next section so just stay tuned.",
+      "zh": "後續章節會討論更多細節，請繼續關注。"
+    }
+  ]
+}

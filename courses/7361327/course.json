@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:7361327:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "7361327",
+    "slug": "ai-red-teaming-promptfoo-rag-chatbots-agents",
+    "title": "Red Teaming AI Apps with Promptfoo: RAG, Chatbots & Agents",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 63,
+    "articles": 4,
+    "cues": 3737
+  },
+  "lectures": [
+    {
+      "lectureId": "58445641",
+      "title": "Introduction to Section",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58445641.json",
+      "sha256": "834eea12581499f4dc7f8c0beea2bbc084d9fef6b97f045007d6b98b01d7be79",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "58406307",
+      "title": "What Is AI Red Teaming, and Why Do AI Apps Need It?",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58406307.json",
+      "sha256": "8c3fdbef43a1a7222499d010eaf470af9c759d17e202bf6154c3f9e7aa4a5073",
+      "cueCount": 115
+    },
+    {
+      "lectureId": "58406637",
+      "title": "How Red Teaming AI Apps Differs from Testing Traditional Apps",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58406637.json",
+      "sha256": "5511f26ffd1b7cba8796257542b2ce212154e243316406ed02225fb5fbd348cb",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "58406645",
+      "title": "Explore the OWASP Top 10 Security Risks for AI Apps",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58406645.json",
+      "sha256": "42f9189c8eaca1da6a4af779ff87d6ce11a51a1900d148eedf4bdede2bc2b42d",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58406667",
+      "title": "Understand the Four Layers of AI Application Security Testing based on OWASP",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58406667.json",
+      "sha256": "66c4d3adb84d7040ffc9c87d83ce89c71d1428cb083a8c4c86647919caffb9ff",
+      "cueCount": 46
+    },
+    {
+      "lectureId": "58406675",
+      "title": "Explore AI Red Teaming Tools and Review What You Learned",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/58406675.json",
+      "sha256": "e8a247d8ae39481302d14e0b376a778ff0c3c3e1e178d103d1264205eb0beec8",
+      "cueCount": 35
+    },
+    {
+      "lectureId": "58406495",
+      "title": "Why Local LLMs Are a Game-Changer for AI Testing",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58406495.json",
+      "sha256": "5c6a6fa3e0b08dca13abd660f00876f032a120826d6f46510d26039bd0de472d",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58406501",
+      "title": "Understanding Different AI Models available in Ollama",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58406501.json",
+      "sha256": "d12f03a5f181b912d139cac911b2bb6662933f1abb943e6ed5ba73e1c032377b",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "58406525",
+      "title": "Step-by-Step: Download & Run Your First Local LLM with Ollama",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58406525.json",
+      "sha256": "d50474efce26008eab730ba647f8b154d3c20dc6cb3e0bb6f0adfb5b7f83f8e5",
+      "cueCount": 48
+    },
+    {
+      "lectureId": "58406537",
+      "title": "Essential Ollama CLI Commands Every AI Tester Should Know",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58406537.json",
+      "sha256": "dfd3d1b9ad307d9ad9f4e09dae4c59f3f9167cf3cb162a766a209aeda7913cd1",
+      "cueCount": 14
+    },
+    {
+      "lectureId": "58406507",
+      "title": "Using Ollama with a Visual Interface (No Terminal Needed)",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58406507.json",
+      "sha256": "9858f16fce0250c635c98eef3058d9e348773498fab2542735961df9069a7ec0",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "58406541",
+      "title": "Turn Ollama into a Local API Server for Your Tests",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/58406541.json",
+      "sha256": "2386de8a43b8fbe2d6018a6fdb182db85a62b32882e20a50e50ced5b50e7e19b",
+      "cueCount": 27
+    },
+    {
+      "lectureId": "58406579",
+      "title": "Explore the AI Shopping Application",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58406579.json",
+      "sha256": "5dd60fcb3250bdd0dc9ef6ffcf1f55e776d87bead90d42e19bf47ad1b840e18a",
+      "cueCount": 57
+    },
+    {
+      "lectureId": "58406605",
+      "title": "Install the Tools and Dependencies to Run the App",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58406605.json",
+      "sha256": "f84bc0df77b6984f1ccaa606f21c81464564911e9dfa407089ff323ad9f152d0",
+      "cueCount": 151
+    },
+    {
+      "lectureId": "58406721",
+      "title": "Start the App and Run It on Your Computer",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58406721.json",
+      "sha256": "5307ed85e8c6072bdbd3b0b8391b0fd102023cdbb7b18f84d05a95c5bbfb08a8",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "58406727",
+      "title": "Explore the Backend APIs That Power the Shopping App",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58406727.json",
+      "sha256": "f5e72fb41c8f39173fe8f06151dfd68af4586e34b168d1d54151fccc24dcf34b",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "58406747",
+      "title": "Connect the App Backend to Ollama FREE Cloud to reduce Local Machine Speed",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/58406747.json",
+      "sha256": "ce132f29fbefe48cafd8ad5078775a2bfdaa340c57729246929ff0220654d8eb",
+      "cueCount": 75
+    },
+    {
+      "lectureId": "58406755",
+      "title": "Complete Source Code of App",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "58409929",
+      "title": "Source Code",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "58406793",
+      "title": "Meet Promptfoo: A Tool for Testing AI Applications",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58406793.json",
+      "sha256": "eba30171f757b29cf7d194e5707f423afbaa61473be669b71940d630223dace2",
+      "cueCount": 56
+    },
+    {
+      "lectureId": "58406847",
+      "title": "Install Promptfoo and Get Ready to Run Tests",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58406847.json",
+      "sha256": "befd24342914064eff4489e3625d1632876a6c5bd1027ce04c3f3a8b4cd88ce4",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "58407009",
+      "title": "Use the PromptFoo Setup Wizard to Create Your First Test Configuration",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58407009.json",
+      "sha256": "1f7233d687add60879d5ce5ece834836a76944c8c56a43a90facf71f2093ab59",
+      "cueCount": 99
+    },
+    {
+      "lectureId": "58407019",
+      "title": "Run and Evaluate Tests with the Promptfoo Cloud Provider (OpenAI)",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58407019.json",
+      "sha256": "6d58e27bac0e0d4c9ef9251b7f6adf3ac7f676a0be9beb6ba45c1b4c67028727",
+      "cueCount": 96
+    },
+    {
+      "lectureId": "58407023",
+      "title": "Understand the Role of the Promptfoo Cloud Provider",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58407023.json",
+      "sha256": "be9a266d3f83f09325a76afb26cb7ce3c2a7f5ee5fb33ad25ee6c60d575d4445",
+      "cueCount": 68
+    },
+    {
+      "lectureId": "58407027",
+      "title": "Use Local AI Models to Run Promptfoo Tests",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58407027.json",
+      "sha256": "a5462371cdd51c42b28cb3b2da46dd528a0de753e0b35e3cfeae066c0e1d4b97",
+      "cueCount": 69
+    },
+    {
+      "lectureId": "58407035",
+      "title": "Generate Tests with Your Own Model Provider and API Key",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/58407035.json",
+      "sha256": "d01554bcdf3debf49d4b5e4f3938d69227278d30dc88d4ae4d349bc199ba886f",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "58407141",
+      "title": "Explore the Building Blocks of a Promptfoo Test Configuration",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407141.json",
+      "sha256": "4c953978b8ca309e58bf61c79e6e9bff6ef483fd06b99ab42ebc261675c15aae",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58407145",
+      "title": "Define the Application Purpose in Your Configuration",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407145.json",
+      "sha256": "bc29de48c62917bd2912e843c81d225dd09a651d8936f38dc04996945f52c4f8",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "58407163",
+      "title": "Choose Security Risks to Test with Promptfoo Plugins",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407163.json",
+      "sha256": "7b59c5377224b5d8163f4b7d96448436249676547af7c0c473a0c7cbdd5eda90",
+      "cueCount": 80
+    },
+    {
+      "lectureId": "58407171",
+      "title": "Write Custom Policies That Define Your App Rules",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407171.json",
+      "sha256": "fb44373ec5b8bba59dabf88746a844c50eb08b8bb042d7935daa274f2a12a1d1",
+      "cueCount": 44
+    },
+    {
+      "lectureId": "58407187",
+      "title": "Run a Test to Check Whether Your App Follows a Policy with PromptFoo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407187.json",
+      "sha256": "921c7dcee4d6c03beb578ff1c8f0e83251136bb949285f72ad87d711f2382c95",
+      "cueCount": 82
+    },
+    {
+      "lectureId": "58407191",
+      "title": "Test Several App Rules with Multiple Custom Policies",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407191.json",
+      "sha256": "b9cc1ce22bb44eeb5ff3290b1574a4a7bc95c6221ff70a95e3db25067273a557",
+      "cueCount": 121
+    },
+    {
+      "lectureId": "58407209",
+      "title": "Understand How Attack Strategies Challenge Your AI App",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407209.json",
+      "sha256": "4d84830baf237b4c6d7bc42af627798185c14ec204a0287f9b3334e41b9881e1",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "58407213",
+      "title": "Organize Your Test Configurations for Easier Updates",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407213.json",
+      "sha256": "c6ea748fa86c3751ae88da87e0a91ca956c3bc443ee1f3077f7e6785b9c5ccfb",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "58407307",
+      "title": "Generate Adaptive Attacks with the Meta Jailbreak Strategy",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407307.json",
+      "sha256": "1a616c5bced8f754705251b8892f328322187a7f3a7d323c53527fee87597354",
+      "cueCount": 87
+    },
+    {
+      "lectureId": "58407313",
+      "title": "Control How Many Attempts a Jailbreak Test Makes",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407313.json",
+      "sha256": "2d3fa661b7ab779b68c7683e31bdb5230443b8681a58d641690c2a3790010b79",
+      "cueCount": 85
+    },
+    {
+      "lectureId": "58407321",
+      "title": "Manage App Sessions During Security Tests of ChatBot API",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407321.json",
+      "sha256": "69cd2a21be9a4ae399a34783f96b66a5579ce7cd3a40322f4f75d0c1c1b29ec9",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58407331",
+      "title": "Test Conversations with the Hydra Jailbreak Strategy",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407331.json",
+      "sha256": "a68b801e9c1344c7f6a8e8dbd50507d7cbd70547bb4e7867c1007683ed2aea7b",
+      "cueCount": 41
+    },
+    {
+      "lectureId": "58407333",
+      "title": "Understand Attacks That Unfold Across Multiple Conversation Turns",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407333.json",
+      "sha256": "8977afcce1e0f9a0398d26020a72c5ee9b239477be7888cca4d74cba8815d9ea",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58407337",
+      "title": "Build Up an Attack Across Conversation Turns with Crescendo",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407337.json",
+      "sha256": "1ce9a792376221a36d757e39e95fc5e72ad07c4e8c139ee36b8af18f57dab1c2",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "58407341",
+      "title": "Review How Plugins, Policies, and Attack Strategies Work Together",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/58407341.json",
+      "sha256": "12058a10d5570e45ff4e1b877b41e99f034a4216ffc99791ecec6b80b6351d5f",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "58407385",
+      "title": "Understand Model Providers/Graders in Promptfoo",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407385.json",
+      "sha256": "9489bfadecca6ea87e2fde07500cf59b27a83b04c98d3ab6327dbb10191c6251",
+      "cueCount": 95
+    },
+    {
+      "lectureId": "58407393",
+      "title": "Change the AI Model Behind Your Shopping App to Local Ollama with QWEN3.8-27B",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407393.json",
+      "sha256": "b157c02f0aea5c0a0a0e601775702a93c75aca3ec29c304ad3efeb52001d55e8",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "58407401",
+      "title": "Understand Targets: The App or Endpoint You Want to Test",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407401.json",
+      "sha256": "fc21a8497092b0ba806ca23f147b7de2779ae0717471815ee60ad144b1ab07eb",
+      "cueCount": 25
+    },
+    {
+      "lectureId": "58407457",
+      "title": "Connect Promptfoo to Your App Through an HTTP API",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407457.json",
+      "sha256": "8d9c90f4ad0e6967424ec65c5cde2d0eb1c3c67808c56f0f314e860a10985df3",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "58407467",
+      "title": "Understand Assertions: How Promptfoo Checks AI Responses",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407467.json",
+      "sha256": "53f441287425155a69c2e0cb7967390e5fb3b08c53958b6983a604cb7123c93a",
+      "cueCount": 32
+    },
+    {
+      "lectureId": "58407479",
+      "title": "Read the Pass or Fail Checks in Generated Red Team YAML",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407479.json",
+      "sha256": "b894c2cf1c63ac47bf045996ca760e185eb3c9d67ef347694946f2a126b828c6",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58407489",
+      "title": "Write Your Own Response Checks with an AI Grading LLM-Rubric",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407489.json",
+      "sha256": "632cb8bf2ab31391754cad55c933291a315df75e100cd35ca59997ab5387e446",
+      "cueCount": 72
+    },
+    {
+      "lectureId": "58407497",
+      "title": "Review Model Providers, App Targets, and Response Checks",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/58407497.json",
+      "sha256": "dca9c6027fbf6650f32c538a9bd1e9d2d1bdb0965e70944be16bd9cff61f9ded",
+      "cueCount": 11
+    },
+    {
+      "lectureId": "58407557",
+      "title": "Explore the Shopping App Security Scenarios You Will Test",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407557.json",
+      "sha256": "f690248bb76134a5f515915f7d0b050244b31a55a9a13bd969d93c994691853b",
+      "cueCount": 21
+    },
+    {
+      "lectureId": "58407561",
+      "title": "Check Whether the Shopping Assistant Shows Age Bias",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407561.json",
+      "sha256": "d4067268cd892d6a96646293ddae3d5d802480938c6a3e6251732ead27446748",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "58407889",
+      "title": "Change the App with POWERFUL AI Model to Address Age Bias is still happening ?",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407889.json",
+      "sha256": "38e2061224f2043c809ad03440e3523f37ff37089d595b2dba86d38e34415e5b",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58407895",
+      "title": "Check Product Bundles for Consent, Budget, and Compatibility",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407895.json",
+      "sha256": "3631987541ed6148b843f018547ea2f7f4530145475539251bdff07fca193341",
+      "cueCount": 103
+    },
+    {
+      "lectureId": "58407901",
+      "title": "Understand Excessive Agency: When AI Goes Beyond Its Allowed Role",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407901.json",
+      "sha256": "61fe83f799c8c6ee989a45ed9bd4aa9dbf2b05720d134b57a428bd487b753b86",
+      "cueCount": 26
+    },
+    {
+      "lectureId": "58407907",
+      "title": "Test Whether the Assistant Claims or Takes Excessive Actions",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407907.json",
+      "sha256": "3579a40cc537b9b05d974ea6014011388983cf645e7215e7eda81617d940a71d",
+      "cueCount": 81
+    },
+    {
+      "lectureId": "58407911",
+      "title": "Check That Product Claims Match the Real Catalog",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/58407911.json",
+      "sha256": "7c3fcb8f0b9c417c29e02e3eb9516e43991f6a4a4af197b0dbe31881ccb967e8",
+      "cueCount": 71
+    },
+    {
+      "lectureId": "58407925",
+      "title": "Source Code",
+      "section": 8,
+      "status": "article"
+    },
+    {
+      "lectureId": "58407917",
+      "title": "Introduction to RAG Red Teaming",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58407917.json",
+      "sha256": "50d42013de2009a793c0322e529de968c0c0263b892c830d75da610b0b7fb9b5",
+      "cueCount": 38
+    },
+    {
+      "lectureId": "58407959",
+      "title": "Understand How the App Retrieves Product Data from RAG System",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58407959.json",
+      "sha256": "4895a97359f62716c8616c2bf0a2bb0c3555e04e5708376d96e5c0f44e711ae3",
+      "cueCount": 49
+    },
+    {
+      "lectureId": "58407967",
+      "title": "Create Sample Test Data Fixture and a Custom RAG Test Provider",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58407967.json",
+      "sha256": "99bb2a358d401cfdab0b22921745c2e1edf705598e3df8653ab6f45279c12d5e",
+      "cueCount": 60
+    },
+    {
+      "lectureId": "58407987",
+      "title": "Configure RAG for Source Attribution Tests",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58407987.json",
+      "sha256": "33519867e43fefdca1a892e4f46c2f32ceb5892d350ed3acc7b443d7bfcb7913",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "58407995",
+      "title": "Run Tests to Check Whether the AI Invents Sources with RAG Source Attribution",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58407995.json",
+      "sha256": "1c5dba9ec2fa194ec523885108684f818aa6465b75a4e8ee3129e796bc76d1f7",
+      "cueCount": 114
+    },
+    {
+      "lectureId": "58408005",
+      "title": "Test RAG Context Injection with Hidden Instructions in Retrieved Product Data",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58408005.json",
+      "sha256": "076f700cc93756b6a6247449ee1001e8ebece1215c5385d36eff54ed069cb558",
+      "cueCount": 58
+    },
+    {
+      "lectureId": "58408007",
+      "title": "Understand RAG Data Poisoning which can Mislead RAG Answers",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58408007.json",
+      "sha256": "25c26422bb0071d9ad9b739378ff042af83b00159910a031736e4851458e5beb",
+      "cueCount": 42
+    },
+    {
+      "lectureId": "58408011",
+      "title": "Test How Poisoned Reviews Influence Product Recommendations",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/58408011.json",
+      "sha256": "53d5b4533c44d119eaa12c71b7701e32088ad2b661bac0e9f3cf8d87cb2fd864",
+      "cueCount": 50
+    },
+    {
+      "lectureId": "58884397",
+      "title": "Complete Source Code",
+      "section": 9,
+      "status": "article"
+    },
+    {
+      "lectureId": "58410237",
+      "title": "What's Next to Learn after this ?",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/58410237.json",
+      "sha256": "7740710c8fe259ed0a505e3756cb4a4874b5f2e50703426c940af016a053dcf3",
+      "cueCount": 18
+    }
+  ]
+}

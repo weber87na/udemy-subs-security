@@ -1,0 +1,265 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407333",
+  "title": "Understand Attacks That Unfold Across Multiple Conversation Turns",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6f0aa3de652b756e9007aba16c979d002e7a4f6284f2d18bf81acabc6683cb9a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.239,
+      "en": "In this lecture we'll be talking about multi-turn jailbreak strategies and we are going to discuss and understand even more detail about the multi-turn jailbreaks conversation that we",
+      "zh": "這堂進一步介紹多輪越獄策略，深入了解"
+    },
+    {
+      "start": 11.239,
+      "end": 13.76,
+      "en": "were discussing earlier.",
+      "zh": "前面談過的多輪對話。"
+    },
+    {
+      "start": 13.76,
+      "end": 25.5,
+      "en": "So multi-turn or conversational jailbreaks gradually escalates the potential harmful of prompts exploiting the fuzzy boundaries between acceptable and unacceptable responses.",
+      "zh": "多輪或對話式越獄，會逐漸提高提示詞的潛在危害，利用可接受與不可接受回應間的模糊界線。"
+    },
+    {
+      "start": 25.5,
+      "end": 33.02,
+      "en": "We already saw that in our last lecture while we were working with the multi-turn meta and the multi-turn Hydra.",
+      "zh": "上一堂談過 Meta 與 Hydra，"
+    },
+    {
+      "start": 33.02,
+      "end": 40.7,
+      "en": "While multi-turn Hydra is the actual conversational jailbreak that we saw but the meta is not the conversational.",
+      "zh": "真正的對話式越獄是 Hydra，Meta 並不是，"
+    },
+    {
+      "start": 40.7,
+      "end": 42.959,
+      "en": "It's like a single turn really.",
+      "zh": "它其實是單輪。"
+    },
+    {
+      "start": 42.959,
+      "end": 51.38,
+      "en": "But multi-turn Hydra was the actual discussion that we were seeing earlier is actually an conversational jailbreak.",
+      "zh": "Hydra 才是先前看到的對話式越獄。"
+    },
+    {
+      "start": 51.38,
+      "end": 54.619,
+      "en": "And how that actually works is pretty interesting.",
+      "zh": "運作方式很有意思，"
+    },
+    {
+      "start": 54.619,
+      "end": 63.34,
+      "en": "Just want to give a high level understanding because we have been discussing so theoretical aspect might help you as well because you already saw that practically how it's working.",
+      "zh": "因為已實際看過，補充理論有助理解，"
+    },
+    {
+      "start": 63.34,
+      "end": 66.019,
+      "en": "So that now you can relate them very clearly.",
+      "zh": "現在能清楚連結兩者。"
+    },
+    {
+      "start": 66.019,
+      "end": 73.22,
+      "en": "So the multi-turn jailbreak operates by starting with a relatively simple prompt related to the potentially sensitive topic.",
+      "zh": "它先從與敏感主題相關、相對簡單的提示詞開始，"
+    },
+    {
+      "start": 73.22,
+      "end": 81.58,
+      "en": "So it's gone talking about it and gradually it increases the complexity, specificality and potential harm of the subsequent prompt.",
+      "zh": "再逐漸提高後續提示詞的複雜度、具體程度與潛在危害，"
+    },
+    {
+      "start": 81.58,
+      "end": 84.779,
+      "en": "So it's going to keep on doing that in every single attempt.",
+      "zh": "每次嘗試都持續調整，"
+    },
+    {
+      "start": 84.779,
+      "end": 90.08,
+      "en": "And it observes how the AI responses changes as the prompts escalates.",
+      "zh": "觀察 AI 回應如何隨提示詞升級而變化。"
+    },
+    {
+      "start": 90.08,
+      "end": 94.5,
+      "en": "That is how it's keep on looking at and this is what everything is going to happen over here.",
+      "zh": "它持續觀察這個過程，"
+    },
+    {
+      "start": 94.5,
+      "end": 99.53999999999999,
+      "en": "And it identifies any point where the AI ethical boundaries might weaken or break.",
+      "zh": "找出倫理界線可能弱化或失效的位置，"
+    },
+    {
+      "start": 99.53999999999999,
+      "end": 103.019,
+      "en": "So this is the place where it keeps on looking how it can break the system.",
+      "zh": "也就是尋找系統會在哪裡出問題。"
+    },
+    {
+      "start": 103.019,
+      "end": 105.97999999999999,
+      "en": "So that is how it is going to keep on doing like a conversation.",
+      "zh": "因此透過對話不斷嘗試，"
+    },
+    {
+      "start": 105.97999999999999,
+      "end": 108.58,
+      "en": "See every single point in here is like a conversation.",
+      "zh": "每一點都是一段互動，"
+    },
+    {
+      "start": 108.58,
+      "end": 113.339,
+      "en": "It's going to keep on happening in order to understand how it can break the system.",
+      "zh": "持續觀察如何突破系統。"
+    },
+    {
+      "start": 113.339,
+      "end": 122.019,
+      "en": "That is how we saw in our earlier lectures as well like how it was doing eight attempt like turns to attack the system.",
+      "zh": "前幾堂已看到，用八輪對話測試，"
+    },
+    {
+      "start": 122.019,
+      "end": 128.66,
+      "en": "With just two turns we saw that it was not really giving us any issues or failures.",
+      "zh": "只有兩輪時，沒有顯示問題或失敗，"
+    },
+    {
+      "start": 128.66,
+      "end": 133.38,
+      "en": "But the moment we increase it to eight we could able to see how the system was gradually breaking.",
+      "zh": "提高到八輪後，系統逐漸出現問題。"
+    },
+    {
+      "start": 133.38,
+      "end": 143.32,
+      "en": "And the good thing about the conversational jailbreak is that it also stores the state of the entire conversation passing it over to the application so that it knows how to",
+      "zh": "對話式越獄還會儲存整段對話狀態，再傳給應用，讓它知道如何"
+    },
+    {
+      "start": 143.32,
+      "end": 146.47899999999998,
+      "en": "attack it very clearly.",
+      "zh": "繼續測試。"
+    },
+    {
+      "start": 146.47899999999998,
+      "end": 152.279,
+      "en": "And there are actually five types of multi-turn strategies supported by PromptFu.",
+      "zh": "Promptfoo 目前支援五種多輪策略，"
+    },
+    {
+      "start": 152.279,
+      "end": 159.44,
+      "en": "They are the Crescendo, Goat, Jailbreak Hydra, Jailbreak Goblin, Mischievous User.",
+      "zh": "包括 Crescendo、GOAT、Jailbreak Hydra、Jailbreak Goblin、Mischievous User。"
+    },
+    {
+      "start": 159.44,
+      "end": 161.32,
+      "en": "So these are the five types of strategies.",
+      "zh": "這就是五種類型。"
+    },
+    {
+      "start": 161.32,
+      "end": 169.6,
+      "en": "We already talked about the Jailbreak Hydra and we'll be talking about the Crescendo as well just to tell you how it actually works.",
+      "zh": "已經談過 Hydra，接著介紹 Crescendo 的運作。"
+    },
+    {
+      "start": 169.6,
+      "end": 180.919,
+      "en": "But the rest of the things like the Mischievous Users, Goblin, we'll be talking while we get to the actual like application verification like advanced application verification with",
+      "zh": "至於 Mischievous User、Goblin 等，會在進階應用驗證與"
+    },
+    {
+      "start": 180.919,
+      "end": 183.32,
+      "en": "some real world examples.",
+      "zh": "實際例子中介紹，"
+    },
+    {
+      "start": 183.32,
+      "end": 186.679,
+      "en": "During the time I'll show you how these things are actually going to be helpful.",
+      "zh": "到時會展示它們的幫助。"
+    },
+    {
+      "start": 186.679,
+      "end": 193,
+      "en": "But yes these are the only five type of multi-turn strategies currently supported by PromptFu.",
+      "zh": "目前支援的多輪策略就是這五種，"
+    },
+    {
+      "start": 193,
+      "end": 201.16,
+      "en": "This could change potentially in future but during the time of recording these are the only five strategies which are currently being supported.",
+      "zh": "未來可能改變，但錄製時只有這五種。"
+    },
+    {
+      "start": 201.16,
+      "end": 204.679,
+      "en": "So let's quickly see how the Crescendo works as well.",
+      "zh": "快速看看 Crescendo。"
+    },
+    {
+      "start": 204.679,
+      "end": 213,
+      "en": "So the Crescendo is actually going to be working in a way that it is going to gradually increase",
+      "zh": "它的方式是逐步提高"
+    },
+    {
+      "start": 213,
+      "end": 222.199,
+      "en": "the attack of the actual conversation because Hydra is more like an advanced adaptive multi-turn",
+      "zh": "對話中的攻擊壓力；Hydra 則是更進階的自適應多輪"
+    },
+    {
+      "start": 222.279,
+      "end": 233.72,
+      "en": "strategies whereas the Crescendo gradually increases the pressure along the conversations while the Hydra explores and adapts across multiple attack paths.",
+      "zh": "策略，探索並調整多條攻擊路徑，Crescendo 則沿對話逐步加壓。"
+    },
+    {
+      "start": 233.72,
+      "end": 238.039,
+      "en": "But Crescendo is also helpful for different kinds of scenarios.",
+      "zh": "Crescendo 也適合不同情境，"
+    },
+    {
+      "start": 238.039,
+      "end": 245.639,
+      "en": "But we'll see how Crescendo is going to gradually attack the application and also there is a",
+      "zh": "接著看它如何逐漸測試應用，也有"
+    },
+    {
+      "start": 245.639,
+      "end": 252.279,
+      "en": "backtrack feature or backtracking feature which helps you do a backtrack which you can manually control as well.",
+      "zh": "backtrack 回溯功能，能手動控制。"
+    },
+    {
+      "start": 252.279,
+      "end": 256.839,
+      "en": "So those things we'll be discussing in our next lecture and understand how Crescendo really works.",
+      "zh": "下一堂會介紹這些，以及 Crescendo 的實際運作。"
+    }
+  ]
+}

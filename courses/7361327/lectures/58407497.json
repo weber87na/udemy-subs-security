@@ -1,0 +1,79 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407497",
+  "title": "Review Model Providers, App Targets, and Response Checks",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "9e9fbfbe21d0b82057fc05302ef2a18df281a03552b6fff7e74152558ece9145",
+  "cues": [
+    {
+      "start": 0,
+      "end": 4.159,
+      "en": "Finally we have reached to the end of this particular section and in this section we have",
+      "zh": "終於來到本節結尾，我們"
+    },
+    {
+      "start": 4.159,
+      "end": 12.079,
+      "en": "completed all the providers targets and how we can work with assertions and also we know about",
+      "zh": "介紹了 providers、targets 與 assertions，還有"
+    },
+    {
+      "start": 12.079,
+      "end": 22.399,
+      "en": "the reporting that's the reason why i have not gone through that but these are the whole details we have been talking about in the past two sections and we now are quite strong with a lot",
+      "zh": "先前已談過的報告，所以這裡沒有重複。這兩節內容讓我們掌握許多"
+    },
+    {
+      "start": 22.399,
+      "end": 28.079,
+      "en": "of information about how the prompt foo configurations are written, how they work,",
+      "zh": "Promptfoo 設定的寫法與運作，"
+    },
+    {
+      "start": 28.079,
+      "end": 34.56,
+      "en": "what is the reason, purpose, exist, what is plugin, policies, strategies, providers, targets,",
+      "zh": "包括 purpose、plugins、policies、strategies、providers、targets，"
+    },
+    {
+      "start": 34.56,
+      "end": 45.919,
+      "en": "and how you can generate them, attack the application under test and get the responses and how you can assert them like how assertion works and how you can view the reporting which",
+      "zh": "以及如何產生測試、攻擊受測應用程式、取得回應、驗證斷言並查看報告，"
+    },
+    {
+      "start": 45.919,
+      "end": 52.799,
+      "en": "is great. So this is the end of the foundational elements of the prompt. With that we have fully",
+      "zh": "很不錯。Promptfoo 的基礎介紹到這裡，"
+    },
+    {
+      "start": 52.799,
+      "end": 59.119,
+      "en": "completed all the foundation element. From our next section we'll talk about more plugins and",
+      "zh": "所有基礎都完成了。下一節會結合更多外掛"
+    },
+    {
+      "start": 59.119,
+      "end": 65.519,
+      "en": "strategies with some real world example of our e-commerce based smart card application and we'll",
+      "zh": "與策略，以電子商務 SmartKart 應用程式的實例，"
+    },
+    {
+      "start": 65.519,
+      "end": 71.76,
+      "en": "see how things work. Followed by that we can also start working on how you can target a specific",
+      "zh": "看看如何運作。之後也會針對應用程式的特定"
+    },
+    {
+      "start": 71.76,
+      "end": 80,
+      "en": "elements of applications to be tested using prompt foo and uncover some security vulnerabilities of the app.",
+      "zh": "部分使用 Promptfoo 測試，找出資安弱點。"
+    }
+  ]
+}

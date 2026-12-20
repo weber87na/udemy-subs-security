@@ -1,0 +1,919 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406605",
+  "title": "Install the Tools and Dependencies to Run the App",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "4c38e24afb80784903dbf7d370673e0954ae0495fbd8088061b8b0773d042a34",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.26,
+      "en": "So let's start talking about the installation of the application under test for security testing using PromptFu.",
+      "zh": "現在開始安裝要用 Promptfoo 進行資安測試的應用程式。"
+    },
+    {
+      "start": 9.26,
+      "end": 15.64,
+      "en": "So what we're going to be doing is we are going to have the back end of the application as you are seeing over here, which is written in Python.",
+      "zh": "後端使用 Python 撰寫，"
+    },
+    {
+      "start": 15.64,
+      "end": 17.559,
+      "en": "So you need Python library.",
+      "zh": "所以需要 Python，"
+    },
+    {
+      "start": 17.559,
+      "end": 22.44,
+      "en": "And also there is a front end of the application, which is written in the Node.js.",
+      "zh": "前端則使用 Node.js，"
+    },
+    {
+      "start": 22.44,
+      "end": 27.379,
+      "en": "So you need to have the node installation done within your machine.",
+      "zh": "因此電腦也要安裝 Node.js。"
+    },
+    {
+      "start": 27.379,
+      "end": 33.959,
+      "en": "So the installation process is pretty much similar for both Windows as well as for the Mac operating system.",
+      "zh": "Windows 與 macOS 的安裝流程大致相同，"
+    },
+    {
+      "start": 33.959,
+      "end": 39.86,
+      "en": "So I'm going to be concentrating on the Mac operating system, like what are the installation that you are going to be focusing on.",
+      "zh": "這裡主要示範 macOS 的安裝項目，"
+    },
+    {
+      "start": 39.86,
+      "end": 45.34,
+      "en": "But for Windows, if there are any specific changes required, I will also address them as well.",
+      "zh": "Windows 若有特別差異，也會說明。"
+    },
+    {
+      "start": 45.34,
+      "end": 50,
+      "en": "So I'll just show you what a thing that you need to do in first place.",
+      "zh": "先看看第一步要做什麼。"
+    },
+    {
+      "start": 50,
+      "end": 58.939,
+      "en": "So you see that the moment you're going to have this particular project, the first thing is because the back end requires you to have a Python library.",
+      "zh": "取得專案後，因為後端需要 Python，"
+    },
+    {
+      "start": 58.939,
+      "end": 62.099000000000004,
+      "en": "So let's first start the Python installation.",
+      "zh": "先安裝 Python。"
+    },
+    {
+      "start": 62.099000000000004,
+      "end": 69.099,
+      "en": "So I'm going to open the Safari browser, and I'm going to go to python.org.",
+      "zh": "開啟 Safari，前往 python.org，"
+    },
+    {
+      "start": 69.099,
+      "end": 72.099,
+      "en": "And over here, you can see that we have got the downloads.",
+      "zh": "這裡有 Downloads，"
+    },
+    {
+      "start": 72.099,
+      "end": 80.9,
+      "en": "So you can download the latest version of Python if you wanted to, or you can also download the Python version 1.3 or whichever that you are looking for.",
+      "zh": "可以下載最新版，或選擇其他版本（原字幕版本數字辨識不清），"
+    },
+    {
+      "start": 80.9,
+      "end": 84,
+      "en": "I mean, there is no restriction on that part at least.",
+      "zh": "目前沒有特別限制。"
+    },
+    {
+      "start": 84,
+      "end": 94.199,
+      "en": "So if you're going to be going with the Python version 1.14 that you are seeing over here, which is released in April, so I'm going to go ahead and download that version.",
+      "zh": "我選畫面上四月發布的版本（原字幕作 1.14，版本待核對）。"
+    },
+    {
+      "start": 94.199,
+      "end": 96.279,
+      "en": "So I'm just going to scroll down.",
+      "zh": "向下捲動，"
+    },
+    {
+      "start": 96.279,
+      "end": 98.8,
+      "en": "It depends on the operating system that you're working with.",
+      "zh": "依使用的作業系統選擇，"
+    },
+    {
+      "start": 98.8,
+      "end": 100.559,
+      "en": "So I'm working with the Mac operating system.",
+      "zh": "我用 macOS，"
+    },
+    {
+      "start": 100.559,
+      "end": 103.63900000000001,
+      "en": "So I'm going to be downloading this Mac OS installer.",
+      "zh": "所以下載 macOS Installer。"
+    },
+    {
+      "start": 103.63900000000001,
+      "end": 108.59899999999999,
+      "en": "If you're using Windows, most of the time you'll be using 64 bit for sure.",
+      "zh": "如果用 Windows，多半是 64 位元，"
+    },
+    {
+      "start": 108.59899999999999,
+      "end": 110.47999999999999,
+      "en": "So go ahead with this one.",
+      "zh": "可以選這個。"
+    },
+    {
+      "start": 111.059,
+      "end": 115.3,
+      "en": "So I'm going to go and click that, and it's going to be downloading it for me.",
+      "zh": "點選後開始下載，"
+    },
+    {
+      "start": 115.3,
+      "end": 118.739,
+      "en": "And I'm going to go and open the Python installer.",
+      "zh": "再開啟 Python 安裝程式，"
+    },
+    {
+      "start": 118.739,
+      "end": 124.26,
+      "en": "And I'm going to hit continue, continue, agree, and install it.",
+      "zh": "依序按 Continue、Agree 與 Install，"
+    },
+    {
+      "start": 124.26,
+      "end": 132.97899999999998,
+      "en": "And I'm going to enter my super secret password to install the Python within my machine.",
+      "zh": "輸入電腦的管理密碼來安裝。"
+    },
+    {
+      "start": 132.97899999999998,
+      "end": 136.619,
+      "en": "As you can see, it's installed there, which is great.",
+      "zh": "可以看到已安裝完成，"
+    },
+    {
+      "start": 136.619,
+      "end": 140.25900000000001,
+      "en": "And I'm going to close it, move it to trash. Perfect.",
+      "zh": "關閉，再把安裝程式移到垃圾桶。"
+    },
+    {
+      "start": 141.039,
+      "end": 143.22,
+      "en": "The installation is going to be same for the Windows as well.",
+      "zh": "Windows 安裝概念相同，"
+    },
+    {
+      "start": 143.22,
+      "end": 144.82,
+      "en": "There is no change.",
+      "zh": "沒有太大差別。"
+    },
+    {
+      "start": 144.82,
+      "end": 149.419,
+      "en": "And you also need to have a Node.js downloaded as well.",
+      "zh": "另外也要下載 Node.js，"
+    },
+    {
+      "start": 149.419,
+      "end": 154.199,
+      "en": "And because I have already downloaded within my machine, I don't have to install it one more time.",
+      "zh": "我已經安裝，所以不必再裝。"
+    },
+    {
+      "start": 154.199,
+      "end": 159.22,
+      "en": "But for you, if you're using Mac operating system, just copy paste this particular command to install it.",
+      "zh": "macOS 使用者可以複製這個命令安裝，"
+    },
+    {
+      "start": 159.22,
+      "end": 162.86,
+      "en": "Or if you're using Windows, just do this to install it.",
+      "zh": "Windows 則使用這裡的方式。"
+    },
+    {
+      "start": 162.86,
+      "end": 172.059,
+      "en": "Or if you're a fan of binary installation, you can also download the binary from here, which can be a zip or an MSI to install it. Right.",
+      "zh": "如果偏好安裝檔，也能從這裡下載二進位套件，例如 ZIP 或 MSI。"
+    },
+    {
+      "start": 172.059,
+      "end": 173.059,
+      "en": "This is how you install the Node.js.",
+      "zh": "以上就是 Node.js 安裝方式，"
+    },
+    {
+      "start": 173.059,
+      "end": 174.899,
+      "en": "It's pretty straightforward.",
+      "zh": "非常直接，"
+    },
+    {
+      "start": 174.899,
+      "end": 176.539,
+      "en": "You might have done that.",
+      "zh": "你可能已經做過，"
+    },
+    {
+      "start": 176.539,
+      "end": 179.66,
+      "en": "If not, please do it like this.",
+      "zh": "還沒的話請先安裝。"
+    },
+    {
+      "start": 179.66,
+      "end": 185.38,
+      "en": "So once you have all the dependencies like the libraries, which is required, installation is done.",
+      "zh": "必要相依工具都安裝後，"
+    },
+    {
+      "start": 185.38,
+      "end": 193.22,
+      "en": "And then we can just start off working with I think we have the Python right now, but just want to double check if we have it correctly installed or not.",
+      "zh": "先確認 Python 是否正確安裝。"
+    },
+    {
+      "start": 193.22,
+      "end": 195.179,
+      "en": "So this is my terminal over here.",
+      "zh": "這是終端機，"
+    },
+    {
+      "start": 195.179,
+      "end": 198.419,
+      "en": "I'm going to restart the terminal just in case.",
+      "zh": "為保險起見重新啟動，"
+    },
+    {
+      "start": 198.419,
+      "end": 203.5,
+      "en": "And I'm going to say Python 3, hyphen, hyphen version, and you can see that we have got",
+      "zh": "輸入 python3 --version，就能看到"
+    },
+    {
+      "start": 203.5,
+      "end": 210.46,
+      "en": "the Python available over here, which means it is already there, the Python version 1.4.",
+      "zh": "Python 已可使用（原字幕版本作 1.4，數字不清）。"
+    },
+    {
+      "start": 210.46,
+      "end": 214.66,
+      "en": "And you can also do something like Python 3.",
+      "zh": "也可以輸入 python3，"
+    },
+    {
+      "start": 214.66,
+      "end": 224.46,
+      "en": "And you can just say which something like this, which Python 3 is also going to show you the path of where the Python is currently being installed. Right.",
+      "zh": "或用 which python3，查看目前安裝路徑。"
+    },
+    {
+      "start": 224.74,
+      "end": 229.179,
+      "en": "So you can check that the Python is already available within your Mac operating system.",
+      "zh": "這樣就能確認 macOS 已有 Python，"
+    },
+    {
+      "start": 229.179,
+      "end": 233.36,
+      "en": "So the moment you install it, everything is going to be set for you, which is great.",
+      "zh": "安裝後設定也都備妥。"
+    },
+    {
+      "start": 233.36,
+      "end": 244.419,
+      "en": "And now I'm going to start working with the backend to set up the Python virtual environment so that I can install some required dependencies.",
+      "zh": "接下來設定後端的 Python 虛擬環境，安裝所需相依套件。"
+    },
+    {
+      "start": 244.419,
+      "end": 250.619,
+      "en": "So this is important for the backend to install the dependencies like how you do for the front",
+      "zh": "就像前端把 npm 套件安裝到"
+    },
+    {
+      "start": 250.619,
+      "end": 256.5,
+      "en": "end with the npm packages in the node underscore module folder.",
+      "zh": "node_modules 資料夾，"
+    },
+    {
+      "start": 256.5,
+      "end": 258.5,
+      "en": "The same thing goes for the backend as well.",
+      "zh": "後端也是類似概念，"
+    },
+    {
+      "start": 258.5,
+      "end": 259.859,
+      "en": "It is very, very straightforward.",
+      "zh": "做法很直接，"
+    },
+    {
+      "start": 259.859,
+      "end": 263.26,
+      "en": "Just take it easy and see what I'm doing over here.",
+      "zh": "先放輕鬆，跟著看，"
+    },
+    {
+      "start": 263.26,
+      "end": 264.26,
+      "en": "Then you can understand everything.",
+      "zh": "就能理解，"
+    },
+    {
+      "start": 264.26,
+      "end": 266.7,
+      "en": "It's very, very straightforward.",
+      "zh": "並不複雜。"
+    },
+    {
+      "start": 266.7,
+      "end": 272.54,
+      "en": "So within this EA smart shopping app, just do command shift B or control shift B in Windows.",
+      "zh": "在 EA Smart Shopping App 裡開啟命令選單；講師說 Command+Shift+B 或 Windows 的 Ctrl+Shift+B（快捷鍵依原字幕，待核對）。"
+    },
+    {
+      "start": 272.54,
+      "end": 276.119,
+      "en": "There is this create new terminal as you are seeing over here.",
+      "zh": "找到 Create New Terminal，"
+    },
+    {
+      "start": 276.119,
+      "end": 282.119,
+      "en": "So go and click that and choose whichever terminal that you use.",
+      "zh": "點選後選想用的終端機，"
+    },
+    {
+      "start": 282.119,
+      "end": 285.279,
+      "en": "I use zsh terminal, so I'm going to choose that one.",
+      "zh": "我用 zsh，"
+    },
+    {
+      "start": 285.279,
+      "end": 287.76,
+      "en": "And this is what is going to be ending up over here for me.",
+      "zh": "就會出現這個畫面，"
+    },
+    {
+      "start": 287.76,
+      "end": 290.119,
+      "en": "So it's a try out EA smart shopping app.",
+      "zh": "目前位於 EA Smart Shopping App，"
+    },
+    {
+      "start": 290.119,
+      "end": 292.079,
+      "en": "This is the folder location.",
+      "zh": "這是資料夾路徑。"
+    },
+    {
+      "start": 292.079,
+      "end": 296.519,
+      "en": "And I'm going to go to the backend of my application.",
+      "zh": "接著進入後端，"
+    },
+    {
+      "start": 296.519,
+      "end": 298.72,
+      "en": "So I'm just going to say backend like that.",
+      "zh": "輸入 cd backend，"
+    },
+    {
+      "start": 298.72,
+      "end": 305.92,
+      "en": "And if I'm going to do ls, it's going to show me all the files, which is pretty much exactly the same files as you are seeing over here. Cool.",
+      "zh": "再執行 ls，就會列出和左邊相同的檔案。"
+    },
+    {
+      "start": 306.72,
+      "end": 307.72,
+      "en": "So let's just come out of it.",
+      "zh": "先關掉其他視窗，"
+    },
+    {
+      "start": 307.72,
+      "end": 308.72,
+      "en": "I don't need it.",
+      "zh": "這裡不需要。"
+    },
+    {
+      "start": 308.72,
+      "end": 312,
+      "en": "But you can see that there is an interesting requirements.txt file.",
+      "zh": "注意這個 requirements.txt，"
+    },
+    {
+      "start": 312,
+      "end": 317.279,
+      "en": "This is a file which has all the different libraries that I need for the backend to work.",
+      "zh": "裡面列出後端運作需要的各種程式庫。"
+    },
+    {
+      "start": 317.279,
+      "end": 325.519,
+      "en": "Don't worry about the DeepEvalTest.python because as I told you, this particular project is part of my DeepEval course.",
+      "zh": "不用管 DeepEval 測試的 Python 檔案，這個專案也用於我的 DeepEval 課程，"
+    },
+    {
+      "start": 325.519,
+      "end": 328.16,
+      "en": "So I'm just going to be using it from there.",
+      "zh": "所以這裡重用，"
+    },
+    {
+      "start": 328.16,
+      "end": 330.559,
+      "en": "So I don't need all the libraries for DeepEval.",
+      "zh": "但不需要所有 DeepEval 程式庫，"
+    },
+    {
+      "start": 330.559,
+      "end": 336.88,
+      "en": "You just need the backend of the fast API alone, which is important for you to work with.",
+      "zh": "只需要 FastAPI 後端的必要項目。"
+    },
+    {
+      "start": 336.88,
+      "end": 344.82,
+      "en": "And now what I'm going to do is because we have got all the packages in the requirements.txt file, I'm just going to start installing it.",
+      "zh": "套件都列在 requirements.txt，接著安裝，"
+    },
+    {
+      "start": 344.82,
+      "end": 354.6,
+      "en": "But before I do that, I also need to create a virtual environment of the Python so that all the libraries sits on that particular directory.",
+      "zh": "不過先建立 Python 虛擬環境，讓程式庫放在專屬目錄。"
+    },
+    {
+      "start": 354.6,
+      "end": 355.6,
+      "en": "I know it's confusing.",
+      "zh": "我知道可能有點混亂，"
+    },
+    {
+      "start": 355.6,
+      "end": 360.16,
+      "en": "Like you might have not heard about the virtual environment before if you have not worked with Python.",
+      "zh": "沒用過 Python 的人，可能沒聽過虛擬環境，"
+    },
+    {
+      "start": 360.76,
+      "end": 363.559,
+      "en": "I'm just going to quickly show you what virtual environment is all about.",
+      "zh": "先快速說明。"
+    },
+    {
+      "start": 363.559,
+      "end": 373.019,
+      "en": "So if you're just going to go and search for virtualenv in Python, something like that, maybe Gemini will tell you immediately.",
+      "zh": "搜尋 Python virtualenv，例如 Gemini 就會立即解釋，"
+    },
+    {
+      "start": 373.019,
+      "end": 382.119,
+      "en": "So the Python virtual environment is an isolated directory that contains its own Python interpreter, standard libraries and installed packages.",
+      "zh": "Python 虛擬環境是獨立目錄，有自己的 Python 直譯器、標準程式庫與套件。"
+    },
+    {
+      "start": 382.119,
+      "end": 388,
+      "en": "And using virtual environments prevents version conflict between different projects within your computer.",
+      "zh": "使用它能避免電腦上不同專案的版本衝突，"
+    },
+    {
+      "start": 388.04,
+      "end": 394.32,
+      "en": "So because we will be using multiple different projects sometime and some project might require",
+      "zh": "因為可能同時使用多個專案，有的需要"
+    },
+    {
+      "start": 394.32,
+      "end": 400.079,
+      "en": "a specific version of the packages and some project may be requiring some other packages.",
+      "zh": "特定套件版本，有的要其他套件，"
+    },
+    {
+      "start": 400.079,
+      "end": 410.2,
+      "en": "So having all of them isolated by creating a Python's virtual environment will actually reduce those conflicts or remove those conflicts.",
+      "zh": "用虛擬環境把它們隔離，就能減少或避免衝突。"
+    },
+    {
+      "start": 410.2,
+      "end": 412.55899999999997,
+      "en": "That's why we need to create a virtual environment.",
+      "zh": "所以需要建立虛擬環境。"
+    },
+    {
+      "start": 412.55899999999997,
+      "end": 416.32,
+      "en": "And that's exactly the same thing goes for the Windows users as well.",
+      "zh": "Windows 也是相同道理，"
+    },
+    {
+      "start": 416.32,
+      "end": 421.44,
+      "en": "It's not just for Mac OS or Linux OS, but it is also for the Windows operating system.",
+      "zh": "不只 macOS 或 Linux，Windows 一樣適用。"
+    },
+    {
+      "start": 421.44,
+      "end": 429.119,
+      "en": "And the way you create the virtual environment is by using this option like python3-m venv-env.",
+      "zh": "建立方式是 python3 -m venv，後面指定環境目錄，"
+    },
+    {
+      "start": 429.119,
+      "end": 432.079,
+      "en": "And similarly, the same thing goes for the Windows users as well.",
+      "zh": "Windows 也一樣，"
+    },
+    {
+      "start": 432.079,
+      "end": 438.119,
+      "en": "As you can see over here, just that there is no three there in the suffix.",
+      "zh": "只是這裡的命令不帶 python 後面的 3，"
+    },
+    {
+      "start": 438.119,
+      "end": 439.119,
+      "en": "That's the only difference.",
+      "zh": "這是差異。"
+    },
+    {
+      "start": 439.119,
+      "end": 444.079,
+      "en": "And then you need to activate the virtual environment so that you can start working with it.",
+      "zh": "接著要啟用虛擬環境，才能使用。"
+    },
+    {
+      "start": 444.079,
+      "end": 447.48,
+      "en": "And that's how you do it in the Mac OS and in Windows.",
+      "zh": "macOS 與 Windows 的啟用方式"
+    },
+    {
+      "start": 447.48,
+      "end": 454.279,
+      "en": "It's a bit different as you can see over here because you've got to navigate to the path for the activate.bat.",
+      "zh": "略有不同，Windows 要找到 activate.bat，"
+    },
+    {
+      "start": 454.279,
+      "end": 456.359,
+      "en": "That's the only difference between both of them.",
+      "zh": "這就是差別。"
+    },
+    {
+      "start": 456.359,
+      "end": 461.959,
+      "en": "And if you're using PowerShell, then you just have to use the activate.ps1 to activate it.",
+      "zh": "如果用 PowerShell，則用 Activate.ps1，"
+    },
+    {
+      "start": 461.959,
+      "end": 466.959,
+      "en": "I hope that's how you do the activation in the Windows environment.",
+      "zh": "Windows 就這樣啟用，"
+    },
+    {
+      "start": 466.959,
+      "end": 469.799,
+      "en": "That is the only change for you if you're using Windows.",
+      "zh": "這是 Windows 使用者需要調整的部分。"
+    },
+    {
+      "start": 469.799,
+      "end": 472.55899999999997,
+      "en": "For me in Mac operating system, I just have to do this one.",
+      "zh": "我的 macOS 只要用這個方式，"
+    },
+    {
+      "start": 472.55899999999997,
+      "end": 475.76,
+      "en": "I'll tell you how we can do that in step-by-step fashion.",
+      "zh": "接著一步一步展示。"
+    },
+    {
+      "start": 475.76,
+      "end": 482.959,
+      "en": "So as they have mentioned over here like python3 something like that, then I can just say python3",
+      "zh": "如同文件所示，先輸入 python3，"
+    },
+    {
+      "start": 482.959,
+      "end": 489.88,
+      "en": "and then I can just say hyphen m and then what they say venv dot venv.",
+      "zh": "再接 -m venv .venv，"
+    },
+    {
+      "start": 489.88,
+      "end": 493.959,
+      "en": "So I'm just copy pasting the same exact prompt that they have told me.",
+      "zh": "也就是複製相同命令。"
+    },
+    {
+      "start": 493.959,
+      "end": 498.359,
+      "en": "I'm just going to hit enter and you can see that we have got a dot venv folder.",
+      "zh": "按 Enter，就會建立 .venv 資料夾。"
+    },
+    {
+      "start": 498.359,
+      "end": 504.279,
+      "en": "So this venv or virtual environment folder currently has got some files as you see here.",
+      "zh": "虛擬環境裡現在有一些檔案，"
+    },
+    {
+      "start": 504.279,
+      "end": 505.279,
+      "en": "There is something like an activate.",
+      "zh": "例如 activate，"
+    },
+    {
+      "start": 505.279,
+      "end": 511.679,
+      "en": "It's basically a script file which activates the current directory.",
+      "zh": "這個指令碼用來啟用環境。"
+    },
+    {
+      "start": 511.679,
+      "end": 515.239,
+      "en": "It also has got an activate.ps1 file for the Windows users.",
+      "zh": "還有 Windows 使用的 Activate.ps1，"
+    },
+    {
+      "start": 515.239,
+      "end": 522.239,
+      "en": "They are going to be using this file as you can see and this says the pip31.4.",
+      "zh": "這裡也看到對應 Python 版本的 pip 檔案，"
+    },
+    {
+      "start": 522.239,
+      "end": 524.88,
+      "en": "So this is the version that we just installed for the Python.",
+      "zh": "就是剛才安裝的版本，"
+    },
+    {
+      "start": 524.88,
+      "end": 528.14,
+      "en": "That's why it says p3.1.4.",
+      "zh": "原字幕此處把版本辨識為 3.1.4，"
+    },
+    {
+      "start": 528.14,
+      "end": 537.619,
+      "en": "But if you're using Python 3 then it's going to be the 3.1.4 as well and if you have Python version 3.1.3 then you can also use this one right.",
+      "zh": "並提到 3.1.3 等版本（數字辨識不清，未視為確切安裝版本）。"
+    },
+    {
+      "start": 537.619,
+      "end": 539.7,
+      "en": "So yeah that is how it's going to look like.",
+      "zh": "大致會長這樣。"
+    },
+    {
+      "start": 539.7,
+      "end": 546.099,
+      "en": "At the moment you can see that the include folder there is nothing and the lib folder they only have got two files there.",
+      "zh": "目前 include 是空的，lib 也只有幾個檔案，"
+    },
+    {
+      "start": 546.099,
+      "end": 551.14,
+      "en": "But the moment I'm going to install the requirements.txt it's going to have a whole lot of file.",
+      "zh": "但安裝 requirements.txt 後，會有很多檔案，"
+    },
+    {
+      "start": 551.14,
+      "end": 553.039,
+      "en": "I will show you how it's going to look like.",
+      "zh": "稍後就會看到。"
+    },
+    {
+      "start": 553.039,
+      "end": 558.4,
+      "en": "So now that we have got the virtual environment we need to activate this virtual environment.",
+      "zh": "現在已有虛擬環境，需要啟用它。"
+    },
+    {
+      "start": 558.4,
+      "end": 566.58,
+      "en": "So the way we do it is we just say Python 3 and just go back again to see what they do.",
+      "zh": "先看看文件怎麼做，原本準備輸入 python3，"
+    },
+    {
+      "start": 566.58,
+      "end": 569.979,
+      "en": "They say source.venv activate.",
+      "zh": "但文件寫的是 source 加上 activate 路徑，"
+    },
+    {
+      "start": 569.979,
+      "end": 572.14,
+      "en": "So we don't require Python 3 there.",
+      "zh": "所以不需要 python3，"
+    },
+    {
+      "start": 572.14,
+      "end": 583.239,
+      "en": "So I'm going to say source.venv which is this particular directory slash bin which is this folder slash activate is this particular script file.",
+      "zh": "輸入 source .venv/bin/activate，指向這個目錄裡的啟用指令碼，"
+    },
+    {
+      "start": 583.239,
+      "end": 584.479,
+      "en": "And I'm going to hit enter.",
+      "zh": "按 Enter，"
+    },
+    {
+      "start": 584.479,
+      "end": 588.659,
+      "en": "And once I do this you can see that the virtual environment is currently activated.",
+      "zh": "就能看到虛擬環境已啟用。"
+    },
+    {
+      "start": 588.659,
+      "end": 598.299,
+      "en": "And now what I'm going to do is I'm going to run this whole installation process which is within the requirements.txt file which is this one right.",
+      "zh": "接著依 requirements.txt 安裝所有相依套件，"
+    },
+    {
+      "start": 598.299,
+      "end": 606.32,
+      "en": "So in order to do that I'm going to say pip 3 and then install-r requirements.txt.",
+      "zh": "輸入 pip3 install -r requirements.txt，"
+    },
+    {
+      "start": 606.32,
+      "end": 612,
+      "en": "And the moment I'm going to do it you will actually notice that all these files that",
+      "zh": "執行後，這些"
+    },
+    {
+      "start": 612,
+      "end": 622.039,
+      "en": "you are seeing over here which are just being collected and downloaded is going to be sitting in the lib folder over here.",
+      "zh": "收集與下載的檔案都會放進 lib，"
+    },
+    {
+      "start": 622.039,
+      "end": 631.039,
+      "en": "So I'm just going to wait for all of these to complete so you can see that currently it's keep on going for me.",
+      "zh": "先等待安裝完成，目前還在持續下載，"
+    },
+    {
+      "start": 631.039,
+      "end": 634.44,
+      "en": "And you can see that it's all just sitting in the sites folder.",
+      "zh": "可以看到都放在 site-"
+    },
+    {
+      "start": 634.559,
+      "end": 636.479,
+      "en": "It's package folder over here.",
+      "zh": "packages 資料夾，"
+    },
+    {
+      "start": 636.479,
+      "end": 641.059,
+      "en": "So all the different files that you're seeing over here is just created.",
+      "zh": "各種檔案都建立好了，"
+    },
+    {
+      "start": 641.059,
+      "end": 647.239,
+      "en": "So the pip-r install just did all the magic for me there which is amazing.",
+      "zh": "pip install -r 替我們完成這些操作，"
+    },
+    {
+      "start": 647.239,
+      "end": 649.32,
+      "en": "So basically you have got everything here.",
+      "zh": "現在需要的東西都有了。"
+    },
+    {
+      "start": 649.32,
+      "end": 656.88,
+      "en": "So that is what is the way that you can use the virtual environment for the installation process. Cool.",
+      "zh": "這就是使用虛擬環境安裝套件的方式。"
+    },
+    {
+      "start": 656.88,
+      "end": 659.4,
+      "en": "So we have got all the required dependencies for the backend.",
+      "zh": "後端相依套件已備妥，"
+    },
+    {
+      "start": 659.4,
+      "end": 664.159,
+      "en": "And the last operation that we have to do is to install the frontend.",
+      "zh": "最後還要安裝前端，"
+    },
+    {
+      "start": 664.88,
+      "end": 666.52,
+      "en": "And I will also show you quickly how we can actually do that.",
+      "zh": "也快速示範一下，"
+    },
+    {
+      "start": 666.52,
+      "end": 669.76,
+      "en": "I'm going to create another terminal over here.",
+      "zh": "先建立另一個終端機，"
+    },
+    {
+      "start": 669.76,
+      "end": 673.039,
+      "en": "And in this terminal I'm going to go to the frontend.",
+      "zh": "在這裡進入 frontend，"
+    },
+    {
+      "start": 673.039,
+      "end": 674.52,
+      "en": "Something like this.",
+      "zh": "像這樣，"
+    },
+    {
+      "start": 674.52,
+      "end": 679.679,
+      "en": "And over here all you have to do is just do npm install. That's all.",
+      "zh": "接著只要 npm install，"
+    },
+    {
+      "start": 679.679,
+      "end": 682.059,
+      "en": "This is so simple to install the frontend.",
+      "zh": "前端安裝很簡單，"
+    },
+    {
+      "start": 682.059,
+      "end": 689.919,
+      "en": "Just press npm install and it's going to install node-module folder which is going to have all the packages required for the frontend to run.",
+      "zh": "它會建立 node_modules，裡面有執行前端所需的套件。"
+    },
+    {
+      "start": 689.919,
+      "end": 696.08,
+      "en": "And the frontend is very very simple frontend so you don't have to worry about that. Cool.",
+      "zh": "前端本身很單純，不必擔心。"
+    },
+    {
+      "start": 696.08,
+      "end": 697.08,
+      "en": "So we have got the backend.",
+      "zh": "現在後端準備好了，"
+    },
+    {
+      "start": 697.08,
+      "end": 698.08,
+      "en": "We have got the frontend.",
+      "zh": "前端也準備好了，"
+    },
+    {
+      "start": 698.08,
+      "end": 704.4,
+      "en": "And we are going to be running both of them in our next lecture and I will show you how amazingly the application runs.",
+      "zh": "下一堂會同時執行兩者，展示應用程式，"
+    },
+    {
+      "start": 704.4,
+      "end": 713.559,
+      "en": "And before that you also need some AI models to run because the backend requires them which",
+      "zh": "但還要先執行 AI 模型，因為後端需要它，"
+    },
+    {
+      "start": 713.559,
+      "end": 717.2,
+      "en": "I'll be talking about that one as well in our next lecture.",
+      "zh": "這也是下一堂要說明的。"
+    }
+  ]
+}

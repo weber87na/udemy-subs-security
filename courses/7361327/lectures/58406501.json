@@ -1,0 +1,187 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406501",
+  "title": "Understanding Different AI Models available in Ollama",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6d384636f6711b37090c8f9238b02a7764c4e6b7dbcc76fe81f747b9e2c344b9",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.639,
+      "en": "all right so hopefully you have already downloaded the ohlama within your local machine and you have installed it so which is great and if you have not",
+      "zh": "希望你已經在本機下載並安裝 Ollama，這樣就很好。如果還沒有，"
+    },
+    {
+      "start": 6.639,
+      "end": 16,
+      "en": "please go ahead and do it again because that is something required for our next discussion that we are going to be doing in this particular lecture so as you can see over here i can choose the",
+      "zh": "請先完成，因為接下來的討論需要用到。如你所見，可以選擇"
+    },
+    {
+      "start": 16,
+      "end": 24.719,
+      "en": "model that i wanted to run within my local machine so i can choose 7 billion parameter or 8 billion parameters 14 billion parameter 32 billion parameter",
+      "zh": "要在本機執行的模型，例如 70 億、80 億、140 億或 320 億參數，"
+    },
+    {
+      "start": 24.719,
+      "end": 36,
+      "en": "all the way up to 671 billion parameter within my machine you see that there is a drop down over here it's going to show you the size of this particular parameter and the model so 7 billion",
+      "zh": "甚至到 6,710 億參數。這裡的下拉選單會顯示參數規模與模型大小。例如 70 億"
+    },
+    {
+      "start": 36,
+      "end": 47.759,
+      "en": "parameter has got 4.7 gig and if you see 671 billion parameter it is 404 gb that you have to have within your machine i'm telling you based on the parameter",
+      "zh": "參數的版本約 4.7 GB，6,710 億參數的版本則需要 404 GB 空間。講師在這裡說，參數越多，"
+    },
+    {
+      "start": 47.759,
+      "end": 59.759,
+      "en": "the complexity of the transformer model increases and based on the complexity it also increases the the processing power and also you need to have a quite a lot of quantization",
+      "zh": "Transformer 模型越複雜，所需運算能力也增加，同時還需要相當程度的量化"
+    },
+    {
+      "start": 59.759,
+      "end": 66.48,
+      "en": "execution support so you can see that for a 7 billion parameter i have the model over here and you see that the model has got",
+      "zh": "執行支援。可以看到這裡的 70 億參數模型，"
+    },
+    {
+      "start": 66.48,
+      "end": 76.08,
+      "en": "a quantization version of 2 and also has got the the total head count over here which is 28 so totally it's",
+      "zh": "有一個量化版本數值 2，也列出總頭數 28，"
+    },
+    {
+      "start": 76.08,
+      "end": 86.08,
+      "en": "going to have 28 different types of head counts like classifications that it's going to support from this particular model it also has got a label of 7 billion because it's a 7 billion parameter",
+      "zh": "講師把它描述為支援 28 種頭或分類，並以 7B 標示它有 70 億個參數。"
+    },
+    {
+      "start": 86.08,
+      "end": 96.87899999999999,
+      "en": "and the same thing is going to keep changing based on the type of parameter they're going to choose for instance we're going to choose like 671 billion parameter and if you choose this one over here you",
+      "zh": "這些資訊會隨選擇的模型規模改變。例如選擇 6,710 億參數，"
+    },
+    {
+      "start": 96.87899999999999,
+      "end": 103.75999999999999,
+      "en": "see the number of head counts might have increased quite a lot this time so the head count right now is 128",
+      "zh": "注意力頭數可能大幅增加，這裡變成 128，"
+    },
+    {
+      "start": 103.75999999999999,
+      "end": 112.959,
+      "en": "as opposed to 14 it was before and the head count kb is also 128 so it is going to support quite a lot of different classifications",
+      "zh": "相較於講師這裡提到的先前 14；KV 頭數也為 128，他將這描述為支援更多不同分類。"
+    },
+    {
+      "start": 112.959,
+      "end": 124.48,
+      "en": "while it you're going to be using this particular model within your machine and also the size is also increases based on that the quantization increases and if the quantization increases obviously you need to have",
+      "zh": "在本機使用這種模型時，大小與量化設定也會增加；講師接著說，量化增加，當然也就需要"
+    },
+    {
+      "start": 124.48,
+      "end": 132.88,
+      "en": "a lot of gpu power cpu power ram power within your machine i will say most of our machines are not really built to run",
+      "zh": "更多 GPU、CPU 與記憶體資源。大多數人的電腦，其實不適合執行"
+    },
+    {
+      "start": 132.88,
+      "end": 141.75900000000001,
+      "en": "this 671 billion parameter or 70 billion parameter and even 32 billion parameter we can probably limit until 14 billion or 8 billion at the max",
+      "zh": "6,710 億、700 億，甚至 320 億參數的模型；可能最多先限制在 140 億或 80 億。"
+    },
+    {
+      "start": 141.839,
+      "end": 151.839,
+      "en": "and i am using apple m1 max machine over here and i have got 64 gb of memory and it is quite good in the inferencing so i'm just going to use this particular",
+      "zh": "我使用 Apple M1 Max，配有 64 GB 記憶體，推論表現不錯，所以會使用"
+    },
+    {
+      "start": 151.839,
+      "end": 160,
+      "en": "machine but if you have a windows machine or same kind of machine so probably we can just limit",
+      "zh": "這部電腦。如果你使用 Windows 或類似電腦，也許可以先限制"
+    },
+    {
+      "start": 160,
+      "end": 171.6,
+      "en": "with the 8 gb and if you don't really have a powerful machine i will recommend you to use a lower version of the parameter but the more lower parameter that you use in the model",
+      "zh": "在講師這裡所說的 8 GB。若電腦不夠強，建議選參數較少的版本；不過模型的參數越少，"
+    },
+    {
+      "start": 171.6,
+      "end": 181.6,
+      "en": "the less predictable output that you can actually get out from the model because the model really doesn't perform quite well if you use smaller model within your local machine",
+      "zh": "講師認為輸出就越難預測，因為小型本機模型的表現可能較差。"
+    },
+    {
+      "start": 181.6,
+      "end": 193.279,
+      "en": "so either try to get a gpu for that matter like 2080 or 3080 or 4090 4090 is going to be very costly for you for sure 3080 at least max or maybe 2080",
+      "zh": "所以也可以考慮 GPU，例如 2080、3080 或 4090；4090 一定很貴，至少選 3080，或 2080。"
+    },
+    {
+      "start": 193.279,
+      "end": 202.16,
+      "en": "if you just get any of these nvidia graphics card in the machine you can probably use that and then you can try to run whatever we're going to be discussing in this particular",
+      "zh": "如果電腦有其中一款 NVIDIA 顯示卡，就可以使用，並嘗試執行"
+    },
+    {
+      "start": 202.16,
+      "end": 212.47899999999998,
+      "en": "course but as i said that's about it that's the thing that we are going to be using within our machine and we'll see how we can download this particular model and then",
+      "zh": "課程中要討論的內容。以上就是我們會在電腦中使用的環境，之後會看看如何下載模型，"
+    },
+    {
+      "start": 212.47899999999998,
+      "end": 222.559,
+      "en": "how we can work with it so that is how you can understand how these models are really working behind the scene so if i choose any other model not just the deep seek let's say",
+      "zh": "以及實際操作。這些資訊也能幫助了解模型背後的運作。如果改選其他模型，不只 DeepSeek，例如"
+    },
+    {
+      "start": 222.559,
+      "end": 230.559,
+      "en": "lama 3.3 they also have got like 70 billion parameter as you can see over here and if i'm going to choose some other",
+      "zh": "Llama 3.3，這裡也有 700 億參數版本。"
+    },
+    {
+      "start": 230.559,
+      "end": 240.08,
+      "en": "models like you see that lama 3.1 there is a 405 billion parameter which is 243 gig of storage itself and it is going to",
+      "zh": "再看其他模型，例如 Llama 3.1，有 4,050 億參數版本，光儲存空間就需要 243 GB，"
+    },
+    {
+      "start": 240.08,
+      "end": 250.47899999999998,
+      "en": "it's going to have quite a lot of different operations that you are going to be doing over there and let's see what is the total headcount that i have cards like 128 headcount as you can see over here and",
+      "zh": "會涉及許多不同操作。這裡可以看到總頭數為 128，"
+    },
+    {
+      "start": 250.47899999999998,
+      "end": 261.679,
+      "en": "the headcount kb is just 8 whereas in deep seek it was 128 as you know so yeah it depends upon the model the things are going to keep changing and also the complexity changes and so is",
+      "zh": "但 KV 頭數只有 8，DeepSeek 則是 128。所以會隨模型不同而改變，複雜度也不同，"
+    },
+    {
+      "start": 261.679,
+      "end": 272,
+      "en": "your machine's performance reduces based on the type of parameter and the model that you really use well as i said in our next lecture we are going to see how we can start using any one of the",
+      "zh": "電腦效能也會受到模型與參數規模影響。下一堂會開始使用其中一個"
+    },
+    {
+      "start": 272,
+      "end": 278,
+      "en": "models in our local machine and also try to play around with that",
+      "zh": "本機模型，實際試用看看。"
+    }
+  ]
+}

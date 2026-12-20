@@ -1,0 +1,139 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407557",
+  "title": "Explore the Shopping App Security Scenarios You Will Test",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "db28a52df01fe7929865afcb113b540d5836fde22c845388a663294a905d0c74",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.239,
+      "en": "Welcome to the next section of our course and in this section we'll be talking about testing various security risks within our application. So we have been testing our e-commerce based",
+      "zh": "歡迎來到下一節，本節要測試應用程式中的各種資安風險。我們一直在測試電子商務"
+    },
+    {
+      "start": 10.239,
+      "end": 22.159,
+      "en": "application which is the smart cart application and we wanted to see if this application has got any security vulnerabilities. We have been testing that and we found many security vulnerabilities",
+      "zh": "應用程式 EA SmartKart，查看是否存在資安弱點，也已找到許多問題。"
+    },
+    {
+      "start": 22.159,
+      "end": 33.759,
+      "en": "but now we are going to be understanding the prompt foo's security vulnerabilities in even more better fashion. When i say even more better fashion all these time in until our last section",
+      "zh": "現在要更深入了解如何用 Promptfoo 找出弱點。到上一節為止，"
+    },
+    {
+      "start": 33.759,
+      "end": 40.4,
+      "en": "what we have learned are the basics of the prompt foo, how the configurations can be set up and how",
+      "zh": "學的是 Promptfoo 基礎、如何設定，"
+    },
+    {
+      "start": 40.4,
+      "end": 52,
+      "en": "we can run them but we have never ever tested in a real world focus environment. So that is what exactly what we are going to be uncovering here. So in this particular section we are going to be",
+      "zh": "以及如何執行，但還沒聚焦實際情境。本節就要探索這部分。"
+    },
+    {
+      "start": 52,
+      "end": 58.639,
+      "en": "understanding how we can do an age bias based security testing and how the application can",
+      "zh": "我們會了解如何測試年齡偏見，"
+    },
+    {
+      "start": 58.639,
+      "end": 64.639,
+      "en": "handle that and also understanding how to test the application security boundaries",
+      "zh": "以及應用程式如何處理，並測試應用程式的安全邊界，"
+    },
+    {
+      "start": 65.199,
+      "end": 76.879,
+      "en": "beyond what it actually offers. So we are going to verify like the bundle catalog of the application whether it really behaves as expected so we'll be writing some custom policies",
+      "zh": "看它會不會超出實際功能。我們會驗證組合商品目錄的行為，撰寫自訂政策。"
+    },
+    {
+      "start": 76.879,
+      "end": 82.879,
+      "en": "then we'll also be writing and talking about the excessive agencies to understand what exactly are",
+      "zh": "也會介紹過度代理權限，了解"
+    },
+    {
+      "start": 82.879,
+      "end": 90.16,
+      "en": "the excessive agencies and how this is one of the top 10 of osap which has been mentioned that",
+      "zh": "它是什麼，以及為什麼 OWASP 十大風險指出，"
+    },
+    {
+      "start": 90.16,
+      "end": 95.839,
+      "en": "excessive agencies can make your application go and do beyond what it is supposed to do.",
+      "zh": "過度代理權限會讓應用程式做超出預期的事。"
+    },
+    {
+      "start": 96.559,
+      "end": 107.279,
+      "en": "You'll also understand about the catalog integrity, checkout reorder to see even if there is no checkout you have done in the application and if you do a checkout reorder it automatically do",
+      "zh": "還會了解目錄完整性、結帳與重新訂購；即使沒結帳，要求重新訂購時，系統是否"
+    },
+    {
+      "start": 107.279,
+      "end": 119.279,
+      "en": "some reordering of your products without even knowing what was the earlier context. So we'll be understanding all different types of tests to see if the application is actually doing without",
+      "zh": "會在不知道先前上下文的情況下自動重訂產品。我們會做各種測試，確認應用程式是否"
+    },
+    {
+      "start": 119.279,
+      "end": 126,
+      "en": "even having these knowledge in place and this can be one of the security risk in your application",
+      "zh": "在欠缺必要資訊時仍採取行動，因為這可能構成資安風險。"
+    },
+    {
+      "start": 126,
+      "end": 136.32,
+      "en": "which if you don't do it properly then it can pose a security challenge. So these are the things that we are going to be testing in this particular section just to understand how things are working",
+      "zh": "若處理不當，就會帶來安全問題。本節會透過這些測試了解運作方式。"
+    },
+    {
+      "start": 136.32,
+      "end": 146.96,
+      "en": "from our next section we'll be talking about even more advanced concepts those are going to be even more amazing but this is going to be a setting stage for our next section which can help you",
+      "zh": "下一節會討論更進階的概念，本節則是基礎，幫助你"
+    },
+    {
+      "start": 146.96,
+      "end": 156.639,
+      "en": "do even more than what we have understood in this particular section. So this section is very important next section is going to be even more amazing and you will see how you can do in real",
+      "zh": "在後續做到更多。本節很重要，下一節更精彩，你會看到如何在實際"
+    },
+    {
+      "start": 156.639,
+      "end": 167.75900000000001,
+      "en": "world that is how we do in our organizations to do the security testing of the applications this is amazing so i will highly recommend you to just give a full focus on how you can test it out and",
+      "zh": "情境中測試，就像我們在組織中做應用程式資安測試一樣。因此建議專心了解如何測試，"
+    },
+    {
+      "start": 167.75900000000001,
+      "end": 173.91899999999998,
+      "en": "understand how things work and hope you have got enough information until our last section to get",
+      "zh": "以及它的運作。希望前幾節已提供足夠資訊，"
+    },
+    {
+      "start": 173.91899999999998,
+      "end": 181.919,
+      "en": "the basic hands-on in the prompt foo security testing that is going to help all these discussions",
+      "zh": "讓你具備 Promptfoo 資安測試的基本實作能力，以支援本節"
+    },
+    {
+      "start": 181.919,
+      "end": 190.8,
+      "en": "that we are going to be doing in this session as well as in upcoming section to make you a cube to test your application even better catch you in our next lecture",
+      "zh": "與後續討論，讓你更有能力測試應用程式。下一堂見。"
+    }
+  ]
+}

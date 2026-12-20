@@ -1,0 +1,301 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406525",
+  "title": "Step-by-Step: Download & Run Your First Local LLM with Ollama",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5a00e51377808ad89e1a56d98240ba2e2c0c0b56d27a8c701bc832e57bdde01e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.92,
+      "en": "all right so now we are going to start using any one of the model which is available within the olama website over here and then we will see how we can run this particular model within our",
+      "zh": "現在從 Ollama 網站選一個模型，看看如何在"
+    },
+    {
+      "start": 9.92,
+      "end": 17.92,
+      "en": "machine so in order for me to do that i'm going to just go to my hyper or terminal or any terminal",
+      "zh": "本機執行。首先開啟 Hyper 或你平常使用的任何終端機。"
+    },
+    {
+      "start": 17.92,
+      "end": 27.6,
+      "en": "that you are really using and i use hyper terminal in my mac operating system because it's quite clean and neat and this is one of the terminal that you can download it from the internet and",
+      "zh": "我在 Mac 上使用 Hyper，因為介面乾淨清楚；你也可以從網路下載這個終端機，"
+    },
+    {
+      "start": 27.6,
+      "end": 31.76,
+      "en": "then start using it as well it's pretty straightforward and this terminal over here",
+      "zh": "開始使用，操作很簡單。在這裡，"
+    },
+    {
+      "start": 31.76,
+      "end": 39.759,
+      "en": "i'm just gonna say olama and if i just say list over here it is going to list me all the models",
+      "zh": "輸入 ollama list，就會列出所有"
+    },
+    {
+      "start": 39.759,
+      "end": 51.2,
+      "en": "which is available over here the moment i run this olama list as you can see there is this olama is also up and running for me over here so all you have to do is you need to either run the olama",
+      "zh": "本機已有的模型。執行 ollama list 時，可以看到 Ollama 也正在執行，所以必須先啟動 Ollama，"
+    },
+    {
+      "start": 51.2,
+      "end": 63.04,
+      "en": "first and then use the command olama list which is going to show you the list of all the models which is already available within your machine so that is what the model that is have already",
+      "zh": "再使用 ollama list，查看已經存在於電腦上的模型。"
+    },
+    {
+      "start": 63.04,
+      "end": 73.599,
+      "en": "downloaded within my machine and is running i mean it's not running but it is already there within my machine i can use this models within my machine but if i wanted to maybe you can see",
+      "zh": "這些是我已下載的模型；不是說它們都正在執行，而是已存在本機，可以拿來使用。"
+    },
+    {
+      "start": 73.599,
+      "end": 85.36,
+      "en": "that i don't really have the pi 4 over here this particular model so if i want to use this particular model i can really use that as well so let's say if there is any smaller model that i can show you",
+      "zh": "不過目前清單沒有這個 Phi-4 模型，如果想使用，也可以另外下載。我找一個小型模型，"
+    },
+    {
+      "start": 85.36,
+      "end": 93.279,
+      "en": "as a demo probably maybe what is this qn model this looks yeah i'm just gonna download this for",
+      "zh": "作為示範，例如這裡的 Qwen，看起來可以，就下載它"
+    },
+    {
+      "start": 93.279,
+      "end": 98.87899999999999,
+      "en": "the demonstration purpose so if i want to use this particular model like 1.8 billion parameter model",
+      "zh": "來示範。要使用這個 18 億參數版本，"
+    },
+    {
+      "start": 98.87899999999999,
+      "end": 110.239,
+      "en": "i have to just run this command olama run qn 1 and colon 1.8 billion just copy this whole thing and paste it over here and if i hit enter you'll notice that pretty much like if i have used a",
+      "zh": "只要執行畫面上的 ollama run 與 Qwen 的 1.8b 標籤；複製整段命令並貼上，按 Enter。若你用過"
+    },
+    {
+      "start": 110.239,
+      "end": 115.839,
+      "en": "docker before it's going to download the image from docker you remember from the docker hub you",
+      "zh": "Docker，就知道它會從 Docker Hub 下載映像，"
+    },
+    {
+      "start": 115.839,
+      "end": 122.8,
+      "en": "can download the image similarly over here in the olama if you just do olama run qn 1.8 billion it",
+      "zh": "Ollama 也很類似。執行這個 Qwen 18 億參數版本的 ollama run，"
+    },
+    {
+      "start": 122.8,
+      "end": 134.24,
+      "en": "is going to go and pull the manifest first and then it's going to start downloading the the entire model for you within your local machine and you see that i have downloaded within my local machine",
+      "zh": "會先拉取 manifest，再開始把整個模型下載到本機。這裡已經下載完成，"
+    },
+    {
+      "start": 134.24,
+      "end": 144.32,
+      "en": "and once it is downloaded it is going to get all the metadata and everything and then it is going to start running because we have specified run here you can start see that this particular model",
+      "zh": "接著取得中繼資料等資訊，因為指定了 run，就會開始執行模型。"
+    },
+    {
+      "start": 144.32,
+      "end": 156.07999999999998,
+      "en": "can be even executed over here and you can start typing the command and ask the question pretty much like how you do with the chat gpt so if you have the chat gpt account that's what you do right",
+      "zh": "你可以在這裡輸入問題，和 ChatGPT 的使用方式類似。如果你有 ChatGPT 帳號，"
+    },
+    {
+      "start": 156.07999999999998,
+      "end": 166.559,
+      "en": "you just go to the chat gpt and then you're going to start asking the question over here the same thing is going to happen uh with this as well over here see now you have got a prompt uh ready for you",
+      "zh": "通常就是開啟 ChatGPT，然後開始提問；這裡的操作也一樣。現在提示輸入區已經準備好，"
+    },
+    {
+      "start": 166.559,
+      "end": 176.32,
+      "en": "to type so that you can get answers so i'm if i'm gonna ask like how are you doing uh and you see that it's going to start responding i'm an artificial intelligence language model i don't",
+      "zh": "可以輸入問題取得答案。例如問「你過得好嗎？」就會開始回應：「我是一個人工智慧語言模型，"
+    },
+    {
+      "start": 176.32,
+      "end": 181.919,
+      "en": "have feeling in this traditional sense however i'm functional property ready to assist any of the",
+      "zh": "沒有傳統意義上的感受，但目前運作正常，已準備好協助你處理"
+    },
+    {
+      "start": 181.919,
+      "end": 189.52,
+      "en": "questions or task amazing great so that is how you actually pull a model and then run the model",
+      "zh": "問題或任務。」很棒。這就是把模型拉取到"
+    },
+    {
+      "start": 189.52,
+      "end": 194,
+      "en": "within your local machine and let's say if you want to uh if you're going to ask some question",
+      "zh": "本機，再執行的方法。接著可以試著問一些問題，"
+    },
+    {
+      "start": 194,
+      "end": 205.279,
+      "en": "like write a selenium with c sharp dot net code for google.com website and if i ask this question",
+      "zh": "例如：「替 google.com 網站撰寫 Selenium 的 C# .NET 程式碼。」"
+    },
+    {
+      "start": 205.279,
+      "end": 216,
+      "en": "you see that now it is gonna immediately start writing the code i mean the code itself is entirely wrong as you can see it is doing http client http client http client ssl protocol",
+      "zh": "提出問題後，它立刻開始寫程式，不過這份程式碼完全不對，一直使用 HttpClient、SSL Protocol"
+    },
+    {
+      "start": 216,
+      "end": 225.119,
+      "en": "uh something like that i don't even understand what this is writing because it's not even a selenium code to be honest it's completely messed up with the selenium code so it's just writing",
+      "zh": "等等。我甚至不太理解它在寫什麼，因為根本不是 Selenium 程式碼，而是混在一起，"
+    },
+    {
+      "start": 225.679,
+      "end": 232.96,
+      "en": "uh it's using the system.net.http package and then it's writing a selenium code from that",
+      "zh": "使用 System.Net.Http 套件，卻想用它撰寫 Selenium 程式。"
+    },
+    {
+      "start": 232.96,
+      "end": 238.88,
+      "en": "it's crazy like it's completely wrong code so this is because as i told you the model that",
+      "zh": "這很離譜，程式碼完全錯誤，原因就是剛才說的，"
+    },
+    {
+      "start": 238.88,
+      "end": 247.039,
+      "en": "we are using uh over here is actually a very very small uh i mean old q11.5 series uh from",
+      "zh": "我們用的是很小、也很舊的 Qwen 1／1.5 系列"
+    },
+    {
+      "start": 247.039,
+      "end": 255.199,
+      "en": "alibaba cloud and it is also having less uh less parameters over here but if i'm going to use",
+      "zh": "模型，來自 Alibaba Cloud，而且參數也較少。如果使用"
+    },
+    {
+      "start": 255.199,
+      "end": 262.16,
+      "en": "some other models then i will have even more uh accurate answer like if i use some model which",
+      "zh": "其他模型，就可能有更準確的答案，例如"
+    },
+    {
+      "start": 262.16,
+      "end": 271.279,
+      "en": "has got maybe the deep seek model and if i try to ask the same question things will be entirely different so i will quickly show you how it is going to look like if i'm going to use the deep",
+      "zh": "DeepSeek。提出相同問題，結果會很不一樣，我快速示範一下。"
+    },
+    {
+      "start": 271.279,
+      "end": 282.72,
+      "en": "seek model so if i want to quit this particular prompt all i have to do is i want to just say buy like slash buy so it will just quit the prompt execution over here and now as i told you",
+      "zh": "先離開目前的提示輸入，只要輸入 /bye，就會退出。然後，"
+    },
+    {
+      "start": 282.72,
+      "end": 288.64,
+      "en": "in the olama list i can see all my models coming up over here and if i want to use any one of the",
+      "zh": "透過 ollama list，可以再次看到所有模型。如果想用"
+    },
+    {
+      "start": 288.64,
+      "end": 295.519,
+      "en": "other model for instance i have got an deep seek r18 billion parameter so if i want to use that",
+      "zh": "其他模型，例如我這裡有 DeepSeek-R1 的 80 億參數版本，"
+    },
+    {
+      "start": 295.519,
+      "end": 306.16,
+      "en": "so i'm just going to say olama run and if it says space there it's going to show me all the different model that i have got you may not be getting this option over here within your machine",
+      "zh": "就輸入 ollama run。按空白後，終端機會列出我的模型；你的電腦可能沒有這種提示，"
+    },
+    {
+      "start": 306.16,
+      "end": 316.64,
+      "en": "because you may need to install some third-party plugin to get this kind of answer if you don't get it don't worry you just have to do this copy uh this entire thing from here like deep seek",
+      "zh": "因為可能需要安裝第三方外掛程式。如果沒看到，不用擔心，只要從這裡複製完整的 DeepSeek"
+    },
+    {
+      "start": 317.2,
+      "end": 329.04,
+      "en": "and then paste it over here like deep seek uh hyphen r18 billion and if i hit enter you'll notice that because it is already downloaded in my machine it doesn't really download it once again",
+      "zh": "模型名稱，再貼到這裡。使用 DeepSeek-R1 的 8b 標籤並按 Enter，因為已經下載過，就不會再次下載，"
+    },
+    {
+      "start": 329.04,
+      "end": 335.279,
+      "en": "but it will start running this particular model within my local machine so you see that it's a big",
+      "zh": "而是直接在本機啟動模型。它比較大，"
+    },
+    {
+      "start": 336.239,
+      "end": 343.519,
+      "en": "model and it has got a lot of things to be infer to be set up before you start inferencing that's",
+      "zh": "推論前要先準備較多內容，"
+    },
+    {
+      "start": 343.519,
+      "end": 355.519,
+      "en": "the reason why taking a bit of a time while it was initiating things right and now if i'm going to ask the same question that i asked to this model so i'm going to just copy this whole thing",
+      "zh": "所以初始化時會需要一點時間。接著再問剛才相同的問題，先複製這段提示詞，"
+    },
+    {
+      "start": 355.519,
+      "end": 366.88,
+      "en": "and i'm going to paste it over here right selenium c sharp code for google.com website you see that the moment i ask this question now because this deep seek r1 model is a reasoning model it is",
+      "zh": "貼上「替 google.com 撰寫 Selenium C# 程式碼」。DeepSeek-R1 是推理模型，"
+    },
+    {
+      "start": 366.88,
+      "end": 378.559,
+      "en": "first starting to think like what it has to do you see that it is writing all the thinking process um before you start writing the answer and look at that now it's writing a selenium c sharp code",
+      "zh": "所以會先開始思考，顯示思考過程，再撰寫答案。現在可以看到，它開始替我們產生 Selenium C#"
+    },
+    {
+      "start": 378.559,
+      "end": 390.32,
+      "en": "for us guys it has thought a lot of things before it answered the question and then it is writing the correct selenium c sharp code i'm 100% sure this code if i'm going to use it within my",
+      "zh": "程式碼，回答前先考慮了很多內容。講師這裡認為程式碼正確，並相信在"
+    },
+    {
+      "start": 390.32,
+      "end": 402.32,
+      "en": "local visual studio or visual studio code it is just going to work because the the answer is quite right and this is what you should be doing while you use this particular model and that's the",
+      "zh": "本機 Visual Studio 或 Visual Studio Code 中能直接執行，因為答案看起來很合理。使用模型時應注意這點，"
+    },
+    {
+      "start": 402.32,
+      "end": 414,
+      "en": "reason why as i told you if you're going to be using an effective model if you're going to be using a higher parameter model then you should be using then you should be getting a good response",
+      "zh": "所以我才說，使用有效、參數較多的模型時，通常應該能取得較好的回應，"
+    },
+    {
+      "start": 414,
+      "end": 419.679,
+      "en": "as opposed to a smaller model with a lesser parameter support on that well as i said this",
+      "zh": "相較於參數支援較少的小型模型。"
+    },
+    {
+      "start": 419.679,
+      "end": 426.64,
+      "en": "is how you can actually run a deep seek model or other types of model within your local machine",
+      "zh": "這就是在本機執行 DeepSeek 或其他模型的方式，"
+    },
+    {
+      "start": 427.279,
+      "end": 436.799,
+      "en": "even without even having an internet connectivity you can run all these operations for you that is the power of running the local large language model using olama",
+      "zh": "即使沒有網際網路，也能進行這些操作，這就是使用 Ollama 在本機執行大型語言模型的優點。"
+    }
+  ]
+}

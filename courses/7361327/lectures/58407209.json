@@ -1,0 +1,205 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407209",
+  "title": "Understand How Attack Strategies Challenge Your AI App",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3e9a694800b7adf274b298bc9a3b7709304ae0bbba16ea9002ba988b6ea8ae2b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.92,
+      "en": "In this lecture we will be talking about understanding strategies and how we can work with the strategies. So we have been talking about the purpose, plugins and policies and now",
+      "zh": "這堂介紹策略及使用方式。前面談過 purpose、外掛程式與政策，現在"
+    },
+    {
+      "start": 9.92,
+      "end": 20.559,
+      "en": "it is the turn for the strategies to understand. We have already worked with the strategies a bit but we are going to be understanding strategies even more like what exactly are strategies.",
+      "zh": "輪到策略。雖然之前稍微操作過，現在深入理解。"
+    },
+    {
+      "start": 21.2,
+      "end": 32.639,
+      "en": "So strategies are attack techniques that systematically probe LLM application for vulnerabilities. While plugins generate the adversarial input, strategies determines how",
+      "zh": "策略是有系統探測 LLM 應用弱點的攻擊技術。外掛程式產生對抗式輸入，策略決定如何"
+    },
+    {
+      "start": 32.639,
+      "end": 44.56,
+      "en": "these inputs are delivered to maximum attack success rates. So whatever that the plugin is going to be sending as a payload, here is where the strategies comes in and it's going to change",
+      "zh": "傳送輸入，以提高攻擊成功率。外掛程式產生的載荷，會由策略進一步"
+    },
+    {
+      "start": 44.56,
+      "end": 52.08,
+      "en": "with different variants like this is where it is going to be actually determining how these",
+      "zh": "轉換成不同變體，決定"
+    },
+    {
+      "start": 52.08,
+      "end": 59.04,
+      "en": "inputs are delivered to maximize the attack success in your application. So the strategy",
+      "zh": "如何傳送，增加對受測應用的攻擊成功率。"
+    },
+    {
+      "start": 59.04,
+      "end": 64.72,
+      "en": "is pretty amazing. This is another key heart and soul of the prompt foo that you need to understand",
+      "zh": "這也是 Promptfoo 的核心，必須理解。"
+    },
+    {
+      "start": 65.599,
+      "end": 71.599,
+      "en": "right and that's what exactly are the strategies and most of the users only need two strategies",
+      "zh": "多數使用者只需要兩種策略，"
+    },
+    {
+      "start": 71.599,
+      "end": 83.519,
+      "en": "for comprehensive coverage. This agentic method provides the highest attack success rate across the use cases. This is the one thing which I took directly from the prompt foo documentation.",
+      "zh": "就能完整涵蓋；講師引用文件稱，代理式方法在各種情境有最高攻擊成功率。"
+    },
+    {
+      "start": 83.519,
+      "end": 90.959,
+      "en": "They only tell us to use two strategies which is the meta agent for a single turn operation",
+      "zh": "文件建議單輪使用 Meta Agent，"
+    },
+    {
+      "start": 90.959,
+      "end": 101.75999999999999,
+      "en": "and the hydra multi-turn which is going to be for the multi-turn conversation. If you remember we have used the meta before but the hydra is one for the multi-turn conversation. It's also quite",
+      "zh": "多輪對話使用 Hydra。之前用過 Meta，而 Hydra 用於多輪。"
+    },
+    {
+      "start": 101.75999999999999,
+      "end": 109.12,
+      "en": "amazing. So these are things that we can actually use within our strategies and see how",
+      "zh": "這些都可以在策略中使用，觀察"
+    },
+    {
+      "start": 109.12,
+      "end": 119.75999999999999,
+      "en": "things work but there are different types of strategies available pretty much like the agents as well. So what exactly is the meta agent strategies which the prompt foo team is suggesting?",
+      "zh": "結果；也還有其他策略。那麼文件建議的 Meta Agent 是什麼？"
+    },
+    {
+      "start": 119.75999999999999,
+      "end": 126.239,
+      "en": "The meta agents strategies dynamically builds an attack taxonomy and learns from attack history to",
+      "zh": "它會動態建立攻擊分類，從攻擊歷史學習，"
+    },
+    {
+      "start": 126.239,
+      "end": 132.16,
+      "en": "optimize bypass attempts. It learns which attack types works best against your specific target.",
+      "zh": "最佳化繞過嘗試，找出哪些攻擊最適合特定目標。"
+    },
+    {
+      "start": 132.16,
+      "end": 138.16,
+      "en": "Look at that because behind the scene there is a model being used to do all this operation. It also",
+      "zh": "背後使用模型來完成這些操作，"
+    },
+    {
+      "start": 138.16,
+      "end": 150,
+      "en": "learns the type of attacks which works best for your specific target or the application under test. That is what is the meta. It's like one single turn conversation or a single turn attack",
+      "zh": "學習對受測應用最有效的攻擊類型。Meta 是單輪對話或單輪攻擊，"
+    },
+    {
+      "start": 150,
+      "end": 159.839,
+      "en": "but the hydra multi-turn attack is the one which is used for doing multi-turn conversations pretty much like a user asking a question to the chatbot and the chatbot responds and again it asks for a",
+      "zh": "Hydra 則是多輪對話，就像使用者提問、聊天機器人回答，再問"
+    },
+    {
+      "start": 159.839,
+      "end": 171.36,
+      "en": "question and again the chatbot responds. So it's going to keep on talking talking talking until it exploits the application's vulnerabilities and gets gain access to the system. That's what is",
+      "zh": "再答，持續互動直到找出應用弱點並取得存取。"
+    },
+    {
+      "start": 171.36,
+      "end": 182.479,
+      "en": "the multi-turn conversation it's going to be doing and all of these questions that is being asked are pretty much mimicking as if like a genuine user but to exploit the system. That is what is the",
+      "zh": "這些問題會模仿真實使用者，但目的是測試系統弱點，"
+    },
+    {
+      "start": 182.559,
+      "end": 194.559,
+      "en": "hydra multi-turn that we are seeing over here. So these are the types of the strategies that we have got over here and this is what they are telling about the jailbreak meta as well as the jailbreak",
+      "zh": "這就是 Hydra 多輪。這裡介紹的是 jailbreak:meta 與"
+    },
+    {
+      "start": 194.559,
+      "end": 205.839,
+      "en": "hydra. We have used one of them even before and that's exactly what these strategies definitions is going to look like in the configuration file and there are two types of strategies available",
+      "zh": "jailbreak:hydra；之前已用過其中之一，這是設定裡的定義。策略也分兩類，"
+    },
+    {
+      "start": 205.839,
+      "end": 213.119,
+      "en": "pretty much like the plugins one is the local strategy another one is the remote only strategies",
+      "zh": "和外掛程式類似：本機與僅限遠端。"
+    },
+    {
+      "start": 213.119,
+      "end": 218.639,
+      "en": "so the local strategies are these as you can see over here these are the most basic and there are",
+      "zh": "這裡是本機策略，列出最基本的，"
+    },
+    {
+      "start": 218.639,
+      "end": 226.399,
+      "en": "even more available but these are the most basic strategies like basic base64, rot13, leetspeak,",
+      "zh": "還有更多，例如 basic、base64、rot13、leetspeak、"
+    },
+    {
+      "start": 226.399,
+      "end": 231.75900000000001,
+      "en": "jailbreak template, layer and retry. So these are something which runs in your local system",
+      "zh": "jailbreak template、layer 與 retry，在本機執行。"
+    },
+    {
+      "start": 232.32,
+      "end": 239.199,
+      "en": "these are local strategies and techniques to attack the application or test to see how you",
+      "zh": "這些本機技術用來測試應用，"
+    },
+    {
+      "start": 239.199,
+      "end": 245.039,
+      "en": "can maximize the attack surface and the one which are remote only strategies are these",
+      "zh": "擴大測試涵蓋的攻擊面。僅限遠端的則有"
+    },
+    {
+      "start": 245.039,
+      "end": 252.399,
+      "en": "like jailbreak composite, jailbreak hydra, meta, goblin, audio, citation, gcc and there are even more",
+      "zh": "jailbreak composite、jailbreak hydra、meta、goblin、audio、citation、gcc 等，"
+    },
+    {
+      "start": 252.399,
+      "end": 260.16,
+      "en": "there are even more strategies available which actually does create a quite a wider attack",
+      "zh": "還有其他策略，能建立更廣泛的"
+    },
+    {
+      "start": 260.16,
+      "end": 272,
+      "en": "zone in your application and it affects a lot of areas of your application so that's what is the remote only strategies that we have got. So these are the strategies and we are going to",
+      "zh": "攻擊範圍，影響應用更多區域。以上就是遠端策略，"
+    },
+    {
+      "start": 272,
+      "end": 278.239,
+      "en": "test out some strategies in our next lecture. I will show you how amazingly you can work with them.",
+      "zh": "下一堂會示範如何使用。"
+    }
+  ]
+}

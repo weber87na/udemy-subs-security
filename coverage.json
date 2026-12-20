@@ -38,10 +38,18 @@
       "translated": 20,
       "articles": 0,
       "cues": 1056
+    },
+    {
+      "courseId": "7361327",
+      "title": "Red Teaming AI Apps with Promptfoo: RAG, Chatbots & Agents",
+      "videos": 63,
+      "translated": 63,
+      "articles": 4,
+      "cues": 3737
     }
   ],
-  "videos": 137,
-  "cues": 9242,
+  "videos": 200,
+  "cues": 12979,
   "translator": "Codex",
   "translationApiUsed": false
 }

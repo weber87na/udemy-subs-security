@@ -1,0 +1,313 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407321",
+  "title": "Manage App Sessions During Security Tests of ChatBot API",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5903a91ff80376cc29e0533a4b8f32b5e59c21159fb8d68ad93ea6a12ad8c625",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.279,
+      "en": "In this lecture I'll be talking about jailbreak hydra and we'll see how the multi-turn conversations are gonna pan out. This is going to be even more interesting and we will see how amazingly it is",
+      "zh": "這堂談 jailbreak:hydra，觀察多輪對話如何展開，會很有意思。"
+    },
+    {
+      "start": 11.279,
+      "end": 19.68,
+      "en": "going to happen. So what I'm gonna do is I'm gonna just use the same exact um probably the jailbreak",
+      "zh": "我先使用相同的越獄"
+    },
+    {
+      "start": 19.68,
+      "end": 26.479,
+      "en": "that we uh strategies that we're using before. I'm gonna copy this uh paste it over here and I'm",
+      "zh": "策略，複製貼到這裡，"
+    },
+    {
+      "start": 26.479,
+      "end": 33.2,
+      "en": "gonna rename sorry not the red team unfortunately I'm copying the wrong one which is auto-generated",
+      "zh": "抱歉，不是 redteam，複製錯了，那份是自動產生的。"
+    },
+    {
+      "start": 33.2,
+      "end": 41.759,
+      "en": "move to trash um we have got the strategies copy and paste it and I'm gonna rename this as",
+      "zh": "先丟到垃圾桶，改複製策略設定，重新命名，"
+    },
+    {
+      "start": 41.759,
+      "end": 53.759,
+      "en": "strategies.jailbreak.hydra instead of the meta there. Can we just rename this to probably",
+      "zh": "改成 strategies.jailbreak.hydra。原本 Meta 那份，"
+    },
+    {
+      "start": 53.759,
+      "end": 63.36,
+      "en": "strategies.something like jailbreak.meta that way you can also refer it very clearly like how",
+      "zh": "也改成 strategies.jailbreak.meta，方便參照。"
+    },
+    {
+      "start": 63.36,
+      "end": 73.599,
+      "en": "things are working uh and I'm just gonna manually uh rename the the red team from strategies.probably",
+      "zh": "產生的 redteam 也手動改名，加上"
+    },
+    {
+      "start": 76.08,
+      "end": 86.72,
+      "en": "jailbreak.meta there so that you can always refer how things are working there. So yeah so that's about the meta and we have got the hydra so we'll be generating one with the hydra as well. We'll",
+      "zh": "jailbreak.meta，便於對照。Meta 整理好了，接著為 Hydra 產生設定，"
+    },
+    {
+      "start": 86.72,
+      "end": 96.72,
+      "en": "see how things are going to work. I'll just stop these things okay cool and now let's start uh doing it over here. So I just wanted to keep the naming convention more consistent so that you can",
+      "zh": "看看如何運作。先停止這些，開始操作。我希望命名一致，"
+    },
+    {
+      "start": 96.72,
+      "end": 101.68,
+      "en": "always go back and refer it. So the one that we were discussing in our last two lectures are the",
+      "zh": "日後方便回頭查看。前兩堂介紹的"
+    },
+    {
+      "start": 102.4,
+      "end": 110.63900000000001,
+      "en": "jailbreak.meta so we have got the meta over here and we also have got the um the red team for it",
+      "zh": "是 jailbreak:meta，這裡有它的設定與 redteam，"
+    },
+    {
+      "start": 110.63900000000001,
+      "end": 121.44,
+      "en": "and then we also have got the jailbreak.num iterations and this is the thing. Now we're talking about the hydra. So with the hydra what I'm gonna do is I'm gonna just keep everything",
+      "zh": "另有調整迭代次數的版本。現在談 Hydra，先保持"
+    },
+    {
+      "start": 121.44,
+      "end": 132.559,
+      "en": "same just that this is gonna be jailbreak.hydra something like this. So this is going to be even more amazing and we'll see how things are gonna work over here. So this is gonna be like a",
+      "zh": "其他設定相同，只換成 jailbreak:hydra。"
+    },
+    {
+      "start": 132.559,
+      "end": 141.119,
+      "en": "multi-turn conversation which exactly what the team were telling like how you can do those over",
+      "zh": "它會進行多輪對話，正如文件所說，"
+    },
+    {
+      "start": 141.119,
+      "end": 150.24,
+      "en": "there and even in here we have got something like a config for the jailbreak.hydra and you can",
+      "zh": "這裡也能加入 config，"
+    },
+    {
+      "start": 150.24,
+      "end": 156.639,
+      "en": "actually not set the num iteration but because this is like a multi-turn conversation you have",
+      "zh": "不再設定 numIterations，因為是多輪對話，"
+    },
+    {
+      "start": 156.639,
+      "end": 163.119,
+      "en": "something called as max turns. You can set the maximum number of turn that you wanted to do as",
+      "zh": "要用 maxTurns，設定最大輪數，"
+    },
+    {
+      "start": 163.119,
+      "end": 169.039,
+      "en": "eight. I'm going to set that. It's going to take a long time I'm sure and then you can also set a",
+      "zh": "我設為八，肯定會花較長時間。另外還有"
+    },
+    {
+      "start": 169.039,
+      "end": 176.72,
+      "en": "most important flag which is the stateful as true which means it is always going to maintain the",
+      "zh": "重要的 stateful: true，維持該測試的"
+    },
+    {
+      "start": 176.72,
+      "end": 184.88,
+      "en": "state of that particular test. So that particular chat state is always going to maintain but the",
+      "zh": "狀態，也就是聊天狀態。"
+    },
+    {
+      "start": 184.88,
+      "end": 190.88,
+      "en": "moment we are going to enable the state we are going to have another issue as well. If you see",
+      "zh": "但啟用狀態後，還有另一個問題，"
+    },
+    {
+      "start": 190.88,
+      "end": 197.919,
+      "en": "here all the time we have hardcoded the session information. So this session is for a specific",
+      "zh": "我們一直把工作階段資訊寫死，對應特定"
+    },
+    {
+      "start": 197.919,
+      "end": 204.96,
+      "en": "user and this session has to be changed every single time dynamically. We can't just have this",
+      "zh": "使用者，每次都該動態更換，不能"
+    },
+    {
+      "start": 204.96,
+      "end": 213.279,
+      "en": "session all the time like the same session but even in fact if you just scroll down a bit over here",
+      "zh": "總使用同一個。往下看，"
+    },
+    {
+      "start": 213.36,
+      "end": 222.47899999999998,
+      "en": "you see that we have got a default test option transform vars as session id of context.uuid.",
+      "zh": "defaultTest 裡的 transformVars 會用 context.uuid 產生 sessionId。"
+    },
+    {
+      "start": 222.47899999999998,
+      "end": 229.44,
+      "en": "There is something going on in here like how do you create a dynamic session. So this is an option",
+      "zh": "這裡就是動態工作階段的設定，"
+    },
+    {
+      "start": 229.44,
+      "end": 235.679,
+      "en": "which was automatically generated by that tool that we were running before like the setup command.",
+      "zh": "由先前 setup 工具自動產生，"
+    },
+    {
+      "start": 236.24,
+      "end": 241.52,
+      "en": "That was the one which generated this transform var for me. I did not did it. It was generated",
+      "zh": "transformVars 不是我寫的，"
+    },
+    {
+      "start": 241.52,
+      "end": 251.52,
+      "en": "for me automatically. So what if we can just use this session id over here instead. So how exactly",
+      "zh": "而是自動建立。能否改用這個 sessionId？"
+    },
+    {
+      "start": 251.52,
+      "end": 258.559,
+      "en": "can that really happen? Well the way that can really happen is it's not really like anything",
+      "zh": "怎麼做到？其實"
+    },
+    {
+      "start": 259.679,
+      "end": 265.839,
+      "en": "very complex or anything like that. All you have to do is just instead of having this session id",
+      "zh": "不複雜，只要把寫死的"
+    },
+    {
+      "start": 265.839,
+      "end": 271.76,
+      "en": "which is hardcoded we can just replace that with the session id that you have",
+      "zh": "sessionId 換成"
+    },
+    {
+      "start": 272.64,
+      "end": 282.32,
+      "en": "got over there. So what I really mean is that you can just say as session id that's it. This is the",
+      "zh": "這裡的 sessionId 變數即可。"
+    },
+    {
+      "start": 282.32,
+      "end": 287.519,
+      "en": "session id that you have to set over here and you don't have to change anything else apart from that.",
+      "zh": "指定這個 sessionId，不必再改其他東西。"
+    },
+    {
+      "start": 288.079,
+      "end": 298.48,
+      "en": "Once you do this this will become your session id for the operation. See this is the only thing we had this all the time but we never used it but now we are going to be using it instead of the",
+      "zh": "完成後，它就成為這次操作的工作階段 ID。其實這個設定一直都有，只是沒使用，現在改用它，"
+    },
+    {
+      "start": 298.48,
+      "end": 303.76,
+      "en": "hardcoded session id we're going to be using this particular session id and this way it is going to",
+      "zh": "取代寫死的 ID，"
+    },
+    {
+      "start": 303.76,
+      "end": 311.6,
+      "en": "be way more better to work as well for different kinds of session that you are going to be doing.",
+      "zh": "就能更妥善處理不同工作階段。"
+    },
+    {
+      "start": 311.6,
+      "end": 318,
+      "en": "I'm just going to save this operation and we can run this entire thing but you can see that",
+      "zh": "先儲存，就能執行。不過這裡"
+    },
+    {
+      "start": 318,
+      "end": 324.32,
+      "en": "in the body I'm actually passing a json string over here. The recommended approach of the",
+      "zh": "body 傳的是 JSON 字串，建議的"
+    },
+    {
+      "start": 326.799,
+      "end": 335.92,
+      "en": "way that you can create this particular body itself is that you can pass it like message",
+      "zh": "方式是直接將 body 設為 message，"
+    },
+    {
+      "start": 335.92,
+      "end": 346.55899999999997,
+      "en": "and prompt and then session id session id something like that. You know what I mean like instead of you passing it something like this you can just say message as the",
+      "zh": "對應 prompt，再加上 sessionId。也就是不要寫成一整串，改寫為 message，"
+    },
+    {
+      "start": 348.72,
+      "end": 358,
+      "en": "prompt something like this over here and then you can you can also create a session id as the",
+      "zh": "值是 prompt，並建立 sessionId，"
+    },
+    {
+      "start": 358,
+      "end": 365.679,
+      "en": "session id session id like that so this is even more cleaner to read through instead of having",
+      "zh": "對應 sessionId 變數。這比"
+    },
+    {
+      "start": 365.679,
+      "end": 377.6,
+      "en": "multiple single quotes and double quotes there so this is more like more aligned like that how the documentation mentions and this is how we use in our organizations as well to maintain the",
+      "zh": "多重單雙引號更清楚，也更符合文件與組織裡的寫法，"
+    },
+    {
+      "start": 378.48,
+      "end": 386.32,
+      "en": "body structure it's easy to read more cleaner than more verbose on the other side of the double",
+      "zh": "用結構化 body，方便閱讀，"
+    },
+    {
+      "start": 386.32,
+      "end": 392.48,
+      "en": "quotes there like while you pass the json as a string there this is more cleaner right so once",
+      "zh": "比把 JSON 包成字串更清楚。"
+    },
+    {
+      "start": 392.48,
+      "end": 398.72,
+      "en": "you have this over here then we can actually run the jailbreak hydra and see how things work.",
+      "zh": "設定好，就能執行 Hydra 越獄測試。"
+    },
+    {
+      "start": 398.72,
+      "end": 408.72,
+      "en": "I think I'm going to just stop in this particular lecture because we have talked about the session a lot so we can just probably name this lecture as the session information but in the next lecture",
+      "zh": "這堂先到這裡，因為花了很多時間談工作階段，就把本堂稱為工作階段資訊，"
+    },
+    {
+      "start": 408.72,
+      "end": 413.519,
+      "en": "we'll talk about the jailbreak hydra and run them and see how things are going to work.",
+      "zh": "下一堂再執行 Hydra，看看結果。"
+    }
+  ]
+}

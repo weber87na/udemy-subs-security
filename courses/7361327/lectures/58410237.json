@@ -1,0 +1,121 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58410237",
+  "title": "What's Next to Learn after this ?",
+  "section": 10,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8512a931df603c1c2222deb0e26a2a7105cf95e16b8bde860200a8e6b09e67e1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.6,
+      "en": "Congratulations for completing this course. This is quite amazing. So you have learned how you can run that application within your local machine, how you can evaluate your application using",
+      "zh": "恭喜完成課程。你已學會在本機執行應用程式，以及使用"
+    },
+    {
+      "start": 11.6,
+      "end": 23.04,
+      "en": "PromptFu for security side of things, and how you can do a different kinds of testing. And now you might have understood what is the real potential of PromptFu tool to perform all these",
+      "zh": "Promptfoo 進行資安評估與各種測試，也了解工具的潛力，"
+    },
+    {
+      "start": 23.04,
+      "end": 33.2,
+      "en": "operations using their cloud model or within your local large language model, or even with the API key like Minimax that we have been using in this entire course. So these are the powers that you",
+      "zh": "能使用雲端模型、本機 LLM，或課程中的 MiniMax API 金鑰。"
+    },
+    {
+      "start": 33.2,
+      "end": 39.04,
+      "en": "have seen and you have also learned how you can do an exclusive rack testing of your application.",
+      "zh": "也學會專門測試 RAG 應用程式。"
+    },
+    {
+      "start": 39.04,
+      "end": 49.52,
+      "en": "With that in place, the next level for you to understand is the evaluation of the large language model. So I would recommend you to go through these paths that I have created,",
+      "zh": "接著可以學習大型語言模型評估。我建議參考這些學習路徑，"
+    },
+    {
+      "start": 49.52,
+      "end": 55.68,
+      "en": "especially for testing your large language model applications as well as the AI journey with",
+      "zh": "特別為 LLM 應用測試，以及"
+    },
+    {
+      "start": 55.68,
+      "end": 61.759,
+      "en": "generative AI. Like these, as you can see over here, we have got course especially designed for",
+      "zh": "生成式 AI 學習所規劃。"
+    },
+    {
+      "start": 61.759,
+      "end": 73.68,
+      "en": "addressing all of the gaps that industry needs today. Something like the AI agents rack large language model evaluation for beginners with the DeepEval, Ragas, and HuggingFace Evaluate.",
+      "zh": "例如使用 DeepEval、Ragas 與 HuggingFace Evaluate 的 AI 代理程式、RAG 與 LLM 評估入門課。"
+    },
+    {
+      "start": 73.68,
+      "end": 83.839,
+      "en": "This course is going to give you the complete details of how you can work with. We also have got a course especially on using GenAI and AI agents in software automation testing. So this",
+      "zh": "它會完整說明評估方式。另有運用 GenAI 與 AI 代理程式進行軟體自動化測試的課，"
+    },
+    {
+      "start": 83.839,
+      "end": 95.279,
+      "en": "course is going to be super powerful as well. It has got a lot of students enrolled as you can see over here. And we also have got course in end-to-end testing of chatbots, AI agents,",
+      "zh": "內容也很充實，已有不少學生參加。另外還有聊天機器人、AI 代理程式、"
+    },
+    {
+      "start": 95.279,
+      "end": 106.63900000000001,
+      "en": "RAG, and MCP server with DeepEval. This is the same exact course which is something I have been talking about in this course as well in the middle, which is the same application which we'll be using",
+      "zh": "RAG 與 MCP 伺服器的 DeepEval 端對端測試課，這也是本課提過的，使用相同應用程式，"
+    },
+    {
+      "start": 106.63900000000001,
+      "end": 118.319,
+      "en": "for evaluating using DeepEval. While we have done here is the PROMTFU, but in this course we'll be using DeepEval there. And we also have got course for fine-tuning the large language model using",
+      "zh": "但改以 DeepEval 評估；這門課用的是 Promptfoo。另有 HuggingFace 的 LLM 微調課，"
+    },
+    {
+      "start": 118.319,
+      "end": 128.47899999999998,
+      "en": "HuggingFace. So you can take a base language model and then you can fine-tune based on your business requirement and then you can test them and see how things are going to work. This is also another",
+      "zh": "可以依商務需求微調基礎模型，再測試結果，"
+    },
+    {
+      "start": 128.47899999999998,
+      "end": 133.52,
+      "en": "amazing course that you can go with. And I also have got course for building an agentic AI and",
+      "zh": "也是值得學的課程。還有建立代理式 AI 與"
+    },
+    {
+      "start": 133.52,
+      "end": 141.679,
+      "en": "multi-agent software for your testing operations and also understanding the lang chains and the AI",
+      "zh": "多代理測試軟體的課，介紹 LangChain，以及 AI"
+    },
+    {
+      "start": 141.679,
+      "end": 150.88,
+      "en": "driven test automation with Playwrights, Serenium, and large language model. So these are the AI path that you can choose and see how things are working. And these are the course that I have got",
+      "zh": "驅動的 Playwright、Selenium 與 LLM 測試自動化。這些都是可選的學習路徑，"
+    },
+    {
+      "start": 150.88,
+      "end": 155.6,
+      "en": "and these are things that I would recommend you to go next to understand how things are working.",
+      "zh": "也是我建議接著學習的課程。"
+    },
+    {
+      "start": 155.6,
+      "end": 161.36,
+      "en": "Once again, thank you so much for taking this course and congratulations once again for completing this course.",
+      "zh": "再次感謝參與，也恭喜完成這門課。"
+    }
+  ]
+}

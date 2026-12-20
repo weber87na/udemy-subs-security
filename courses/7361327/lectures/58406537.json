@@ -1,0 +1,97 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406537",
+  "title": "Essential Ollama CLI Commands Every AI Tester Should Know",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f01c4420c50ddbb9e403a5744b9bf19f25318396da76f69c1b099b10a635dbf1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.359,
+      "en": "all right so now we're going to explore this olama tool even further in this particular lecture and we'll see how we can make use of them so let me just say bye to this already running model which",
+      "zh": "這堂課會更深入探索 Ollama，看看如何使用。先向正在執行的模型輸入 /bye，"
+    },
+    {
+      "start": 11.359,
+      "end": 22.559,
+      "en": "is the deep seek r1 model we don't even need this anymore and now if i want to see what i think that i can do from this olama itself you see that the moment i type olama and space it's going to show",
+      "zh": "也就是 DeepSeek-R1，目前不需要再用它。接著想知道 Ollama 能做什麼，只要輸入 ollama 並按空白，就會列出"
+    },
+    {
+      "start": 22.559,
+      "end": 32.959,
+      "en": "me all the different command that i can run with this particular olama so it's going to show me the rm to remove a model so if you want to say if you want to remove a model like rm and let's say",
+      "zh": "可執行的命令，例如 rm，用來移除模型。假設要移除"
+    },
+    {
+      "start": 32.959,
+      "end": 44.959,
+      "en": "if i want to remove this qn 1.8 billion parameter and if i hit enter you see that the moment i do it it is going to be deleted from my machine so now if i just say olama and list it is going to",
+      "zh": "Qwen 的 18 億參數版本，按 Enter 後，模型就會從電腦刪除。再執行 ollama list，"
+    },
+    {
+      "start": 44.959,
+      "end": 53.759,
+      "en": "not show that particular model the qn 1.8 billion parameter because it's completely gone and similarly if i want to delete this particular model i know this is completely useless so",
+      "zh": "就不會看到這個模型，因為已經完全移除了。同樣地，如果想刪除另一個已經用不到的模型，"
+    },
+    {
+      "start": 53.919,
+      "end": 61.2,
+      "en": "i can just say olama and then rm and i can just say this particular model to delete",
+      "zh": "也可以輸入 ollama rm，再指定要刪除的模型。"
+    },
+    {
+      "start": 61.2,
+      "end": 72.16,
+      "en": "it's gone and now if i just say olama list that particular model is not there anymore and if i wanted to do something like uh gonna get some information on this particular model",
+      "zh": "刪除後，再執行 ollama list，就不會列出它。如果想取得某個模型的資訊，"
+    },
+    {
+      "start": 72.16,
+      "end": 83.839,
+      "en": "i can also do that as well so i can just say show and any one of the model let's say this deep seek r1 model you see that it's going to show me what architecture this model",
+      "zh": "也可以使用 show，再指定模型，例如這裡的 DeepSeek-R1，就能看到模型的架構，"
+    },
+    {
+      "start": 84.4,
+      "end": 91.76,
+      "en": "is and what is the parameter support and what is the context length and what is the embedding",
+      "zh": "參數規模、上下文長度、嵌入向量"
+    },
+    {
+      "start": 91.76,
+      "end": 101.919,
+      "en": "length what is the quantization and also what are the parameter supports available over there so all these informations are going to be shown for me over there so these are the things that",
+      "zh": "長度、量化設定，以及其他支援的參數。這些資訊都會列出來。"
+    },
+    {
+      "start": 101.919,
+      "end": 112.4,
+      "en": "you can see that you can see using this olama tool and i mean this olama is pretty much like how you can use like the docker container how do you manage the docker how do you run the docker",
+      "zh": "以上就是 Ollama 工具能查看的內容。它的操作方式，很像管理 Docker 容器，"
+    },
+    {
+      "start": 112.4,
+      "end": 124.16,
+      "en": "everything that you do in the docker world same thing you can do with the olama it's pretty much like the docker of the large language model you can run everything from this particular olama over",
+      "zh": "如同管理與執行 Docker 一樣，Ollama 也提供類似功能，可以把它想成大型語言模型的 Docker，"
+    },
+    {
+      "start": 124.16,
+      "end": 135.75900000000001,
+      "en": "here that's about this olama tool guys and starting our next lecture we're going to see how we can make use of this olama's large language model from our local machine and then use it with the",
+      "zh": "從這裡執行各種操作。以上就是 Ollama 工具；下一堂開始，會看看如何使用本機的"
+    },
+    {
+      "start": 135.75900000000001,
+      "end": 139.039,
+      "en": "lang chain for building our large language model",
+      "zh": "Ollama 大型語言模型，搭配 LangChain 建立大型語言模型應用。"
+    }
+  ]
+}

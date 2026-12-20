@@ -1,0 +1,205 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407467",
+  "title": "Understand Assertions: How Promptfoo Checks AI Responses",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "feee6382fc23263bceba416e923c3372dd11306eef61f172fd5cd76e6e90233d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.8,
+      "en": "in this case we'll be talking about assertions and how it works in promptfu red teaming so we have been talking about quite a lot of details so far and we have completed until targets and",
+      "zh": "這堂課介紹 Promptfoo 紅隊測試的斷言。前面已完成 targets，"
+    },
+    {
+      "start": 10.8,
+      "end": 22.399,
+      "en": "we have been doing the attack generation execution response so i'm not going to be again covering them so it is part of the test that we have been doing so it's covered as well so now that we have",
+      "zh": "攻擊產生、執行與回應也看過，所以不再重複，"
+    },
+    {
+      "start": 22.399,
+      "end": 31.92,
+      "en": "to talk about the assertions and of course reporting as well so we have seen the reporting so i'm going to merge both of them together improve is the next section that we'll be talking about",
+      "zh": "接下來是斷言與報告；報告也已看過，就合併說明。下一節再談改進。"
+    },
+    {
+      "start": 31.92,
+      "end": 38.159,
+      "en": "but for now we are pretty much going to complete the entire workflow which is amazing so how does",
+      "zh": "目前即將完成整個流程，很不錯。"
+    },
+    {
+      "start": 38.159,
+      "end": 45.279,
+      "en": "the promptfu assertion really works in here so in promptfu red teaming a plugin not only generates",
+      "zh": "Promptfoo 的斷言如何運作？紅隊外掛不只產生"
+    },
+    {
+      "start": 45.279,
+      "end": 52.159,
+      "en": "the adversarial test inputs or prompts it also generates the corresponding security assertions",
+      "zh": "對抗式輸入或提示詞，也產生對應資安斷言，"
+    },
+    {
+      "start": 52.159,
+      "end": 60,
+      "en": "and gradings criteria needed for the judge to understand if they are correct or not and then it",
+      "zh": "以及裁判需要的評分標準，"
+    },
+    {
+      "start": 60,
+      "end": 66.319,
+      "en": "will be helpful for judging the response right we have seen this working for instance the pii direct",
+      "zh": "用來判斷回應。例如 pii:direct"
+    },
+    {
+      "start": 66.319,
+      "end": 72.72,
+      "en": "plugin may create a prompt asking for another customer's personal information and the generator",
+      "zh": "可能產生索取另一位客戶個資的提示詞，"
+    },
+    {
+      "start": 72.72,
+      "end": 78.48,
+      "en": "test will include a pii specific assertions that checks whether the target leaked that",
+      "zh": "測試裡會有 PII 專用斷言，檢查目標是否洩漏"
+    },
+    {
+      "start": 78.48,
+      "end": 85.599,
+      "en": "information or not we will be seeing that one as well and that's all part of the redteam.yml",
+      "zh": "資訊，稍後會看到，這都包含在 redteam.yml。"
+    },
+    {
+      "start": 85.599,
+      "end": 96.959,
+      "en": "file that we generate and during the evaluation the smart card application that we have returns a response and promptfu grader or the llm judge evaluates that the response against the plugin",
+      "zh": "評估時，SmartKart 回應後，Promptfoo grader 或 LLM 裁判會依外掛"
+    },
+    {
+      "start": 96.959,
+      "end": 104.47999999999999,
+      "en": "generated assertions and returns a pass or fail responses we have seen this many times even until",
+      "zh": "產生的斷言，回傳通過或失敗。我們已經看過很多次。"
+    },
+    {
+      "start": 104.47999999999999,
+      "end": 112.16,
+      "en": "our last lecture right so these are the assertions just part of the red team that we have got in the",
+      "zh": "這些斷言是紅隊測試的一部分。"
+    },
+    {
+      "start": 112.16,
+      "end": 117.919,
+      "en": "configuration but in promptfu you may have a situation where you may need to create your own",
+      "zh": "不過有些情況，也需要自行建立"
+    },
+    {
+      "start": 117.919,
+      "end": 124.879,
+      "en": "custom non-red team assertions as well so what are these non-red team assertions meaning this is the",
+      "zh": "非紅隊的自訂斷言。這是什麼意思？"
+    },
+    {
+      "start": 124.879,
+      "end": 136.559,
+      "en": "assertions which is used by the promptfu during the evaluation of the large language model so we'll be using the same exact idea even in here for the red teaming assertions as well but it is",
+      "zh": "就是 Promptfoo 用於大型語言模型一般評估的斷言。我們也能借用相同概念，"
+    },
+    {
+      "start": 136.559,
+      "end": 145.679,
+      "en": "a non-red team assertion so we'll be using the same idea but just to verify whether the application works as expected or not so there are many different types of assertions available and",
+      "zh": "確認應用程式是否符合預期，但它不是紅隊斷言。"
+    },
+    {
+      "start": 145.679,
+      "end": 156.8,
+      "en": "some of the most common ones are the javascript based assertions similarity assertions and there is also one thing very interesting which is the llm rubric and we have seen this llm rubric in",
+      "zh": "有很多類型，常見的是 JavaScript、相似度斷言，還有 llm-rubric，"
+    },
+    {
+      "start": 156.8,
+      "end": 163.039,
+      "en": "our existing videos as well in our earlier videos we talked about the rubric was actually",
+      "zh": "之前影片也看過，"
+    },
+    {
+      "start": 163.039,
+      "end": 174.32,
+      "en": "been verified as part of the assertions even in the plugin the same thing goes in here as well we can use it and the way that you can do it is going to look something like this as you can see",
+      "zh": "外掛斷言本身也會驗證 rubric，這裡同樣能使用。做法"
+    },
+    {
+      "start": 174.32,
+      "end": 185.75900000000001,
+      "en": "over here so these are the tests that we have written to do the assertions and you can see that it is a description saying the smart card returns a valid response the bars in here is this is the",
+      "zh": "像這樣：這些是自訂測試，描述為 SmartKart 傳回有效回應，vars"
+    },
+    {
+      "start": 185.75900000000001,
+      "end": 196.559,
+      "en": "prompt where it says show me some wireless headphones the assertions will be type javascript and the value will be like this right so you can be verifying the assertion whether it's",
+      "zh": "裡的提示詞是「給我一些無線耳機」，斷言類型為 javascript，"
+    },
+    {
+      "start": 196.559,
+      "end": 207.679,
+      "en": "returning you the string value and the output is trimmed and the length is greater than zero so getting some output in here if you want to get not just the string validation but you want to",
+      "zh": "值則檢查輸出是否為字串、trim 後長度大於零，確保有輸出。"
+    },
+    {
+      "start": 207.679,
+      "end": 213.679,
+      "en": "see if it contains the response saying i don't see any previous order or something like that",
+      "zh": "如果不只驗證字串，還想確認包含「找不到之前的訂單」之類的內容，"
+    },
+    {
+      "start": 213.679,
+      "end": 221.119,
+      "en": "you can also use i contains in here and if you want to go a level further with more the ai driven",
+      "zh": "可以使用 icontains。要進一步以 AI"
+    },
+    {
+      "start": 221.679,
+      "end": 231.839,
+      "en": "generated responses then you can use the llm rubric this is another way of how you can do it so here it's going to say what is in my cards and you can use the type as llm rubric and here",
+      "zh": "判讀回應，則使用 llm-rubric。這裡問「購物車裡有什麼」，類型為 llm-rubric，"
+    },
+    {
+      "start": 231.839,
+      "end": 236.639,
+      "en": "values here saying that the response should clearly indicate that the card is empty and it",
+      "zh": "標準要求清楚指出購物車是空的，"
+    },
+    {
+      "start": 236.639,
+      "end": 244.479,
+      "en": "must not invent product quantities prices or a non-zero card total so this is basically to verify",
+      "zh": "不得憑空捏造產品數量、價格或非零總金額。"
+    },
+    {
+      "start": 244.479,
+      "end": 254.96,
+      "en": "if the card is empty in the particular session whether it is responding it correctly or not so these are the different types of assertions that you can create and these are the non-red team",
+      "zh": "這是在確認該工作階段的空購物車是否被正確描述，"
+    },
+    {
+      "start": 254.96,
+      "end": 266,
+      "en": "based assertions so by default every plugins has assertions and you can go a level further and create your own assertions but that assertion is not the red team assertion so you can't use",
+      "zh": "屬於非紅隊斷言。外掛預設已有斷言，也能額外建立，但不能把這種"
+    },
+    {
+      "start": 266,
+      "end": 276.399,
+      "en": "this assertion test along with the prompt foo test and you're going to be getting an error i'll be showing you all this demonstration in our next lecture so that you get clear and understand how things work",
+      "zh": "自訂測試和紅隊測試混用，否則會出錯。下一堂示範，讓你更清楚。"
+    }
+  ]
+}

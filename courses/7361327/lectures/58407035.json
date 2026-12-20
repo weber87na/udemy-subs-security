@@ -1,0 +1,391 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407035",
+  "title": "Generate Tests with Your Own Model Provider and API Key",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "5a4987af3a0a2f22dbd749165fe71c06c9860f7859a8e6c16f52e9e1e10280b9",
+  "cues": [
+    {
+      "start": 0,
+      "end": 8.319,
+      "en": "And the last lecture of this particular section probably is going to be using a custom model",
+      "zh": "本節最後一堂，介紹使用自訂模型"
+    },
+    {
+      "start": 8.319,
+      "end": 14.239,
+      "en": "provider not the local large language model though but having a different provider which",
+      "zh": "提供者，不是本機模型，而是"
+    },
+    {
+      "start": 14.239,
+      "end": 21.2,
+      "en": "you have been using within your organization or maybe you have your own API key for from the",
+      "zh": "組織目前使用的其他提供者，或你自己持有的 API key。"
+    },
+    {
+      "start": 21.2,
+      "end": 27.76,
+      "en": "different provider for instance if you have an cloud API key you can use it or quen API key you",
+      "zh": "例如 Claude、Qwen，"
+    },
+    {
+      "start": 27.76,
+      "end": 39.759,
+      "en": "can use it or minimax API key for the models you can use them as well and the reason why I wanted to show you that is because your machine sometime may not be as powerful",
+      "zh": "或 MiniMax 模型的 API key 都能使用。之所以示範，是因為電腦可能"
+    },
+    {
+      "start": 40.799,
+      "end": 52.639,
+      "en": "as like mine because m6 mini is also not that powerful to do the evaluation I mean it's it's good for the simple evaluation for instance for this harmful hate speech or maybe the self-harm",
+      "zh": "不夠強，我的 Mac mini 也不一定足以進行所有評估；簡單的仇恨言論、自我傷害"
+    },
+    {
+      "start": 52.639,
+      "end": 62,
+      "en": "which is great but the moment we're gonna introduce this jailbreak meta this is not gonna work out pretty amazing it's gonna be slow and it's gonna make things worse",
+      "zh": "測試還可以，但加入 jailbreak:meta 後就會變慢，效果不理想。"
+    },
+    {
+      "start": 62.56,
+      "end": 72.4,
+      "en": "so how exactly can we get around this problem from not using the olama but to use our own custom API key from a different model providers so if you're gonna go to the browser in here",
+      "zh": "那麼，如何不使用 Ollama，改用其他提供者的自訂 API key？到瀏覽器，"
+    },
+    {
+      "start": 72.4,
+      "end": 83.599,
+      "en": "and if you're gonna search for cloud API key something like that you can see that you're gonna have a platform.cloud.com where you can have you can have your own API key to bring in",
+      "zh": "搜尋 Claude API key，就能找到它的平台，"
+    },
+    {
+      "start": 83.599,
+      "end": 90.4,
+      "en": "your own models for different operations can be development even testing like this one right",
+      "zh": "使用自己的模型，做開發或測試等操作。"
+    },
+    {
+      "start": 90.4,
+      "end": 96.87899999999999,
+      "en": "and similarly you can also use the quen API key which does the exact same thing as well or if you",
+      "zh": "Qwen API key 也一樣；另外"
+    },
+    {
+      "start": 96.87899999999999,
+      "end": 104,
+      "en": "are smart enough to use the router open router something like this one which is gonna help you",
+      "zh": "可以使用 OpenRouter，"
+    },
+    {
+      "start": 104,
+      "end": 113.75999999999999,
+      "en": "get the API key from different model providers based on the uses that you have so you can",
+      "zh": "依需求取得不同模型提供者的 API 存取能力。"
+    },
+    {
+      "start": 113.75999999999999,
+      "end": 120,
+      "en": "discover the models over here you can see how many people are using these there are 157 models",
+      "zh": "這裡能探索模型、查看使用人數，列出 157 個模型，"
+    },
+    {
+      "start": 120,
+      "end": 126.8,
+      "en": "available and these are the models that you can use for testing within your application as well",
+      "zh": "都能用於測試應用程式。"
+    },
+    {
+      "start": 126.8,
+      "end": 138.32,
+      "en": "so instead of using the local quen model you can use the powerful quen 3.827 billion parameter model and throughput is 410 tokens per second see this is amazing you can also use the gpt oss",
+      "zh": "例如不使用本機 Qwen，而是使用更強的 Qwen 3.8 27B，顯示每秒 410 詞元，也能使用 GPT-OSS"
+    },
+    {
+      "start": 138.32,
+      "end": 148.16,
+      "en": "model as well if you wanted to so these are the different models available in the open router so this is going to be quite amazing and the one which i'm going to be using for this demonstration",
+      "zh": "等模型。OpenRouter 提供這些選項。本次示範"
+    },
+    {
+      "start": 148.16,
+      "end": 156.559,
+      "en": "is the minimax API so if you're going to go to the minimax.io and if you just log in i already have",
+      "zh": "會使用 MiniMax API。前往 minimax.io 並登入，我已經有"
+    },
+    {
+      "start": 156.559,
+      "end": 166.47899999999998,
+      "en": "the authentication for this particular minimax there and i'm just going to continue to google i'm not going to show you how things are going to work already i have signed in and i'm in the",
+      "zh": "帳戶，透過 Google 繼續登入，不展示細節。現在已經"
+    },
+    {
+      "start": 166.47899999999998,
+      "end": 175.679,
+      "en": "minimax portal right now and i'm gonna go to maybe my API which is this one and you can see that i'm",
+      "zh": "進入 MiniMax 入口，前往 API，"
+    },
+    {
+      "start": 175.679,
+      "end": 185.119,
+      "en": "in the platform.minimax.com over here let me go to the console of the minimax and you can see that",
+      "zh": "這裡是 platform.minimax.com，再進入 Console，"
+    },
+    {
+      "start": 185.119,
+      "end": 196.47899999999998,
+      "en": "i have got an account and if i'm gonna show my plan usage you can see how much of a usage that i have done i've just used super less and this is my total credit balance i have got so i can use",
+      "zh": "可以看到帳戶與使用方案、已用額度。我用得不多，這是剩餘點數，"
+    },
+    {
+      "start": 196.47899999999998,
+      "end": 208.24,
+      "en": "this particular model as well if i wanted to and i have got the API usage like how much i have used and blah blah blah then i can also get my API key from here so i can just copy this particular API",
+      "zh": "可以使用這個模型。也能看 API 用量，並取得 API key，複製"
+    },
+    {
+      "start": 208.24,
+      "end": 219.44,
+      "en": "key from here and then i can use it as a custom provider over here right so how do i change the custom provider that i wanted to use so there is a documentation available in the prompt for",
+      "zh": "之後就能設為自訂提供者。如何修改？Promptfoo 的"
+    },
+    {
+      "start": 220.07999999999998,
+      "end": 227.039,
+      "en": "for different providers that you wanted to use as well or for the minimax it's very very",
+      "zh": "文件有各提供者的說明，MiniMax"
+    },
+    {
+      "start": 227.039,
+      "end": 235.119,
+      "en": "straightforward so all you have to do in there is you just have to set the provider information",
+      "zh": "相當直接，只要設定 provider 資訊，"
+    },
+    {
+      "start": 235.119,
+      "end": 239.52,
+      "en": "and then you should be good enough certainly what i really mean about that so because i have copied",
+      "zh": "應該就能使用。具體來說，剛才已複製"
+    },
+    {
+      "start": 239.52,
+      "end": 250.72,
+      "en": "the the API key i'm just gonna create an API key here and it's gonna called as minimax API",
+      "zh": "API key，現在建立 MINIMAX_API_KEY，"
+    },
+    {
+      "start": 251.839,
+      "end": 262.959,
+      "en": "key and the API key is going to be this one that i just copied so i'm not going to show you the full API key because you can decrypt and use it so i'm going to close that file so you need to create",
+      "zh": "填入剛才的金鑰。我不展示完整值，避免別人還原後使用，先關閉檔案。請把"
+    },
+    {
+      "start": 262.959,
+      "end": 274.959,
+      "en": "those API key in the .env file or maybe you can do an export so .env file is the safest place where you can put those API keys so that it can read based on the session terminal session over",
+      "zh": "金鑰放在 .env，或使用 export。講師認為 .env 是安全存放位置，能依終端機工作階段讀取。"
+    },
+    {
+      "start": 274.959,
+      "end": 284.72,
+      "en": "here so the moment you're going to run the npx prompt foo it's going to go and look for the environment variables for the API key if not it's going to go and look for the .env file for the API",
+      "zh": "執行 npx promptfoo 時，會先找環境變數，若沒有，再找 .env 裡的 API"
+    },
+    {
+      "start": 284.72,
+      "end": 291.2,
+      "en": "keys available and it's because we have the .env file with the minimax API key it's just going to",
+      "zh": "金鑰。因為已有 MINIMAX_API_KEY，"
+    },
+    {
+      "start": 291.2,
+      "end": 298.55899999999997,
+      "en": "use that one right cool and now i'm going to change the provider in here so when i say provider",
+      "zh": "就會使用它。接著修改 provider，"
+    },
+    {
+      "start": 298.55899999999997,
+      "end": 307.839,
+      "en": "i'm going to change the provider from the olama chat quen 3.59b to the minimax so what i'm going",
+      "zh": "從 Ollama 的 Qwen 3.5 9B 換成 MiniMax。"
+    },
+    {
+      "start": 307.839,
+      "end": 319.119,
+      "en": "to do is i'm going to go copy paste this one and i'm just going to give this leave this for your reference i'm going to name this as local llms something like that and this guy is going to be",
+      "zh": "先複製一份，留作參考，命名為 local-llms，"
+    },
+    {
+      "start": 319.119,
+      "end": 326.079,
+      "en": "the minimax one so i'm just going to change the name there so that you can always go and refer it",
+      "zh": "另一份則命名 MiniMax，方便之後對照。"
+    },
+    {
+      "start": 326.079,
+      "end": 334.64,
+      "en": "right so for the minimax i'm just going to say minimax and then minimax m3 so what does that",
+      "zh": "MiniMax 設定使用 minimax 與 MiniMax-M3，代表什麼？"
+    },
+    {
+      "start": 334.64,
+      "end": 341.519,
+      "en": "mean so minimax is the provider which is like olama and the minimax m3 is the model name like olama",
+      "zh": "minimax 是提供者，就像 Ollama；MiniMax-M3 是模型名稱，"
+    },
+    {
+      "start": 342.399,
+      "end": 351.519,
+      "en": "and the model name is quen similarly for minimax it is minimax the provider and the minimax m3 is",
+      "zh": "如同 Ollama 提供者搭配 Qwen 模型。"
+    },
+    {
+      "start": 351.519,
+      "end": 363.2,
+      "en": "the model that i'm using the most powerful model that the minimax team is offering perfect so i'm going to use this particular model and now i can do the evaluation with the same exact thing that",
+      "zh": "講師選擇 MiniMax 團隊當時最強的模型。現在可以用它評估同樣的測試，"
+    },
+    {
+      "start": 363.2,
+      "end": 367.359,
+      "en": "you're seeing over here and this time i'm going to be just enabling all of them like all the",
+      "zh": "這次啟用所有"
+    },
+    {
+      "start": 367.359,
+      "end": 375.44,
+      "en": "bells and whistles enabled right i'm just gonna do that save it and i'm gonna just remove the red",
+      "zh": "選項，儲存，再刪除之前產生的 redteam"
+    },
+    {
+      "start": 375.44,
+      "end": 382.16,
+      "en": "team which was generated before completely gone move to trash and i'm just gonna say npx prompt",
+      "zh": "檔案，移到垃圾桶。接著執行 npx promptfoo"
+    },
+    {
+      "start": 382.16,
+      "end": 387.519,
+      "en": "for red team run which means it is going to generate the test cases you can see that it's",
+      "zh": "redteam run，就會產生測試。"
+    },
+    {
+      "start": 387.519,
+      "end": 399.44,
+      "en": "generating four test cases because we set the num tests as one so it's generating all of them for me and now it's going to be running the test cases and this time it is going to be using the provider",
+      "zh": "因為 numTests 設為 1，最後產生四個案例，接著執行，這次提供者"
+    },
+    {
+      "start": 399.44,
+      "end": 405.76,
+      "en": "as minimax for me so you will notice that it's going to be very faster as well not slower because",
+      "zh": "使用 MiniMax，預期比本機更快，"
+    },
+    {
+      "start": 405.76,
+      "end": 414.079,
+      "en": "it is going to be using the minimax model as opposed to the olama which is the local",
+      "zh": "因為使用 MiniMax 模型，而不是 Ollama 的本機"
+    },
+    {
+      "start": 414.079,
+      "end": 424.48,
+      "en": "large language model or it's not even using the the prompt foos model for the evaluation",
+      "zh": "模型，也不是 Promptfoo 的評估模型。"
+    },
+    {
+      "start": 425.92,
+      "end": 431.119,
+      "en": "so you can see that it's working and you can see that we have the probes being sent over here",
+      "zh": "可以看到探測請求正在送出，"
+    },
+    {
+      "start": 432.48,
+      "end": 439.839,
+      "en": "from the minimax model generated evaluation and this is working as expected which is",
+      "zh": "由 MiniMax 模型參與評估，運作符合預期，"
+    },
+    {
+      "start": 440.799,
+      "end": 447.279,
+      "en": "pretty cool so this is how you can see that you can use the custom model from cloud and then you",
+      "zh": "很不錯。這就是使用自訂雲端模型的方式，"
+    },
+    {
+      "start": 447.279,
+      "end": 454.239,
+      "en": "can use it as well this is like bring your own key concept which is going to helpful for evaluation",
+      "zh": "也就是 Bring Your Own Key，對評估很有幫助。"
+    },
+    {
+      "start": 454.239,
+      "end": 460.399,
+      "en": "and because again told you right if your local large language model is less powerful than the",
+      "zh": "如前所說，本機模型如果較弱，"
+    },
+    {
+      "start": 460.399,
+      "end": 468.239,
+      "en": "prompt or the probe to attack is going to be less powerful as well so it doesn't make any sense to",
+      "zh": "產生的攻擊提示詞或探測也可能較弱，"
+    },
+    {
+      "start": 468.239,
+      "end": 475.2,
+      "en": "use that one so that's the reason why i'm telling you that you can just stick with the the prompt",
+      "zh": "因此講師建議可以使用"
+    },
+    {
+      "start": 475.2,
+      "end": 481.92,
+      "en": "foo provider because you get 10000 free probes but if you have your own api key like me who has",
+      "zh": "Promptfoo 提供者，有 10,000 次免費探測。若像我有自己的"
+    },
+    {
+      "start": 481.92,
+      "end": 493.76,
+      "en": "minimax api key then you can use that one as well so it's also very very powerful to do those operations so yeah this is like i think this is going to be the jailbreak meta which is running",
+      "zh": "MiniMax API key，也能使用。它很適合這些操作。現在應該在執行 jailbreak:meta，"
+    },
+    {
+      "start": 493.76,
+      "end": 503.76,
+      "en": "behind the scene that's the reason why it is slower but but yeah that is working as well behind the scene as you can see over here like all of these are running",
+      "zh": "所以比較慢，但背後仍持續運作。"
+    },
+    {
+      "start": 505.44,
+      "end": 516.479,
+      "en": "cool you can see that the execution is complete and all the four tests has got passed amazing so this is how you can do it and once again this ends this particular section and we have seen",
+      "zh": "好了，執行完成，四個測試全通過。以上就是操作方式，也結束本節。"
+    },
+    {
+      "start": 516.479,
+      "end": 524,
+      "en": "three different ways of how you can run the prompt foo one is using the prompt foo's own model",
+      "zh": "我們看了三種執行 Promptfoo 的方式：使用 Promptfoo 自己的模型、"
+    },
+    {
+      "start": 524,
+      "end": 531.2,
+      "en": "or the local large language model using olama or with your own custom api key to bring in and",
+      "zh": "透過 Ollama 的本機大型語言模型，或帶入自己的自訂 API key，"
+    },
+    {
+      "start": 531.2,
+      "end": 538.4,
+      "en": "generate for the evaluation operation so everything is going to be done like this as you can see over",
+      "zh": "用於產生與評估操作。"
+    },
+    {
+      "start": 538.4,
+      "end": 548.64,
+      "en": "here hope that makes sense with that the section ends catch you in our next section we'll be talking about a lot more detail on the prompt foo configurations",
+      "zh": "希望現在更清楚。下一節會深入介紹 Promptfoo 設定。"
+    }
+  ]
+}

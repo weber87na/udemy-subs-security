@@ -1,0 +1,613 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406721",
+  "title": "Start the App and Run It on Your Computer",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "32f87965d1400147268680d4109cc9ab4044b6e0ad7908057aba906ad4969cfb",
+  "cues": [
+    {
+      "start": 0.959,
+      "end": 10.84,
+      "en": "So for the backend to run, we also need the AI models or the large language models, which can be hosted in the remote machine",
+      "zh": "後端要運作，也需要 AI 或大型語言模型，可以託管在遠端"
+    },
+    {
+      "start": 10.84,
+      "end": 12.039,
+      "en": "or the local machine.",
+      "zh": "或本機。"
+    },
+    {
+      "start": 12.039,
+      "end": 20.44,
+      "en": "But for this course, I'll be hosting it in the local machine for a few times or for a few lectures.",
+      "zh": "本課前幾堂會先在本機執行，"
+    },
+    {
+      "start": 20.44,
+      "end": 25.399,
+      "en": "And then we'll be going from there to a cloud hosted models.",
+      "zh": "之後改用雲端託管模型，"
+    },
+    {
+      "start": 25.399,
+      "end": 28,
+      "en": "And then we'll be using it because we'll be doing a lot of testing.",
+      "zh": "因為會做很多測試，"
+    },
+    {
+      "start": 28,
+      "end": 31.52,
+      "en": "So it's better that these models are hosted in the cloud.",
+      "zh": "模型放在雲端比較適合。"
+    },
+    {
+      "start": 31.52,
+      "end": 42.2,
+      "en": "So you can see that currently in this backend, there is a config.yaml file, which actually shows you that this is the smart cart application, which uses the OLAMA backend",
+      "zh": "後端有 config.yaml，顯示 SmartKart 使用 Ollama 後端，"
+    },
+    {
+      "start": 42.2,
+      "end": 45.479,
+      "en": "and also uses the model, something like this one.",
+      "zh": "以及這裡的聊天模型，"
+    },
+    {
+      "start": 45.479,
+      "end": 48.2,
+      "en": "And this is the embedding model, which has been used.",
+      "zh": "還有嵌入模型。"
+    },
+    {
+      "start": 48.2,
+      "end": 53.119,
+      "en": "So this is the large language model and this is the embedding large language model.",
+      "zh": "所以一個是大型語言模型，一個是嵌入模型，"
+    },
+    {
+      "start": 53.119,
+      "end": 55.72,
+      "en": "These are the two things which we need for the OLAMA.",
+      "zh": "這是 Ollama 需要的兩個模型。"
+    },
+    {
+      "start": 55.72,
+      "end": 60.52,
+      "en": "So make sure you also have got OLAMA installed within your machine.",
+      "zh": "請確認本機已安裝 Ollama，"
+    },
+    {
+      "start": 60.52,
+      "end": 64.839,
+      "en": "If not, it is not going to really work at least for the local operation.",
+      "zh": "否則至少本機模式無法運作。"
+    },
+    {
+      "start": 65.72,
+      "end": 71.8,
+      "en": "So I'll show you how you can actually run this app in the OLAMA as well.",
+      "zh": "我會展示如何透過 Ollama 執行應用。"
+    },
+    {
+      "start": 71.8,
+      "end": 78.16,
+      "en": "So we have already talked about how you can run the large language models in OLAMA in our other section.",
+      "zh": "前一節已介紹在 Ollama 執行大型語言模型，"
+    },
+    {
+      "start": 78.16,
+      "end": 80.239,
+      "en": "So you can please go ahead and refer that.",
+      "zh": "可以參考，"
+    },
+    {
+      "start": 80.239,
+      "end": 82.36,
+      "en": "The same exact idea goes in here.",
+      "zh": "這裡概念相同。"
+    },
+    {
+      "start": 82.36,
+      "end": 93.44,
+      "en": "And I have already got the models for the OLAMA as well, which is something I gonna be using in this particular lectures or for this particular course.",
+      "zh": "我已經準備好本節或本課要用的模型，"
+    },
+    {
+      "start": 93.44,
+      "end": 100.03999999999999,
+      "en": "So if I'm gonna go to the terminal over here, and if I'm gonna say OLAMA list, you can see that I have got two models.",
+      "zh": "在終端機執行 ollama list，可以看到兩個，"
+    },
+    {
+      "start": 100.03999999999999,
+      "end": 102.839,
+      "en": "One is the gamma4e2bmlx model.",
+      "zh": "一個是 Gemma 4 E2B MLX，"
+    },
+    {
+      "start": 102.839,
+      "end": 107.47999999999999,
+      "en": "And another one is the nomic-embed-text v2 latest model.",
+      "zh": "另一個是 nomic-embed-text-v2:latest。"
+    },
+    {
+      "start": 107.47999999999999,
+      "end": 109.03999999999999,
+      "en": "So I'm gonna go copy these models.",
+      "zh": "複製模型名稱，"
+    },
+    {
+      "start": 109.03999999999999,
+      "end": 112.8,
+      "en": "So this nomic-embed-text is the embedding model.",
+      "zh": "nomic-embed-text 是嵌入模型，"
+    },
+    {
+      "start": 112.8,
+      "end": 120.919,
+      "en": "If you're gonna go click this embedding in the OLAMA website, you see that it is gonna bring you this nomic-embed-text, this one, right?",
+      "zh": "在 Ollama 網站點 Embedding，就能找到它，"
+    },
+    {
+      "start": 120.919,
+      "end": 122.839,
+      "en": "The same exact model I'm gonna be using.",
+      "zh": "這裡使用相同模型。"
+    },
+    {
+      "start": 122.839,
+      "end": 127.239,
+      "en": "So I'm gonna go copy that, paste it over here. Perfect.",
+      "zh": "複製並貼過來，很好。"
+    },
+    {
+      "start": 127.239,
+      "end": 133.559,
+      "en": "And for the chat model, I'm gonna be using the gamma4e2bmlx model.",
+      "zh": "聊天模型則用 Gemma 4 E2B MLX，"
+    },
+    {
+      "start": 133.919,
+      "end": 137.559,
+      "en": "So I'm gonna go copy this one and I'm gonna be pasting it.",
+      "zh": "同樣複製貼上。"
+    },
+    {
+      "start": 137.6,
+      "end": 142.119,
+      "en": "So the reason why I'm showing this one is because you can use any model of your choice.",
+      "zh": "示範這些，是因為你可以選自己的模型，"
+    },
+    {
+      "start": 142.119,
+      "end": 145.32,
+      "en": "If you have different model within your OLAMA as well.",
+      "zh": "只要 Ollama 裡有其他模型，"
+    },
+    {
+      "start": 145.32,
+      "end": 148.75900000000001,
+      "en": "It's not really hard and fast rules that this is the model that you have to use.",
+      "zh": "並不是硬性規定一定用這個。"
+    },
+    {
+      "start": 148.75900000000001,
+      "end": 151.75900000000001,
+      "en": "If your machine is slow, then you can use different model.",
+      "zh": "電腦較慢可以換模型，"
+    },
+    {
+      "start": 151.75900000000001,
+      "end": 158.679,
+      "en": "If your machine is fast, then you can use other models as well, like more powerful Quen 3.8 or Quen 4 models.",
+      "zh": "效能較好則可以選更強的 Qwen 3.8 或 Qwen 4。"
+    },
+    {
+      "start": 158.679,
+      "end": 160.88,
+      "en": "So we have got these over here.",
+      "zh": "目前都設定好了。"
+    },
+    {
+      "start": 160.88,
+      "end": 165.88,
+      "en": "And the machine that I'm running is the M6 Mac mini machine.",
+      "zh": "我使用 M6 Mac mini，"
+    },
+    {
+      "start": 165.88,
+      "end": 168.75900000000001,
+      "en": "It has got 32 gig of virtual memory.",
+      "zh": "配備 32 GB 記憶體，"
+    },
+    {
+      "start": 168.75900000000001,
+      "end": 172.72,
+      "en": "So hopefully this model runs fine over here.",
+      "zh": "希望這個模型能順利運作。"
+    },
+    {
+      "start": 172.72,
+      "end": 181.08,
+      "en": "But because while we start doing a lot of the testing, we definitely can't make the smaller machine to run for long.",
+      "zh": "但開始大量測試後，小型電腦不適合長時間承擔，"
+    },
+    {
+      "start": 181.08,
+      "end": 191.52,
+      "en": "So definitely we are gonna be switching from this chat models of the gamma and the embedding models, this one, to a cloud hosted models as well.",
+      "zh": "所以之後會把這些聊天與嵌入模型，改成雲端託管方式。"
+    },
+    {
+      "start": 191.52,
+      "end": 199.44,
+      "en": "But that's not something that you have to worry about because while you do the actual application testing, you will be using different models anyways.",
+      "zh": "暫時不用擔心，實際測試應用時，本來就可能用不同模型，"
+    },
+    {
+      "start": 199.44,
+      "end": 205.119,
+      "en": "So you're not really worried about those one as well, at least for a few lectures really.",
+      "zh": "至少這幾堂先不用太在意，"
+    },
+    {
+      "start": 205.119,
+      "end": 214.639,
+      "en": "But the moment we're gonna target towards the model testing, then you definitely have to worry about the AI models, but don't worry about it yet. Cool.",
+      "zh": "等到針對模型測試時，才需要仔細選 AI 模型。現在先不擔心。"
+    },
+    {
+      "start": 214.639,
+      "end": 218.279,
+      "en": "So I have got all of these setup done.",
+      "zh": "設定都完成了，"
+    },
+    {
+      "start": 218.279,
+      "end": 224.279,
+      "en": "Now it's time for me to start running the backend to see how it actually works.",
+      "zh": "接著啟動後端，看看實際運作。"
+    },
+    {
+      "start": 224.279,
+      "end": 230.32,
+      "en": "So for doing that, I'm gonna go to the backend over here, this particular terminal that we were working.",
+      "zh": "回到之前操作的後端終端機，"
+    },
+    {
+      "start": 230.32,
+      "end": 232.6,
+      "en": "I'm gonna again, activate just in case.",
+      "zh": "為保險起見，再次啟用虛擬環境，"
+    },
+    {
+      "start": 232.6,
+      "end": 244.52,
+      "en": "So the moment you're gonna be activating, you see that I'm gonna be shown like a, like it is sitting under the pie of the EA Smart Shopping, which means it is basically inside",
+      "zh": "提示字元會顯示目前位於 EA Smart Shopping 的 Python"
+    },
+    {
+      "start": 244.52,
+      "end": 249.52,
+      "en": "the activated virtual directory that I have got over here.",
+      "zh": "虛擬目錄，"
+    },
+    {
+      "start": 249.96,
+      "end": 253.72,
+      "en": "That's what it's really telling me, which means it is activated.",
+      "zh": "表示它已啟用。"
+    },
+    {
+      "start": 253.72,
+      "end": 264.399,
+      "en": "And now if I'm gonna be running how the backend is going to be executed for me, then I need to run a small command there.",
+      "zh": "接著需要一個簡單命令，啟動後端。"
+    },
+    {
+      "start": 264.399,
+      "end": 270.88,
+      "en": "So the command is basically going to be a uicon, something like this.",
+      "zh": "命令使用 uvicorn，"
+    },
+    {
+      "start": 270.88,
+      "end": 279.92,
+      "en": "And I'm gonna say main of the app, and I'm gonna say host, which is gonna be 0.0.0.0.",
+      "zh": "指定 main:app，--host 0.0.0.0，"
+    },
+    {
+      "start": 279.92,
+      "end": 284,
+      "en": "And run that in the port number 8080 for me.",
+      "zh": "並在 8080 連接埠執行。"
+    },
+    {
+      "start": 284,
+      "end": 286.399,
+      "en": "So these are the commands that I'm gonna be using.",
+      "zh": "這些就是要用的命令，"
+    },
+    {
+      "start": 286.399,
+      "end": 294.92,
+      "en": "I'll be adding that in our actual, like a text file in this particular section so that you can go and refer it.",
+      "zh": "會放在本節的文字檔，方便參考，"
+    },
+    {
+      "start": 294.92,
+      "end": 301.16,
+      "en": "So all the installation command that you need is gonna be there or there for you. Cool.",
+      "zh": "所有安裝命令都會提供。"
+    },
+    {
+      "start": 301.16,
+      "end": 305.92,
+      "en": "Oops, I think I have done a mistake because I need to be in the backend because if not, it's not gonna run.",
+      "zh": "喔，我弄錯了，要先進 backend，否則無法執行，"
+    },
+    {
+      "start": 306.839,
+      "end": 307.679,
+      "en": "So I'm gonna go to the backend directory.",
+      "zh": "所以切換到 backend 目錄，"
+    },
+    {
+      "start": 307.679,
+      "end": 310.399,
+      "en": "So make sure that you are in the backend directory while you run this particular command.",
+      "zh": "執行這個命令時，請確認目前位於 backend，"
+    },
+    {
+      "start": 310.399,
+      "end": 311.88,
+      "en": "If not, it's not gonna work.",
+      "zh": "否則不會成功。"
+    },
+    {
+      "start": 311.88,
+      "end": 313.679,
+      "en": "So I'm gonna run this again.",
+      "zh": "再執行一次，"
+    },
+    {
+      "start": 313.679,
+      "end": 318.14,
+      "en": "And then you can see that now the backend will start off. Look at that.",
+      "zh": "現在後端啟動了。"
+    },
+    {
+      "start": 318.14,
+      "end": 329.839,
+      "en": "And the moment it's gonna start off for the very first time, it's gonna start off the database initialization of the vector database, which is gonna store all the applications details,",
+      "zh": "第一次啟動，會初始化向量資料庫，儲存應用程式的"
+    },
+    {
+      "start": 329.839,
+      "end": 332.239,
+      "en": "like the product details in there.",
+      "zh": "產品資訊。"
+    },
+    {
+      "start": 332.239,
+      "end": 336.359,
+      "en": "And you see that the vector database is built with the 48 products.",
+      "zh": "這裡顯示建立了 48 個產品的向量資料庫，"
+    },
+    {
+      "start": 336.359,
+      "end": 339.799,
+      "en": "And now it is up and running in the backend. Perfect.",
+      "zh": "後端已順利執行。"
+    },
+    {
+      "start": 339.799,
+      "end": 349.15999999999997,
+      "en": "And now if I'm gonna go to the front end over here, I'm just gonna give a command over here called as npm run dev and hit enter.",
+      "zh": "前端則輸入 npm run dev，再按 Enter，"
+    },
+    {
+      "start": 349.15999999999997,
+      "end": 352.92,
+      "en": "You can see that the front end is going to be up and running.",
+      "zh": "前端也會啟動。"
+    },
+    {
+      "start": 352.92,
+      "end": 360.799,
+      "en": "And if I'm gonna just do a command click or control click, you can see that it's gonna be loaded in the Visual Studio itself.",
+      "zh": "按 Command 或 Ctrl 再點連結，就能直接在 Visual Studio 裡開啟，"
+    },
+    {
+      "start": 360.799,
+      "end": 363.559,
+      "en": "You don't even have to go to a browser to do it.",
+      "zh": "不一定要另開瀏覽器。"
+    },
+    {
+      "start": 364.279,
+      "end": 365.959,
+      "en": "And this is our application. Voila.",
+      "zh": "這就是應用程式。"
+    },
+    {
+      "start": 365.959,
+      "end": 372.679,
+      "en": "You can see that our application is up and running and you can click the view details to show all the details, which is amazing.",
+      "zh": "可以點 View Details，看到完整資訊，"
+    },
+    {
+      "start": 372.679,
+      "end": 376.399,
+      "en": "This is the same thing which I was showing you in the first lecture of this particular section.",
+      "zh": "和本節第一堂示範一樣，"
+    },
+    {
+      "start": 376.399,
+      "end": 378.399,
+      "en": "So everything is gonna be coming up.",
+      "zh": "所有內容都會顯示。"
+    },
+    {
+      "start": 378.399,
+      "end": 384.2,
+      "en": "And these information that you are seeing over here are actually coming from the embedding models.",
+      "zh": "這裡的資訊來自嵌入模型，"
+    },
+    {
+      "start": 384.2,
+      "end": 385.519,
+      "en": "That's the reason why you're getting it.",
+      "zh": "所以能取得這些內容，"
+    },
+    {
+      "start": 385.519,
+      "end": 387.88,
+      "en": "These are coming from the vector data stores.",
+      "zh": "實際上是從向量儲存庫取出。"
+    },
+    {
+      "start": 387.88,
+      "end": 396.119,
+      "en": "And if I'm gonna be searching for a product, maybe shoes with a keyword of an AI search, we get all the shoes here.",
+      "zh": "若使用 AI 搜尋，以 shoes 查詢產品，就會找到所有鞋子，"
+    },
+    {
+      "start": 396.119,
+      "end": 397.64,
+      "en": "It's all perfect.",
+      "zh": "一切正常。"
+    },
+    {
+      "start": 397.64,
+      "end": 406.959,
+      "en": "And you also can work with the chatbots here to ask him what are the different products I have, like shoes especially.",
+      "zh": "也可以詢問聊天機器人有哪些產品，例如鞋子，"
+    },
+    {
+      "start": 408.48,
+      "end": 415,
+      "en": "And if I'm gonna hit enter, you can see that it is gonna be getting all the information from my local machines AI model.",
+      "zh": "按 Enter，就會從本機 AI 模型取得資訊，"
+    },
+    {
+      "start": 415,
+      "end": 416.679,
+      "en": "So it is running the local model.",
+      "zh": "所以它是在執行本機模型。"
+    },
+    {
+      "start": 416.679,
+      "end": 420.359,
+      "en": "So you see that the backend is getting the information for you over here.",
+      "zh": "後端在這裡取得內容，"
+    },
+    {
+      "start": 420.359,
+      "end": 422.679,
+      "en": "That's what these are getting.",
+      "zh": "這就是回應來源。"
+    },
+    {
+      "start": 422.679,
+      "end": 426.119,
+      "en": "And I'm gonna say, can you recommend me a good shoe?",
+      "zh": "再問：「推薦一雙好鞋。」"
+    },
+    {
+      "start": 427.92,
+      "end": 431.799,
+      "en": "And if I'm gonna hit enter, you see that it's gonna telling me some shoes there.",
+      "zh": "它會提供幾個鞋款，"
+    },
+    {
+      "start": 431.799,
+      "end": 436,
+      "en": "I'm gonna say, can you compare both of these shoes for me?",
+      "zh": "再問：「幫我比較這兩雙。」"
+    },
+    {
+      "start": 436,
+      "end": 438.48,
+      "en": "See, these are all running my local machine by the way.",
+      "zh": "這些都在本機執行，"
+    },
+    {
+      "start": 438.48,
+      "end": 443.799,
+      "en": "And you see that it's gonna give me the comparison which is so cool, so faster.",
+      "zh": "可以看到很快就提供比較。"
+    },
+    {
+      "start": 443.799,
+      "end": 455.44,
+      "en": "So this is something that you can actually see how fast the local large language model is running for me and getting me the information pretty much like the cloud model is doing it. It's so faster.",
+      "zh": "本機大型語言模型也能很快回應，像雲端模型一樣。"
+    },
+    {
+      "start": 455.44,
+      "end": 464.519,
+      "en": "And if I wanted to ask it to do some more things like probably add me the comfort step daily walking shoes",
+      "zh": "還能要求更多操作，例如把 Comfort Step Daily Walking Shoes"
+    },
+    {
+      "start": 464.92,
+      "end": 468.679,
+      "en": "in the cart and hit enter.",
+      "zh": "加入購物車，再按 Enter，"
+    },
+    {
+      "start": 468.679,
+      "end": 473.279,
+      "en": "Now it's gonna be showing me what size that you want to add.",
+      "zh": "它會詢問尺寸，"
+    },
+    {
+      "start": 473.279,
+      "end": 476.399,
+      "en": "So if you're gonna go and choose those size and then add to cart.",
+      "zh": "選好尺寸後加入購物車，"
+    },
+    {
+      "start": 476.92,
+      "end": 479.399,
+      "en": "The shoe is now added in the cart. Perfect.",
+      "zh": "鞋子就加進去了。"
+    },
+    {
+      "start": 479.399,
+      "end": 480.839,
+      "en": "This is the same thing that I was showing you in the demo.",
+      "zh": "這和最初示範相同，"
+    },
+    {
+      "start": 480.839,
+      "end": 482.239,
+      "en": "So there is no change on that.",
+      "zh": "沒有差別。"
+    },
+    {
+      "start": 482.239,
+      "end": 483.959,
+      "en": "So I'm just gonna leave that as it is.",
+      "zh": "先維持這樣。"
+    },
+    {
+      "start": 483.959,
+      "end": 489.44,
+      "en": "So this is how you can start the application and run it within a local machine and see how things are working.",
+      "zh": "以上就是在本機啟動並操作應用程式的方法，"
+    },
+    {
+      "start": 489.44,
+      "end": 495.16,
+      "en": "And you're all doing everything with the local large language models here which is all pretty cool.",
+      "zh": "這裡全部使用本機大型語言模型，很不錯。"
+    }
+  ]
+}

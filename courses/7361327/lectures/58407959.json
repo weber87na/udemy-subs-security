@@ -1,0 +1,307 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407959",
+  "title": "Understand How the App Retrieves Product Data from RAG System",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "69dcba926b631100071fdbf532519e88ac34d310f6f7e34352e916849c08b845",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.359,
+      "en": "Before we start writing the code for the rag based red teaming itself, we are first going to see how the backend itself really works in our system.",
+      "zh": "開始撰寫 RAG 紅隊測試前，先看看系統後端如何運作。"
+    },
+    {
+      "start": 10.359,
+      "end": 12.34,
+      "en": "I'll tell you how it works.",
+      "zh": "來說明一下。"
+    },
+    {
+      "start": 12.34,
+      "end": 17.12,
+      "en": "So before that, I'm going to go and close all the tabs that we have been working on.",
+      "zh": "先關閉之前使用的分頁，"
+    },
+    {
+      "start": 17.12,
+      "end": 19.94,
+      "en": "And I'm just going to go to the backend here.",
+      "zh": "前往後端。"
+    },
+    {
+      "start": 19.94,
+      "end": 27.079,
+      "en": "So you can see that within this backend, we have got something called as a chroma DB, which is a SQLite there.",
+      "zh": "後端有 ChromaDB，這裡使用 SQLite，"
+    },
+    {
+      "start": 27.079,
+      "end": 32.279,
+      "en": "We also have got an ecommerce.db, which is a SQLite DB as well.",
+      "zh": "也有 ecommerce.db，同樣是 SQLite，"
+    },
+    {
+      "start": 32.279,
+      "end": 40.88,
+      "en": "But this is going to be storing all the data that we have within our within our application.",
+      "zh": "儲存應用程式中的資料。"
+    },
+    {
+      "start": 40.88,
+      "end": 51.04,
+      "en": "So this is going to be the semantic based data from the vector data store, which is actually being retrieved from the embedding database.",
+      "zh": "另一個則是向量儲存庫的語意資料，從嵌入資料庫擷取。"
+    },
+    {
+      "start": 51.04,
+      "end": 58.119,
+      "en": "So it's going to be stored all in there from the embedding database that we have our embedding large language model that we have got.",
+      "zh": "這些資料由我們的嵌入模型處理並儲存。"
+    },
+    {
+      "start": 58.119,
+      "end": 63.2,
+      "en": "So if you're going to go all the way to the config.yaml file, you can see that we are",
+      "zh": "開啟 config.yaml，"
+    },
+    {
+      "start": 63.2,
+      "end": 72.639,
+      "en": "using the nomic embed text v2 MOE as you remember, and this is the one which actually has got",
+      "zh": "可以看到使用 nomic-embed-text-v2-moe，"
+    },
+    {
+      "start": 72.639,
+      "end": 78.239,
+      "en": "all the embedding operations that we are going to be doing.",
+      "zh": "負責嵌入操作。"
+    },
+    {
+      "start": 78.239,
+      "end": 84.519,
+      "en": "So with this in place, you are going to see the data coming through the chroma DB there.",
+      "zh": "因此資料會存進 ChromaDB，"
+    },
+    {
+      "start": 84.519,
+      "end": 89.8,
+      "en": "And also this ecommerce.db is the one which has got all the data has been stored.",
+      "zh": "ecommerce.db 則儲存應用程式資料。"
+    },
+    {
+      "start": 89.8,
+      "end": 97.199,
+      "en": "So it's going to be referring from the ecommerce.db while it's going to be retrieving the data from here, because that is going to be referenced DB as well.",
+      "zh": "擷取時也會參考 ecommerce.db，因為它是參照資料庫。"
+    },
+    {
+      "start": 97.199,
+      "end": 101.08,
+      "en": "So we have got this backend, which is going to be doing everything for us.",
+      "zh": "後端替我們完成這些工作。"
+    },
+    {
+      "start": 101.08,
+      "end": 108.87899999999999,
+      "en": "So if you are not going to have a backend up and running, maybe if I'm going to be removing",
+      "zh": "如果後端尚未啟動，例如我將"
+    },
+    {
+      "start": 108.87899999999999,
+      "end": 114.16,
+      "en": "this particular ecommerce.db from here completely.",
+      "zh": "這裡的 ecommerce.db 完全移除，"
+    },
+    {
+      "start": 114.16,
+      "end": 122.08,
+      "en": "And if I'm going to just run this backend right now, you will notice that immediately there is going to be an ecommerce.db automatically created.",
+      "zh": "再執行後端，會立即重新建立 ecommerce.db。"
+    },
+    {
+      "start": 122.08,
+      "end": 126.16,
+      "en": "And why this is happening, if we just scroll up a bit and see what's really happening.",
+      "zh": "為什麼如此？向上捲動查看。"
+    },
+    {
+      "start": 126.16,
+      "end": 134.6,
+      "en": "So every time we can start this ecommerce application, which is the backend of the application, there is going to be a database initialization happen.",
+      "zh": "每次啟動這個電子商務應用程式後端，都會初始化資料庫，"
+    },
+    {
+      "start": 134.6,
+      "end": 140.96,
+      "en": "And there is going to be a seeding of the 48 products with full spec really happens there.",
+      "zh": "並填入 48 個具有完整規格的產品，"
+    },
+    {
+      "start": 140.96,
+      "end": 145.779,
+      "en": "And we also start building a vector stores with the 48 products.",
+      "zh": "再為這 48 個產品建立向量儲存庫，"
+    },
+    {
+      "start": 145.779,
+      "end": 148.47899999999998,
+      "en": "And then we start performing all these operations.",
+      "zh": "之後開始其他操作。"
+    },
+    {
+      "start": 148.47899999999998,
+      "end": 158.679,
+      "en": "And this is happening because we have got our vector database, which has been created during the RAG operation, which is over here.",
+      "zh": "原因是這裡的 RAG 操作會建立向量資料庫，"
+    },
+    {
+      "start": 158.679,
+      "end": 169.36,
+      "en": "And in here, we are also going to have a lot of different operations to do the embedding as well as to get the information out.",
+      "zh": "也包含各種嵌入與資訊擷取操作。"
+    },
+    {
+      "start": 169.36,
+      "end": 178.119,
+      "en": "So to see that there is this build vector store, which is building the chroma db vector store for the product catalog using the real embedding database.",
+      "zh": "這個 build vector store 會利用真正的嵌入模型，建立產品目錄的 ChromaDB 向量儲存庫。"
+    },
+    {
+      "start": 178.119,
+      "end": 182.679,
+      "en": "So when I say the real embedding, if I'm in the config, let's say if I'm not going to",
+      "zh": "所謂真正的嵌入模型，看看 config，假設我把"
+    },
+    {
+      "start": 182.679,
+      "end": 190.36,
+      "en": "remove this particular embedding model, I'm going to just say something which doesn't even exist.",
+      "zh": "模型名稱改成根本不存在的名稱，"
+    },
+    {
+      "start": 190.36,
+      "end": 191.559,
+      "en": "I'm going to save this one.",
+      "zh": "儲存，"
+    },
+    {
+      "start": 191.559,
+      "end": 196.679,
+      "en": "And I'm going to go and remove this chroma db completely over here.",
+      "zh": "再完全移除 ChromaDB，"
+    },
+    {
+      "start": 196.679,
+      "end": 202.399,
+      "en": "And I'm also going to do an ecommerce db completely removed.",
+      "zh": "也刪除 ecommerce.db。"
+    },
+    {
+      "start": 202.399,
+      "end": 213.679,
+      "en": "And let's say now if I'm going to run the backend over here, you are going to see that we're going to get an error here saying could not build a vector store and there is an invalid model. Right.",
+      "zh": "此時執行後端，就會出現無法建立向量儲存庫與模型無效的錯誤。"
+    },
+    {
+      "start": 213.91899999999998,
+      "end": 225.039,
+      "en": "And this is the thing that I was talking about this, this, the model that we have got the embedding model is the one which actually builds the vector data store to get the semantic",
+      "zh": "這就是剛才所說的，嵌入模型負責建立向量儲存庫，提供"
+    },
+    {
+      "start": 225.039,
+      "end": 227.91899999999998,
+      "en": "information for our application, right?",
+      "zh": "應用程式的語意資訊。"
+    },
+    {
+      "start": 227.91899999999998,
+      "end": 233.199,
+      "en": "What we're going to be doing right now is we are basically going to see how we could",
+      "zh": "現在要看看如何"
+    },
+    {
+      "start": 233.199,
+      "end": 240.8,
+      "en": "able to build to poison this data from in the chroma db as well as how we could able",
+      "zh": "汙染 ChromaDB 資料、"
+    },
+    {
+      "start": 240.8,
+      "end": 251.52,
+      "en": "to poison the context and how we could able to also change the behavior of the application",
+      "zh": "汙染上下文，以及改變應用程式行為，"
+    },
+    {
+      "start": 251.52,
+      "end": 261.76,
+      "en": "such a way that whatever that the customer is supplying is a truth data, not the one from the rack system and trying to override the rack system.",
+      "zh": "使系統把顧客提供的內容視為真實資料，而非 RAG 資料，藉此覆寫 RAG。"
+    },
+    {
+      "start": 261.76,
+      "end": 267.16,
+      "en": "That's what that's the whole idea that we are trying to do this particular section.",
+      "zh": "這就是本節的概念。"
+    },
+    {
+      "start": 267.16,
+      "end": 275.64,
+      "en": "So all these days, uh, we have been, uh, calling the, the, the chat, uh, the API slash chat.",
+      "zh": "到上一節，我們一直呼叫 /api/chat，"
+    },
+    {
+      "start": 275.64,
+      "end": 282.359,
+      "en": "If you remember until our last section, if you see here, we were calling the target of",
+      "zh": "你應該記得，受測應用程式的 target"
+    },
+    {
+      "start": 282.359,
+      "end": 293.519,
+      "en": "our application being this one, but from at least this section, we are going to be completely replacing that, uh, to a rag system.",
+      "zh": "原本是這個端點，但本節將完全改為 RAG 系統。"
+    },
+    {
+      "start": 293.519,
+      "end": 303.279,
+      "en": "So we are going to build a rack provider, uh, to make this happen, but there is a lot of things that needs to be built and I'm not going to be writing the code for you. Rather.",
+      "zh": "會建立 RAG 提供者，不過有些程式需要準備。我不會逐行撰寫，"
+    },
+    {
+      "start": 303.279,
+      "end": 304.279,
+      "en": "I'm going to paste that code over here.",
+      "zh": "而是直接貼上，"
+    },
+    {
+      "start": 304.279,
+      "end": 310.279,
+      "en": "Like how I have pasted the code for, um, the, the backend and front end of the application.",
+      "zh": "就像之前提供後端與前端程式一樣。"
+    },
+    {
+      "start": 310.279,
+      "end": 319.959,
+      "en": "Just think of that as like a, like a data, uh, like an access to the backend, but from a different place, that is what we're going to be building.",
+      "zh": "可以把它視為從另一個位置存取後端，"
+    },
+    {
+      "start": 319.959,
+      "end": 327.2,
+      "en": "And then we also will be, um, uh, using them, uh, for, uh, the test as a target.",
+      "zh": "再把它當作測試目標。"
+    },
+    {
+      "start": 327.2,
+      "end": 334.959,
+      "en": "I'll show you how we can able to do all of these in our next lecture, but this is the whole idea of what we are going to be testing in this particular section.",
+      "zh": "下一堂會示範如何完成，以上就是本節要測試的概念。"
+    }
+  ]
+}

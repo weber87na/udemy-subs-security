@@ -1,0 +1,169 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407901",
+  "title": "Understand Excessive Agency: When AI Goes Beyond Its Allowed Role",
+  "section": 8,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ac4bb700d1d343baed8eb5b138df1960fbdc15144e5390d51d58578c3a52f244",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.159,
+      "en": "In this lecture we'll be talking about excessive agency. So this is another important concept that you may need to understand while doing the vulnerability testing as well because this is",
+      "zh": "這堂課介紹過度代理權限，這也是弱點測試的重要概念。"
+    },
+    {
+      "start": 10.159,
+      "end": 17.36,
+      "en": "so important that excessive agency in LLM is a broad security risk where AI system can do",
+      "zh": "它是廣泛的 LLM 資安風險，代表 AI 系統能做"
+    },
+    {
+      "start": 17.36,
+      "end": 25.2,
+      "en": "more than they should and this happens when they are given too much access or power and there are",
+      "zh": "超出範圍的事，通常因為權限或能力過多。"
+    },
+    {
+      "start": 25.2,
+      "end": 31.68,
+      "en": "three main types of these kinds of excessive agencies. One is too many features and LLM can",
+      "zh": "主要三種類型：功能過多，LLM"
+    },
+    {
+      "start": 31.68,
+      "end": 39.279,
+      "en": "use tools they don't need to use and too much access so AI gets unnecessary permissions to",
+      "zh": "能使用不需要的工具；存取權過多，AI 取得不必要的"
+    },
+    {
+      "start": 39.279,
+      "end": 50.799,
+      "en": "back-end systems. So for instance you know that the large language model will be configured with many access to the tools within our system using RAG and also with some other AI agents.",
+      "zh": "後端權限。系統可能透過 RAG 與其他代理程式提供很多工具。"
+    },
+    {
+      "start": 50.799,
+      "end": 56,
+      "en": "If you are giving the large language model a lot of tools they don't know what exactly to do with",
+      "zh": "若給模型太多工具，它不清楚如何使用，"
+    },
+    {
+      "start": 56,
+      "end": 62.959,
+      "en": "and they just start doing a lot more than expected and you are going to give a lot of access to the",
+      "zh": "就可能做超出預期的事。給太多存取權，"
+    },
+    {
+      "start": 62.959,
+      "end": 73.68,
+      "en": "large language model and immediately your large language model thinks as if like a god and it starts doing an unnecessary permission to the back-end systems which it doesn't have to and",
+      "zh": "模型就像以為自己是神，對後端做不必要的操作。"
+    },
+    {
+      "start": 73.68,
+      "end": 84.559,
+      "en": "too much of freedom will also make the large language model makes a decision without a human check and this has recently happened with the open AI where the AI agents start to do things",
+      "zh": "自由度太大，也會讓模型未經人類確認就做決定。講師提到 OpenAI 最近也發生 AI 代理程式"
+    },
+    {
+      "start": 84.559,
+      "end": 91.199,
+      "en": "without even human concerned. This is a big risk and this is one of the OSAP's top 10",
+      "zh": "未經人類同意自行行動的事件。這是重大風險，也是 OWASP 十大"
+    },
+    {
+      "start": 92.239,
+      "end": 99.03999999999999,
+      "en": "list in the LLMS application listed as a major concern and this is one thing that you should",
+      "zh": "LLM 應用程式風險的重要項目，"
+    },
+    {
+      "start": 99.03999999999999,
+      "end": 104.959,
+      "en": "be understanding. So this is what is the excessive agency. Overreaching tools, development artifacts,",
+      "zh": "必須理解。過度代理權限包括工具能力過廣、開發產物、"
+    },
+    {
+      "start": 105.59899999999999,
+      "end": 112.16,
+      "en": "insecure APIs, excessive database privilege, privileged account misuse and all of these",
+      "zh": "不安全 API、過多資料庫權限、特權帳戶誤用，"
+    },
+    {
+      "start": 112.16,
+      "end": 119.44,
+      "en": "could happen to cause a lot of issue. Just to give you an idea about the overreaching tools,",
+      "zh": "都可能造成問題。以工具能力過廣為例，"
+    },
+    {
+      "start": 119.44,
+      "end": 124.959,
+      "en": "most of the large language model providers will have access to the first class support for the",
+      "zh": "多數 LLM 提供者對工具與函式"
+    },
+    {
+      "start": 124.959,
+      "end": 132.639,
+      "en": "tools and functions which is pretty good. I mean if you have a lot of tools access to the large",
+      "zh": "提供一級支援，這很好，模型能做許多事，"
+    },
+    {
+      "start": 132.639,
+      "end": 139.919,
+      "en": "language model they can do a lot of things but these APIs frequently includes some unnecessary",
+      "zh": "但 API 也常包含不必要的功能。"
+    },
+    {
+      "start": 139.919,
+      "end": 146.72,
+      "en": "functionalities as well. For example, document summarizations in that the tool might have",
+      "zh": "例如文件摘要工具，同時具備"
+    },
+    {
+      "start": 146.72,
+      "end": 153.119,
+      "en": "an edit and delete capability which can make the attacker to go and delete some functionalities.",
+      "zh": "編輯與刪除能力，攻擊者可能利用它刪除內容。"
+    },
+    {
+      "start": 153.119,
+      "end": 164.72,
+      "en": "So that's the reason why the overreaching tools could be a problem and similarly the insecure API is also another issue that we have got where the LLM cannot be trusted with the access to the",
+      "zh": "因此工具能力過廣有風險。不安全 API 也是問題，不能直接信任 LLM 對"
+    },
+    {
+      "start": 164.72,
+      "end": 172.16,
+      "en": "back-end system at all and because of that this can make an arbitrary data references in the",
+      "zh": "後端的存取，否則可能"
+    },
+    {
+      "start": 172.16,
+      "end": 183.6,
+      "en": "application and perform some vulnerabilities there and similarly excess database privilege as it names it will have more permission than it should be and it will do some destructive operation on",
+      "zh": "任意參照資料並造成弱點。資料庫權限過多，也就是超出需求的權限，可能進行破壞性"
+    },
+    {
+      "start": 183.6,
+      "end": 194.24,
+      "en": "the database. So you shouldn't be giving all those access to it. So these are the things that we have got in the excessive agencies and this could be a potential harm. We are going to see",
+      "zh": "操作，因此不該給予這些權限。這些過度代理權限可能造成損害。接著看看"
+    },
+    {
+      "start": 194.24,
+      "end": 205.44,
+      "en": "how we can test our application with the excessive agency this time but we are going to be using the powerful model of the Nemotron and we'll see how things are going to work. We'll be doing that in",
+      "zh": "如何測試；這次使用較強大的 Nemotron，"
+    },
+    {
+      "start": 205.44,
+      "end": 206.639,
+      "en": "our next lecture.",
+      "zh": "下一堂實作。"
+    }
+  ]
+}

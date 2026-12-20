@@ -1,0 +1,445 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406847",
+  "title": "Install Promptfoo and Get Ready to Run Tests",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b5d5a15aa726932ecd498922ac9867a00000d6565aafc179611b6cf7f4b57cc0",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10,
+      "en": "Cool. Now you should be very excited to see what exactly that we are going to be seeing because for all these sections we'll be just trying to set things up the stage ready for starting to",
+      "zh": "太好了，你應該很期待接下來的內容。前面幾節都在準備，讓我們開始"
+    },
+    {
+      "start": 10,
+      "end": 20.079,
+      "en": "work with the PromptFu for red teaming but in this section we are going to see a high level overview of PromptFu and how everything is going to be really panning out. So the first thing that",
+      "zh": "使用 Promptfoo 進行紅隊測試；這節會先概覽整體運作。首先，"
+    },
+    {
+      "start": 20.079,
+      "end": 31.6,
+      "en": "you have to do for working with the PromptFu or if you are going to understand about the PromptFu in a high level, PromptFu itself this tool for red teaming you don't really have to necessarily",
+      "zh": "要使用或大致了解 Promptfoo 這個紅隊工具，不一定需要"
+    },
+    {
+      "start": 31.6,
+      "end": 36.959,
+      "en": "write even a single line of code. I mean at least in this course we are not going to write even a",
+      "zh": "寫程式碼。至少在這門課，我們不會寫"
+    },
+    {
+      "start": 36.959,
+      "end": 44.24,
+      "en": "single line of code in either JavaScript or TypeScript or in the Python 0. We are not going",
+      "zh": "JavaScript、TypeScript 或 Python 程式，一行都不寫。"
+    },
+    {
+      "start": 44.24,
+      "end": 52.24,
+      "en": "to be doing. This entire PromptFu tool is like a spec driven. Essentially this whole PromptFu",
+      "zh": "整個 Promptfoo 是規格驅動的工具，基本上"
+    },
+    {
+      "start": 53.04,
+      "end": 60.24,
+      "en": "you can control with the configurations. So there is something called as PromptFu",
+      "zh": "都能透過設定控制。有一個 promptfooconfig.yaml"
+    },
+    {
+      "start": 60.24,
+      "end": 68.72,
+      "en": "config.yaml file where you can set the configurations and all the configurations",
+      "zh": "設定檔，所有設定值都放在裡面。"
+    },
+    {
+      "start": 68.72,
+      "end": 80.559,
+      "en": "value that you are going to be setting is going to help you do different kinds of security testing using the plugins, strategies and whatever that you are going to be defining. So everything is",
+      "zh": "這些設定搭配外掛程式、策略與其他內容，協助進行不同資安測試。一切"
+    },
+    {
+      "start": 80.559,
+      "end": 90,
+      "en": "going to be going with a specification. So you are going to be writing all the plain English text to perform all these operations instead of you writing even a single line of code. There is not",
+      "zh": "都依照規格運作，你用一般英文描述操作，不必寫程式。"
+    },
+    {
+      "start": 90,
+      "end": 100.87899999999999,
+      "en": "even a single line of code that you can be writing in this entire course which is pretty good. So if you are someone who is from the background of not a coding side of things this course is going to",
+      "zh": "整門課不用寫程式。如果你不是程式開發背景，"
+    },
+    {
+      "start": 100.87899999999999,
+      "end": 111.12,
+      "en": "be very very helpful and it's very easy for you to get started with. Well as that said let's see how we can even create this specification in an automated way. I mean you don't even have to do",
+      "zh": "會很容易上手。接著看看如何自動建立規格，甚至這部分"
+    },
+    {
+      "start": 111.12,
+      "end": 121.519,
+      "en": "that. You can also create those specifications because if you scroll down here see this is one of the specifications that we have got and if you just scroll down further there are so many other",
+      "zh": "也有工具協助。往下看，這是其中一份規格，還有許多"
+    },
+    {
+      "start": 121.519,
+      "end": 133.36,
+      "en": "different details that is given in here. So how can I even create these specifications from an automated fashion? When I say automated there is going to be an UI which is going to help you",
+      "zh": "其他資訊。如何自動建立它？透過一個 UI，協助你"
+    },
+    {
+      "start": 133.36,
+      "end": 144.16,
+      "en": "do all of these and that's what this particular tool is as you are seeing over here. So you see that the prompt foo is basically an npm based or node.js based application. So you can just",
+      "zh": "完成，也就是畫面上的工具。Promptfoo 是 npm／Node.js 應用程式，所以可以"
+    },
+    {
+      "start": 144.16,
+      "end": 152.24,
+      "en": "install it via npm or npx or brew if you are using a mac operating system like me. But I'm going to",
+      "zh": "透過 npm、npx 安裝；若和我一樣用 macOS，也可以用 brew。不過我會"
+    },
+    {
+      "start": 152.24,
+      "end": 163.6,
+      "en": "go with the npx because I wanted to make sure that this tool is something that you can use in both windows mac operating systems. So this is what you got to be doing. So before I run this command",
+      "zh": "使用 npx，確保 Windows 與 macOS 都能操作。執行命令之前，"
+    },
+    {
+      "start": 163.6,
+      "end": 170.32,
+      "en": "just plainly like that I'm going to do a bit of a setup before I get in there. So the way I'm going",
+      "zh": "先做一點準備。我會"
+    },
+    {
+      "start": 170.32,
+      "end": 179.91899999999998,
+      "en": "to be doing it is let's go to our project just this one and in here I'm going to be doing maybe",
+      "zh": "回到這個專案，"
+    },
+    {
+      "start": 179.91899999999998,
+      "end": 189.199,
+      "en": "creating a new terminal over here and I'm going to initialize the node.js based package.json file",
+      "zh": "開啟新終端機，初始化 Node.js 的 package.json。"
+    },
+    {
+      "start": 189.199,
+      "end": 200.8,
+      "en": "and the way I'm going to do it is I'm going to say npm install or sorry npm init init hyphen y something like that. So the moment I do it you see that it is going to create a",
+      "zh": "輸入 npm install——更正，是 npm init -y。執行後會建立"
+    },
+    {
+      "start": 200.8,
+      "end": 206.47899999999998,
+      "en": "package.json file something like this one right and you can just give it a name maybe you can say",
+      "zh": "這樣的 package.json，可以取個名稱，像是"
+    },
+    {
+      "start": 206.47899999999998,
+      "end": 215.52,
+      "en": "ea smart cart red teaming something like that right and you can give whatever version that you",
+      "zh": "EA SmartKart 紅隊測試，也能指定版本。"
+    },
+    {
+      "start": 215.52,
+      "end": 226.8,
+      "en": "want. So it's going to add a description here something like this whatever and there is some details here right just don't worry about these things it's just like automatically created so",
+      "zh": "加入描述。其餘資訊先不用擔心，都是自動建立的。"
+    },
+    {
+      "start": 226.8,
+      "end": 232.47899999999998,
+      "en": "this is what it is and then I'm going to install the prompt foo. So the way I'm going to do it is",
+      "zh": "接著安裝 Promptfoo，"
+    },
+    {
+      "start": 232.47899999999998,
+      "end": 239.279,
+      "en": "I'm going to say npm install hyphen hyphen save dev and prompt foo so this is the command that",
+      "zh": "輸入 npm install --save-dev promptfoo，這就是要"
+    },
+    {
+      "start": 239.279,
+      "end": 245.279,
+      "en": "you got to be executing something like this and the moment you execute this this is going to",
+      "zh": "執行的命令。執行後，會"
+    },
+    {
+      "start": 245.279,
+      "end": 254.559,
+      "en": "install the prompt foo for you in the in this package.json file it's going to add an entry here",
+      "zh": "安裝 Promptfoo，並在 package.json 加入項目，"
+    },
+    {
+      "start": 254.559,
+      "end": 263.279,
+      "en": "it's also going to be adding a node underscore module folder like how we did in the front end if you remember this node underscore modules folder in our last section the same thing goes",
+      "zh": "也會建立 node_modules 資料夾，就像上一節前端專案的做法。"
+    },
+    {
+      "start": 263.279,
+      "end": 273.839,
+      "en": "in here as well but just that it's going to add a lot of dependencies so for this particular prompt foo package you will notice that it's going to be adding so many different package",
+      "zh": "只是這次相依套件很多，Promptfoo 會加入許多其他套件。"
+    },
+    {
+      "start": 277.2,
+      "end": 287.839,
+      "en": "and you see that it's currently added and if I'm just going to scroll down a bit you can see how big gigantic the packages are it's really really big right these are the packages",
+      "zh": "現在已經加好，往下看就知道套件非常龐大，"
+    },
+    {
+      "start": 287.839,
+      "end": 291.519,
+      "en": "are added as a dependencies the moment you're going to run this particular",
+      "zh": "這些都是執行"
+    },
+    {
+      "start": 293.44,
+      "end": 304,
+      "en": "save dev prompt foo and you see that the dev dependency we have got the prompt foo as well so there's an entry added perfect I'm going to save this and I'm going to close this guy",
+      "zh": "--save-dev promptfoo 時加入的。devDependencies 也有 promptfoo，儲存後關閉。"
+    },
+    {
+      "start": 304,
+      "end": 315.839,
+      "en": "looking all good so this is the installation of the prompt foo that's it this is the super simple installation and now we can just do npx prompt foo hyphen hyphen version something like",
+      "zh": "安裝就完成了，很簡單。接著執行 npx promptfoo --version，"
+    },
+    {
+      "start": 315.839,
+      "end": 322.239,
+      "en": "that to see what version of the prompt we are using it is 0.123.1 which you can actually see",
+      "zh": "查看版本，這裡是 0.123.1，"
+    },
+    {
+      "start": 322.239,
+      "end": 331.44,
+      "en": "that from the package.json itself just this one as you can see cool so we have everything right now",
+      "zh": "package.json 裡也能看到。現在都準備好了。"
+    },
+    {
+      "start": 331.44,
+      "end": 336.72,
+      "en": "the next step is we're going to start off with a wizard that I was talking about so this one",
+      "zh": "下一步要啟動剛才說的精靈，"
+    },
+    {
+      "start": 336.72,
+      "end": 346.959,
+      "en": "right the npx prompt foo latest wizard so how do I actually run this setup that we have got",
+      "zh": "也就是文件中的 npx promptfoo 最新版設定精靈，如何啟動？"
+    },
+    {
+      "start": 346.959,
+      "end": 358.959,
+      "en": "over here because this is the place which is mentioned in the documentation that you need to be running in order for you to get into that into that setup operation so we'll see what exactly",
+      "zh": "文件提到要執行這個設定流程，看看"
+    },
+    {
+      "start": 358.959,
+      "end": 369.2,
+      "en": "is this thing doing so I'm just going to say npx prompt foo just say red team setup right see",
+      "zh": "它到底做什麼。我輸入 npx promptfoo redteam setup，"
+    },
+    {
+      "start": 369.839,
+      "end": 381.279,
+      "en": "npx prompt foo red team setup so I'm not really going to say npx prompt foo at latest red team setup because this is always going to get the latest version but I want to use the version",
+      "zh": "不使用 npx promptfoo@latest redteam setup，因為那會取得最新版；我想用的是"
+    },
+    {
+      "start": 381.279,
+      "end": 388.48,
+      "en": "that I have installed within my package.json file which is this 0.123.1 so that's the one",
+      "zh": "package.json 已安裝的 0.123.1。"
+    },
+    {
+      "start": 388.48,
+      "end": 394.55899999999997,
+      "en": "and I'm going to hit enter the moment I do it you will notice that it is going to be creating",
+      "zh": "按 Enter，就會建立，"
+    },
+    {
+      "start": 395.76,
+      "end": 403.2,
+      "en": "so opening a page for me the local host like that and it's going to add it's going to show me",
+      "zh": "或者說開啟 localhost 頁面，顯示"
+    },
+    {
+      "start": 403.76,
+      "end": 411.76,
+      "en": "some details over here like target type target configurations application details plugins",
+      "zh": "包括 Target Type、Target Configuration、Application Details、Plugins、"
+    },
+    {
+      "start": 412.399,
+      "end": 418.959,
+      "en": "uh strategies and reviews so it's gonna show me all of these uh informations over here",
+      "zh": "Strategies 與 Review 等資訊。"
+    },
+    {
+      "start": 419.76,
+      "end": 426,
+      "en": "and this is exactly what is important for you to understand right now I know that this is like",
+      "zh": "現在理解這一點很重要。我知道"
+    },
+    {
+      "start": 426,
+      "end": 437.279,
+      "en": "pretty brand new we're just seeing everything completely newly freshly for the very first time so don't worry about any of these now because we're gonna go into the details in our next",
+      "zh": "第一次看到可能很陌生，先別擔心，下一節會深入"
+    },
+    {
+      "start": 437.279,
+      "end": 446.16,
+      "en": "section of this course but this is like a super high level as I was just talking to you right so you see that the target type just think of this like this is your application under test",
+      "zh": "說明。目前先概覽：Target Type 就是受測應用程式，"
+    },
+    {
+      "start": 447.119,
+      "end": 455.2,
+      "en": "you wanted to target the application in here which can be an https endpoint or can be an",
+      "zh": "想連接的目標可以是 HTTP(S) 端點，或"
+    },
+    {
+      "start": 455.2,
+      "end": 466.48,
+      "en": "agent to agent protocol or it can be a python javascript openai anthropic whatever you can even test the models if you wanted to so this is this is exactly what is going to be the target",
+      "zh": "代理程式對代理程式通訊協定、Python、JavaScript、OpenAI、Anthropic，甚至模型。"
+    },
+    {
+      "start": 466.48,
+      "end": 473.279,
+      "en": "type for you right so you can define all of you can select all of this over here so right now",
+      "zh": "這就是目標類型，可以在這裡選擇。目前"
+    },
+    {
+      "start": 473.279,
+      "end": 479.839,
+      "en": "my application my application that I'm going to be choosing is going to be basically an https",
+      "zh": "我的受測應用程式會選 HTTP(S)"
+    },
+    {
+      "start": 479.839,
+      "end": 485.92,
+      "en": "endpoint and if you want to choose your ai agent framework then you can choose the agent framework",
+      "zh": "端點。如果要測試 AI 代理框架，也能從這裡"
+    },
+    {
+      "start": 485.92,
+      "end": 493.44,
+      "en": "as well from here like autogen or crew ai or lang chain lang graph lama index all of these so these",
+      "zh": "選 AutoGen、CrewAI、LangChain、LangGraph、LlamaIndex 等。"
+    },
+    {
+      "start": 493.44,
+      "end": 501.04,
+      "en": "are the different amazing like agent frameworks available and the good thing is our Udemy course",
+      "zh": "這些都是很棒的代理框架，而我的其他 Udemy 課程"
+    },
+    {
+      "start": 501.04,
+      "end": 508.88,
+      "en": "that I have got has got all of these these frameworks covered as well for instance one of",
+      "zh": "也有介紹，例如"
+    },
+    {
+      "start": 508.88,
+      "end": 514.559,
+      "en": "the course that I was talking about is the lang chain and lang graph you can see that it is covering",
+      "zh": "LangChain 與 LangGraph 那門課，"
+    },
+    {
+      "start": 514.559,
+      "end": 521.76,
+      "en": "all of these information for you and also building an agent and multi-agent system also covers how",
+      "zh": "涵蓋這些資訊；建立單一與多代理系統的課程，也介紹"
+    },
+    {
+      "start": 521.76,
+      "end": 528.719,
+      "en": "you can work with the autogens like this like this one from autogen studios like that and how",
+      "zh": "AutoGen 與 AutoGen Studio，"
+    },
+    {
+      "start": 528.719,
+      "end": 538.64,
+      "en": "you can build an mcp servers in the cloud and things of that nature so all of these is already covered so if you are from other courses you should be familiar with this agent frameworks already and",
+      "zh": "以及在雲端建立 MCP 伺服器等。如果上過那些課，應該已經熟悉代理框架，"
+    },
+    {
+      "start": 538.64,
+      "end": 545.919,
+      "en": "now you can also see how this can be tested as well especially for security and these are the",
+      "zh": "現在也能看看如何對它們進行資安測試。"
+    },
+    {
+      "start": 545.919,
+      "end": 557.2,
+      "en": "ai providers which are hosted on the cloud like openai anthropic google ai studio and blah blah blah and if it was going to be running the local large language model like me right now you can",
+      "zh": "這裡還有 OpenAI、Anthropic、Google AI Studio 等雲端提供者；如果和我一樣使用本機大型語言模型，"
+    },
+    {
+      "start": 557.2,
+      "end": 563.679,
+      "en": "also choose olama lama cpp or vllm something like that so there is also a way that you can choose",
+      "zh": "也能選 Ollama、llama.cpp 或 vLLM。"
+    },
+    {
+      "start": 563.679,
+      "end": 569.679,
+      "en": "this one right we're going to be using olama anyways so now let's start uh targeting the",
+      "zh": "也有這些選項，我們會用 Ollama。"
+    },
+    {
+      "start": 570.4,
+      "end": 577.039,
+      "en": "uh the local application and then we'll start going from there but before i go there i will",
+      "zh": "接著開始連接本機應用程式，但在繼續之前，"
+    },
+    {
+      "start": 577.039,
+      "end": 583.119,
+      "en": "let you to first you know install this until this point and get to this particular page",
+      "zh": "請先安裝到這裡，開啟這個頁面，"
+    },
+    {
+      "start": 583.679,
+      "end": 594.479,
+      "en": "so that you can follow along me in our next lecture to see how we are going to be moving further from this page onwards so you're already getting some idea right like how",
+      "zh": "下一堂就能一起從這裡繼續。你應該已經開始理解，"
+    },
+    {
+      "start": 594.479,
+      "end": 601.039,
+      "en": "this prompt foo configurations are going to be created from a ui which is like this one so once",
+      "zh": "如何用這個 UI 建立 Promptfoo 設定。"
+    },
+    {
+      "start": 601.039,
+      "end": 606.88,
+      "en": "you create all of this you are going to get an configuration file like what you are just",
+      "zh": "完成後，就會取得設定檔，"
+    },
+    {
+      "start": 606.88,
+      "end": 613.28,
+      "en": "seeing over here like all these complex configurations these things you can just",
+      "zh": "像這裡這些複雜設定，"
+    },
+    {
+      "start": 613.28,
+      "end": 624.08,
+      "en": "create from this ui itself which is this one we're doing that in our next lectures but first get to this point before we all going to be going together",
+      "zh": "其實都能從 UI 建立。下一堂會繼續，請先準備到這一步。"
+    }
+  ]
+}

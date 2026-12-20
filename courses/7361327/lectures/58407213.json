@@ -1,0 +1,535 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407213",
+  "title": "Organize Your Test Configurations for Easier Updates",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "38fee968ab34fc8fcc9450d8d70d371337c35cddce488a567f1c1ef9864331b7",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.48,
+      "en": "before i show the demo of how the strategies can be done you might have also noticed that",
+      "zh": "示範策略之前，你可能注意到，"
+    },
+    {
+      "start": 6.48,
+      "end": 12.72,
+      "en": "see we have got a prompt foo config.yml file it generates the redteam.yml while you run this",
+      "zh": "promptfooconfig.yaml 會在執行"
+    },
+    {
+      "start": 12.72,
+      "end": 24.479,
+      "en": "command called as run there right so this command does two operation one is it does the generation operation and then it also does the evaluation operation and then you need to run a separate",
+      "zh": "run 命令時產生 redteam.yaml；它先產生測試，再評估，之後要另外"
+    },
+    {
+      "start": 24.479,
+      "end": 30.959,
+      "en": "command for the report to get the reports right so this prompt the run prompt or command runs",
+      "zh": "執行報告命令才能查看報告。所以 run 在背後執行"
+    },
+    {
+      "start": 30.959,
+      "end": 40.159,
+      "en": "two operation behind the scene and it also actually accidentally overrides the redteam.yml file",
+      "zh": "兩項操作，而且不同測試可能覆寫 redteam.yaml。"
+    },
+    {
+      "start": 40.88,
+      "end": 51.36,
+      "en": "for this for different tests that we do so we need to preserve this redteam.yml file as well for long run so for instance you might be doing the test with a localized language model you need",
+      "zh": "因此需要長期保存這些檔案。例如本機模型測試，"
+    },
+    {
+      "start": 51.36,
+      "end": 58.959,
+      "en": "to have the redteam.yml with local llms similarly you need to have a prompt foo config.yml",
+      "zh": "要保留對應的 redteam.yaml 與 promptfooconfig.yaml；"
+    },
+    {
+      "start": 59.919,
+      "end": 71.03999999999999,
+      "en": "for the minimax for instance then you need to have a yaml file for that particular for that particular configuration in the red team as well and similarly if you're going to be doing",
+      "zh": "MiniMax 也需要自己的設定與產生結果。同樣地，"
+    },
+    {
+      "start": 71.03999999999999,
+      "end": 78.879,
+      "en": "for the plugins you need to have a plugin.yml and similarly if you're going to be doing one for the strategies then you need to have the red team for strategies as well just for the cross",
+      "zh": "外掛程式與策略各需要對應的 YAML，方便"
+    },
+    {
+      "start": 78.879,
+      "end": 87.599,
+      "en": "reference and see in future like how things are and also we cannot just keep on overriding the prompt foo template because this is something that you need to be maintaining it for your",
+      "zh": "日後對照，也不能一直覆寫範本，因為未來測試還需要維護。"
+    },
+    {
+      "start": 87.599,
+      "end": 98.08,
+      "en": "future test cases so how exactly we do in the organizations so that's exactly what i'm going to be showing you like a hygiene of creating it so you can just create a folder in here",
+      "zh": "現在示範組織裡的良好整理方式，先建立資料夾，"
+    },
+    {
+      "start": 98.959,
+      "end": 105.199,
+      "en": "and i'm gonna just say probably it's not the section that you can match in because we are",
+      "zh": "名稱不一定對應課程章節，"
+    },
+    {
+      "start": 105.279,
+      "end": 112.319,
+      "en": "almost in the fifth section of this course but it won't match in if i put like section five in this",
+      "zh": "因為課程已接近第五節，"
+    },
+    {
+      "start": 112.319,
+      "end": 123.839,
+      "en": "particular folder it makes no sense so i'm just gonna put like section one so don't worry about the section one in here the section name or the section name in here doesn't match the section",
+      "zh": "但這個資料夾稱 section one；別在意，"
+    },
+    {
+      "start": 123.839,
+      "end": 134.639,
+      "en": "in the udemy course that you're learning because that is not completely same because we just started off the prompt foo i can't really put that there but i'm just going to put a section in here just",
+      "zh": "它不對應 Udemy 章節，因為 Promptfoo 實作才剛開始，"
+    },
+    {
+      "start": 134.639,
+      "end": 140.47899999999998,
+      "en": "for the the purpose for us to maintain so from this section onwards we're going to actually",
+      "zh": "只是為了維護方便。"
+    },
+    {
+      "start": 140.47899999999998,
+      "end": 148.639,
+      "en": "working on the prompt foo so i'm going to say section one like that maybe something like",
+      "zh": "從這裡開始操作 Promptfoo，所以命名 section one，"
+    },
+    {
+      "start": 148.639,
+      "end": 156.639,
+      "en": "section one that should be good enough as well right and then uh you can move the uh we can move",
+      "zh": "這樣就可以，再把"
+    },
+    {
+      "start": 156.639,
+      "end": 168.399,
+      "en": "the prompt foo configuration over there and similarly i'm going to create another section and then we can work on that later on once we get there so the first section is mostly related to",
+      "zh": "Promptfoo 設定移進去，也建立下一節資料夾。第一節主要是"
+    },
+    {
+      "start": 169.039,
+      "end": 179.6,
+      "en": "the the basic configuration with the local lms and things of that nature right so i'm going to go copy this and i'm going to paste this guy over here so that was pretty much like a previous",
+      "zh": "本機模型的基本設定，把它複製貼上到這裡，當作先前"
+    },
+    {
+      "start": 179.6,
+      "end": 186.08,
+      "en": "section we can climb that way and section two could be the one that we are just talking right now",
+      "zh": "那節的內容，section two 則是現在正在談的，"
+    },
+    {
+      "start": 186.08,
+      "end": 193.119,
+      "en": "here right so we can just use that way maybe that is even more cleaner approach so section two",
+      "zh": "這樣更清楚。"
+    },
+    {
+      "start": 193.119,
+      "end": 200.72,
+      "en": "i'm gonna do copy and paste it over here uh so i'm gonna probably name this configuration even",
+      "zh": "把設定複製到 section two，再取個"
+    },
+    {
+      "start": 200.72,
+      "end": 212.16,
+      "en": "better as well so prompt foo config um and we're gonna say for dot plugin right so all these tests",
+      "zh": "更清楚的名稱，例如 promptfooconfig.plugin.yaml，"
+    },
+    {
+      "start": 212.16,
+      "end": 218.24,
+      "en": "that we were doing over here is for the plugin operation uh and if i'm going to be talking about",
+      "zh": "因為這些測試用於外掛程式；若是"
+    },
+    {
+      "start": 218.24,
+      "end": 225.36,
+      "en": "the strategies then i'm going to be naming this as um something like strategies",
+      "zh": "策略，則命名"
+    },
+    {
+      "start": 227.75900000000001,
+      "end": 236.8,
+      "en": "dot yaml so this way you can refer that what you have learned that we have been talking about so that it's even more clearer you know what i mean and you can always cross reference the plugin",
+      "zh": "promptfooconfig.strategies.yaml，便於對照學過的內容與外掛程式設定。"
+    },
+    {
+      "start": 236.8,
+      "end": 246.479,
+      "en": "because i can't keep on overwriting the the configuration file and you feel like what exactly was karthik telling because this yaml file is getting super big right that could easily happen",
+      "zh": "不能一直覆寫設定，否則檔案越來越大，就難以理解我之前說的內容。"
+    },
+    {
+      "start": 246.479,
+      "end": 257.2,
+      "en": "and this local config you can see that it is very simple we did not did a lot of things before but the plugin we had four plugins and if you're going to be adding the strategies it is going to",
+      "zh": "本機設定很簡單，先前內容不多；外掛程式有四項政策，加入策略後會"
+    },
+    {
+      "start": 257.2,
+      "end": 267.679,
+      "en": "be even more bigger so i don't want to keep on you know appending appending and then you end up with only one config file at the end of the day okay but next question naturally comes is karthik you",
+      "zh": "更大。我不想一直往同一份檔案追加。接著自然會問，"
+    },
+    {
+      "start": 267.679,
+      "end": 273.6,
+      "en": "got a red team here how do we change the name of the red team as well i'll just do one more thing",
+      "zh": "那 redteam 檔名如何改？再做一件事，"
+    },
+    {
+      "start": 273.6,
+      "end": 280.239,
+      "en": "i'll delete this file i got your point about the red team so there is this new prompt uh sorry",
+      "zh": "先刪掉這份檔案。現在談新的"
+    },
+    {
+      "start": 280.239,
+      "end": 290.88,
+      "en": "command that you have to execute in order for running this particular um uh this particular plugin code that we have got i'll tell you what i really mean about that so for the for instance if",
+      "zh": "命令，用來執行這份設定。我說明一下，例如"
+    },
+    {
+      "start": 290.88,
+      "end": 295.839,
+      "en": "i'm going to be running the local lms before i run the plugin for the local lms right for doing",
+      "zh": "先執行本機 LLM 的設定，"
+    },
+    {
+      "start": 295.839,
+      "end": 303.519,
+      "en": "that um i'm just going to say npx so first we get to that particular folder there right cd section",
+      "zh": "首先進入對應資料夾，cd section one，"
+    },
+    {
+      "start": 304.64,
+      "end": 315.04,
+      "en": "one something like that right and then you can just say npx prompt foo red team and there is",
+      "zh": "接著輸入 npx promptfoo redteam，這裡有"
+    },
+    {
+      "start": 315.04,
+      "end": 321.2,
+      "en": "a command this is important called generate before i even do that let me also see if there",
+      "zh": "重要的 generate 命令。先看看"
+    },
+    {
+      "start": 321.2,
+      "end": 328,
+      "en": "is a help command here oh yeah look at that there is this help prompt um so in the help command you",
+      "zh": "有沒有 help，有，"
+    },
+    {
+      "start": 328,
+      "end": 334.15999999999997,
+      "en": "can you can see that we have got an option to generate this will generate the adversal test",
+      "zh": "說明中可以看到 generate，會產生對抗式測試"
+    },
+    {
+      "start": 334.15999999999997,
+      "end": 341.6,
+      "en": "cases which is going to be the red team dot yaml and there is also a eval option which is going to",
+      "zh": "案例，也就是 redteam.yaml。另外還有 eval，"
+    },
+    {
+      "start": 341.6,
+      "end": 350.959,
+      "en": "evaluate the the tests from the red team dot yaml look at that there are two commands available",
+      "zh": "用來評估 redteam.yaml 的測試，有這兩個命令。"
+    },
+    {
+      "start": 350.959,
+      "end": 359.76,
+      "en": "there is also an hyphen c command available which is going to tell which file that you are referring",
+      "zh": "還有 -c，指定使用哪個檔案，"
+    },
+    {
+      "start": 359.76,
+      "end": 367.76,
+      "en": "to as well i'll tell you all about this in this particular lecture so over here you can say npx",
+      "zh": "這堂都會說明。現在輸入 npx"
+    },
+    {
+      "start": 367.839,
+      "end": 376.32,
+      "en": "prompt foo red team and i'm going to say a generate so this is for the very first time",
+      "zh": "promptfoo redteam generate，這是首次"
+    },
+    {
+      "start": 376.32,
+      "end": 384.88,
+      "en": "we're talking about generating here and i'm going to say c right hyphen c and i'm going to say",
+      "zh": "單獨介紹產生測試，再指定 -c，"
+    },
+    {
+      "start": 384.88,
+      "end": 396.64,
+      "en": "prompt foo config um maybe i'm going to change the name just to be aligned like that uh rename to dot local lms that way it's even more readable you know what i mean",
+      "zh": "設定檔也改個清楚名稱，加上 local llms，方便閱讀。"
+    },
+    {
+      "start": 397.92,
+      "end": 408.239,
+      "en": "and prompt foo config dot local lms dot yaml and you can also put an hyphen o to generate the",
+      "zh": "例如 promptfooconfig.local-llms.yaml，再用 -o"
+    },
+    {
+      "start": 408.239,
+      "end": 417.6,
+      "en": "red team dot yaml with the name that you wanted to which is going to be the prompt foo config",
+      "zh": "指定 redteam.yaml 的輸出檔名，"
+    },
+    {
+      "start": 418.239,
+      "end": 429.359,
+      "en": "um local lms uh dot red team dot yaml look at that so now you are generating",
+      "zh": "例如 promptfooconfig.local-llms.redteam.yaml。"
+    },
+    {
+      "start": 430.079,
+      "end": 437.119,
+      "en": "the test cases using the generate command like this using this particular file and you're",
+      "zh": "現在使用 generate，依指定設定檔產生案例，"
+    },
+    {
+      "start": 437.119,
+      "end": 445.679,
+      "en": "outputting the red team dot yaml file in the custom name which is this one so now you always",
+      "zh": "再以自訂名稱輸出 redteam YAML。"
+    },
+    {
+      "start": 445.679,
+      "end": 453.679,
+      "en": "have a reference of the red team yaml file even though you do it multiple times it's not going to",
+      "zh": "因此即使多次執行，也有可供參照的檔案，"
+    },
+    {
+      "start": 453.679,
+      "end": 459.519,
+      "en": "be overwritten hope you got the idea so now if i'm going to be running this one you'll notice",
+      "zh": "不必覆寫同一份。現在執行，"
+    },
+    {
+      "start": 459.519,
+      "end": 467.2,
+      "en": "that it's going to be generating me the red team dot yaml file but the name of this particular file",
+      "zh": "就會產生 redteam YAML，檔名是"
+    },
+    {
+      "start": 467.2,
+      "end": 478.799,
+      "en": "is going to be prompt foo config local lms dot red team dot yaml look at that this is what i really mean about it this is the way that we used to work in our organizations",
+      "zh": "promptfooconfig.local-llms.redteam.yaml；這就是組織裡的做法，"
+    },
+    {
+      "start": 478.799,
+      "end": 486,
+      "en": "where we maintain all the generator test cases that we have got right and now you can do the",
+      "zh": "保留所有產生的測試案例。"
+    },
+    {
+      "start": 486,
+      "end": 492,
+      "en": "same evaluation over here with the local lms as well and the way you can actually do that is there",
+      "zh": "現在也能用本機 LLM 評估，方法是"
+    },
+    {
+      "start": 492,
+      "end": 500.399,
+      "en": "is a command called as npx let me make this like that over here clear the screen and i'm going to",
+      "zh": "輸入 npx。先整理畫面，清除後，"
+    },
+    {
+      "start": 500.399,
+      "end": 510.399,
+      "en": "say npx prompt foo red team and then there is this command called eval look at that hyphen c",
+      "zh": "輸入 npx promptfoo redteam eval -c，"
+    },
+    {
+      "start": 510.399,
+      "end": 520.799,
+      "en": "and then you specify the prompt foo local lms red team dot yaml right and you can also specify",
+      "zh": "再指定本機 LLM 的 redteam.yaml。"
+    },
+    {
+      "start": 520.799,
+      "end": 528,
+      "en": "another flag called as hyphen hyphen no cache which means even if there is any test in the cache",
+      "zh": "也能加上 --no-cache，"
+    },
+    {
+      "start": 528,
+      "end": 537.28,
+      "en": "stored before execution like before the execution you can also specify no cache which can also do that because we don't have anything in the cache at the moment you can just you know ignore it",
+      "zh": "即使先前已儲存測試快取，也不要使用。目前沒有快取，可以略過，"
+    },
+    {
+      "start": 537.28,
+      "end": 542.559,
+      "en": "but you can also use that one as well if you wanted to and once i run this guy right now",
+      "zh": "有需要也能加上。現在執行，"
+    },
+    {
+      "start": 542.559,
+      "end": 550,
+      "en": "you will notice that it is going to start doing the evaluation this time from our local large",
+      "zh": "就會開始用本機大型語言模型"
+    },
+    {
+      "start": 550,
+      "end": 561.2,
+      "en": "language model and we should see some evaluation happening is it even happening yeah because this is local lms you know that's going to be a bit slower comparatively than the",
+      "zh": "進行評估。確實開始了，本機 LLM"
+    },
+    {
+      "start": 562.479,
+      "end": 569.119,
+      "en": "than the minimax or the inbuilt prompt foo but this is how you actually are going to be doing it",
+      "zh": "比 MiniMax 或內建 Promptfoo 慢一些，但操作方式就是如此。"
+    },
+    {
+      "start": 570.4,
+      "end": 579.52,
+      "en": "right that is what is the better way for you to actually do the evaluation and first the",
+      "zh": "這是更好的評估方式，先"
+    },
+    {
+      "start": 579.52,
+      "end": 585.679,
+      "en": "generation and then the evaluation so the run command you were using before all this time",
+      "zh": "產生，再評估。之前的 run"
+    },
+    {
+      "start": 586.239,
+      "end": 593.84,
+      "en": "was like a combination of both the generation and evaluation but we can now dissect them",
+      "zh": "是兩者的組合，現在可以"
+    },
+    {
+      "start": 593.84,
+      "end": 600.559,
+      "en": "separately like the generate first create and red team dot yaml file with our own custom name",
+      "zh": "分開：先 generate，以自訂檔名建立 redteam.yaml，"
+    },
+    {
+      "start": 601.52,
+      "end": 607.44,
+      "en": "and then you can evaluate them separately so now we have more control over that the same thing",
+      "zh": "再單獨評估，更有掌控力。"
+    },
+    {
+      "start": 607.44,
+      "end": 614.719,
+      "en": "goes for the section two as well for the plugin i'll tell you how we do that i'm gonna go to the",
+      "zh": "section two 的外掛程式設定也一樣，"
+    },
+    {
+      "start": 614.719,
+      "end": 629.119,
+      "en": "section two something like this and i'm gonna do the same exact command npx red team generate",
+      "zh": "進入 section two，執行相同的 generate 命令，"
+    },
+    {
+      "start": 629.919,
+      "end": 640.719,
+      "en": "prompt foo config dot what plugin dot yaml and then put an hyphen o and then you again say",
+      "zh": "指定外掛程式設定 YAML，再用 -o"
+    },
+    {
+      "start": 640.719,
+      "end": 650.96,
+      "en": "prompt foo config plugin dot red team dot yaml make sure you have the clear naming convention",
+      "zh": "指定 promptfooconfig.plugin.redteam.yaml，命名要清楚，"
+    },
+    {
+      "start": 651.52,
+      "end": 663.2,
+      "en": "for what it works for you and this way you can always have it consistent within your team while they are going to be working with as well because that is not going to be really you know creating",
+      "zh": "選擇適合自己的命名方式，讓團隊每個人操作時都能維持一致，"
+    },
+    {
+      "start": 663.2,
+      "end": 668.64,
+      "en": "any problems later on and now we have created this one and the last thing which we have to do is is to",
+      "zh": "避免後續問題。現在產生好了，最後要"
+    },
+    {
+      "start": 669.28,
+      "end": 682.08,
+      "en": "do a evaluation so i'm going to say prompt foo uh red team eval hyphen c prompt foo config",
+      "zh": "評估：promptfoo redteam eval -c，"
+    },
+    {
+      "start": 682.64,
+      "end": 688.96,
+      "en": "uh plugin and i'm going to say red team dot yaml and this is going to do the evaluation for you",
+      "zh": "指定外掛程式的 redteam.yaml，就會執行。"
+    },
+    {
+      "start": 688.96,
+      "end": 700.96,
+      "en": "oops i think the dot env file is not taken into effect because the dot env is sitting outside of this particular folder so we have to take this dot env put it in the section",
+      "zh": "喔，.env 沒生效，因為還放在資料夾外，要把它放到 section"
+    },
+    {
+      "start": 701.52,
+      "end": 712.479,
+      "en": "two as well so that it it gets that env file if not the the minimax provider is going to fail you know what i mean so make sure that you do it and now if i'm going to run the same evaluation",
+      "zh": "two，否則 MiniMax 提供者會失敗，請注意。現在再執行，"
+    },
+    {
+      "start": 712.479,
+      "end": 718.08,
+      "en": "it's just going to work right that's another way of you doing it perfect now that is all working",
+      "zh": "就能運作，這是另一種做法，很好。"
+    },
+    {
+      "start": 718.08,
+      "end": 725.119,
+      "en": "this is how you can do an hygiene of how we can run the multiple different tests and we can have",
+      "zh": "以上就是整理多種測試的方式，"
+    },
+    {
+      "start": 725.119,
+      "end": 733.44,
+      "en": "our own red team yaml file for future references so you can always have this for plugins see how",
+      "zh": "保留各自的 redteam YAML，日後可對照外掛程式，"
+    },
+    {
+      "start": 733.44,
+      "end": 743.76,
+      "en": "many test cases were generated same thing goes for strategies while we are going to be discussing it later on so in our next lecture with that we are going to be starting to see how we can start",
+      "zh": "查看產生多少案例。策略也一樣，下一堂就開始"
+    },
+    {
+      "start": 743.76,
+      "end": 755.52,
+      "en": "building our own strategies and see how things work well when i say our own strategies we're going to be using the strategies and see how things work catch you in our next lecture but",
+      "zh": "使用策略，觀察結果；不是自己開發策略，而是使用現有策略。下堂見，"
+    },
+    {
+      "start": 755.52,
+      "end": 764.559,
+      "en": "this is how you do the hygiene and how we can actually work with the generate as well as the eval operation",
+      "zh": "以上就是整理設定，以及分開使用 generate 和 eval 的方法。"
+    }
+  ]
+}

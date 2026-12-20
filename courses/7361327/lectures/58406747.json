@@ -1,0 +1,463 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406747",
+  "title": "Connect the App Backend to Ollama FREE Cloud to reduce Local Machine Speed",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d4290ffdb5f51318ebbd95287697cd4b06e0aee16cd52d5fb164f5f5d21184fe",
+  "cues": [
+    {
+      "start": 0,
+      "end": 4.96,
+      "en": "In this lecture, I'm also going to show you another way of how you can run this particular",
+      "zh": "這堂也介紹另一種方式，讓這個"
+    },
+    {
+      "start": 4.96,
+      "end": 12.96,
+      "en": "application that we have got with different models and how these models could not hamper",
+      "zh": "應用程式使用不同模型，避免之後"
+    },
+    {
+      "start": 12.96,
+      "end": 19.92,
+      "en": "your machine while you are going to be doing the evaluation later in this particular course using",
+      "zh": "用 Promptfoo 評估時，讓電腦負載"
+    },
+    {
+      "start": 19.92,
+      "end": 26.799,
+      "en": "promptfoo. So you can see that we have got the chat model of the gamma for e2b mlx model which",
+      "zh": "過大。目前聊天模型是本機 Gemma 4 E2B MLX，"
+    },
+    {
+      "start": 26.799,
+      "end": 33.36,
+      "en": "is running in my local machine. As I told you, I have got the apple m6 mini machine with 32 gig of",
+      "zh": "在我的 Apple M6 mini 執行，配備 32 GB"
+    },
+    {
+      "start": 33.36,
+      "end": 40.24,
+      "en": "ram and this is a fast machine as of today for this configuration at least. But not everybody",
+      "zh": "RAM，以這個設定而言速度不錯，但不是所有學員"
+    },
+    {
+      "start": 40.24,
+      "end": 47.04,
+      "en": "will have the same exact machine who are watching this particular course. So it will be a question",
+      "zh": "都有同樣電腦，所以可能會問，"
+    },
+    {
+      "start": 47.04,
+      "end": 54.4,
+      "en": "asking hey karthik you know what we have got this machine where we can't even run the model",
+      "zh": "「我的電腦連你示範的模型都跑不動，"
+    },
+    {
+      "start": 55.119,
+      "end": 66.239,
+      "en": "that you're talking about so how can we even continue this particular course. This is the same exact kind of question I had in my different courses where I have talked about the AI models",
+      "zh": "該如何繼續？」在其他介紹本機 AI 模型的課程，"
+    },
+    {
+      "start": 66.239,
+      "end": 78,
+      "en": "and how we can run that within our local machine. So this could be another problem for this course as well and not to address this I'm going to quickly show you a way that how you can overcome",
+      "zh": "也遇過這種問題，本課同樣可能發生。因此快速示範"
+    },
+    {
+      "start": 78,
+      "end": 88.319,
+      "en": "this problem and even use the powerful model which we are going to be doing in our upcoming section of this course anyways. But I'm giving you a heads up even before so that you can start using",
+      "zh": "如何解決，甚至改用更強的模型。後面本來就會介紹，現在先提醒，"
+    },
+    {
+      "start": 88.319,
+      "end": 95.199,
+      "en": "those cloud models which are free to use with olama and there is no setting change needed for",
+      "zh": "可以用 Ollama 免費雲端模型，幾乎不必變更其他設定。"
+    },
+    {
+      "start": 95.199,
+      "end": 106.16,
+      "en": "that. So you are still going to be using the same exact olama in here but just that the model that you are using is not the local model but the cloud model. So I'll tell you what I really mean about",
+      "zh": "仍透過同一個 Ollama，只是模型從本機換成雲端。"
+    },
+    {
+      "start": 106.16,
+      "end": 117.59899999999999,
+      "en": "that. So if you go to the olama page here you can see that there are some cloud models as well. If you're going to go and select the cloud models here you see that the cloud tags come in. So these",
+      "zh": "到 Ollama 網站，選 Cloud，就會看到雲端標籤，"
+    },
+    {
+      "start": 117.59899999999999,
+      "end": 127.12,
+      "en": "are the cloud models that you can use. Not every single model that you can use for the free subscription but you can use for the paid subscription. So if you're going to go to the",
+      "zh": "但不是所有模型都能用免費方案，部分需要付費。"
+    },
+    {
+      "start": 127.12,
+      "end": 134.96,
+      "en": "pricing of the olama you can see that it tells you that you can run the model locally. Starter",
+      "zh": "進入價格頁，這裡寫可在本機執行模型，"
+    },
+    {
+      "start": 134.96,
+      "end": 146,
+      "en": "usage credit included and this is the important part that we should be focusing on and it includes some access to starter models as well. I'll tell you what I mean about these two and then you can",
+      "zh": "也包含入門使用點數，以及部分入門模型的存取能力，這些是重點，"
+    },
+    {
+      "start": 146,
+      "end": 157.36,
+      "en": "also add credit to unlock all the models. See it says unlock all the models which means you can use all the models which are listed under the cloud that you are seeing over here. So if you go to",
+      "zh": "另外能加購點數解鎖所有雲端模型，"
+    },
+    {
+      "start": 157.36,
+      "end": 166.24,
+      "en": "the olama once you signed in over here and if you go to your my models there won't be any models",
+      "zh": "登入後到 My Models，目前不會有模型，"
+    },
+    {
+      "start": 166.639,
+      "end": 173.839,
+      "en": "you have not uploaded any but if you go to the settings here you should see there are the usage",
+      "zh": "因為沒上傳；到 Settings，會看到 Usage，"
+    },
+    {
+      "start": 173.839,
+      "end": 179.75900000000001,
+      "en": "tab where it shows you the different models that you can use for free of cost as of today during",
+      "zh": "這裡列出錄製當時能免費使用的"
+    },
+    {
+      "start": 179.75900000000001,
+      "end": 187.52,
+      "en": "the time of recording. So these are the free usage credit for the cloud models. So earlier while the",
+      "zh": "雲端模型與免費額度。Ollama 剛推出"
+    },
+    {
+      "start": 187.52,
+      "end": 193.919,
+      "en": "olama was released especially for the cloud feature they had access to all the models but",
+      "zh": "雲端功能時，原本可使用所有模型，"
+    },
+    {
+      "start": 193.919,
+      "end": 200.8,
+      "en": "now they have restricted because of you know the world is going crazy with the RAM usage, RAM cost",
+      "zh": "後來因為記憶體用量與成本上升，"
+    },
+    {
+      "start": 200.8,
+      "end": 207.199,
+      "en": "increase as well as the the surge in the AI usage that's the reason why now they have restricted to",
+      "zh": "AI 使用需求也增加，"
+    },
+    {
+      "start": 207.199,
+      "end": 218.72,
+      "en": "only few models and because people will always find a workaround to use the free models as much as possible so they have restricted it to a specific model now and you can see that these",
+      "zh": "加上人們會設法大量使用免費模型，所以現在限縮為特定模型，"
+    },
+    {
+      "start": 218.72,
+      "end": 225.839,
+      "en": "models are already pretty cool models as well. So you can use the GPT OSS 120 billion parameter",
+      "zh": "不過仍然很好，例如 GPT-OSS 120B，"
+    },
+    {
+      "start": 225.839,
+      "end": 234.16,
+      "en": "model and you can see that it has got 120 billion parameters as opposed to the Gemma for E2B model.",
+      "zh": "有 1,200 億參數，相較 Gemma 4 E2B，"
+    },
+    {
+      "start": 234.16,
+      "end": 243.36,
+      "en": "So if you're gonna see what exactly is the Gemma for models parameters are over here and you can",
+      "zh": "可以看看 Gemma 4 的參數，"
+    },
+    {
+      "start": 243.36,
+      "end": 252.639,
+      "en": "see here the Gemma for E2B is this one right it has way less parameters as opposed to",
+      "zh": "E2B 就是這個，"
+    },
+    {
+      "start": 252.639,
+      "end": 257.359,
+      "en": "what you are seeing over here so it only has got like 2 billion parameters effective 2 billion",
+      "zh": "有效參數約 20 億，"
+    },
+    {
+      "start": 257.359,
+      "end": 265.279,
+      "en": "parameters the E4B will have 4 billion parameters so it is way more lesser than compared to the",
+      "zh": "E4B 約 40 億，遠比"
+    },
+    {
+      "start": 266.239,
+      "end": 272.88,
+      "en": "the GPT OSS 120 billion parameter which has got 120 billion parameters and we can also see that",
+      "zh": "GPT-OSS 的 1,200 億少。"
+    },
+    {
+      "start": 272.88,
+      "end": 281.2,
+      "en": "there is also this Nemotron 3 ultra model which has got an whopping 550 billion parameters see",
+      "zh": "還有 Nemotron 3 Ultra，講師這裡說有 5,500 億參數，"
+    },
+    {
+      "start": 281.2,
+      "end": 288.48,
+      "en": "that now if you fuse this model with your application under test your application will",
+      "zh": "如果與受測應用程式結合，"
+    },
+    {
+      "start": 288.48,
+      "end": 295.04,
+      "en": "become more powerful more knowledgeable and it will be flying with the responses and it won't",
+      "zh": "知識與回應能力可能更強，"
+    },
+    {
+      "start": 295.04,
+      "end": 302.48,
+      "en": "use any of the GPU compute within your machine so even if you have like a super old machine way back",
+      "zh": "而且不使用本機 GPU 運算，即使用"
+    },
+    {
+      "start": 302.48,
+      "end": 314.239,
+      "en": "from 2015 it will still run this particular code because you are not essentially going to be using any of the GPU from your local machine even the RAM so that is pretty amazing so i can quickly",
+      "zh": "2015 年的舊電腦，也可能執行，因為主要模型不是在本機使用 GPU 與 RAM。"
+    },
+    {
+      "start": 314.239,
+      "end": 321.519,
+      "en": "show you how i can run this olama run a Nemotron ultra and there is a colon cloud here which",
+      "zh": "可以示範 ollama run 搭配 Nemotron Ultra，名稱帶有 :cloud，"
+    },
+    {
+      "start": 321.519,
+      "end": 329.279,
+      "en": "represents it's a cloud model so if i'm going to open the terminal over here and let me just",
+      "zh": "表示雲端模型。現在開終端機，"
+    },
+    {
+      "start": 329.44,
+      "end": 341.04,
+      "en": "run this olama run Nemotron ultra 3 cloud and you can see that we have got connected over here in your case if you have not signed in into the olama it's going to ask you for the very first",
+      "zh": "執行相應的 Nemotron 3 Ultra 雲端模型命令，就連線了。如果尚未登入，第一次會要求"
+    },
+    {
+      "start": 341.04,
+      "end": 352.32,
+      "en": "time to sign into the olama cloud and use the account that you have registered in olama to log in and once you have then you are pretty good to go and see here i'm going to say hi it is like",
+      "zh": "登入 Ollama Cloud，使用已註冊帳戶即可。完成後輸入 Hi，"
+    },
+    {
+      "start": 352.32,
+      "end": 357.6,
+      "en": "super fast like it's thinking and it's working as expected and the same exact thing is happening",
+      "zh": "它很快開始思考，正常運作，"
+    },
+    {
+      "start": 357.6,
+      "end": 364.799,
+      "en": "as expected and the same exact model that you can replace copy that and and and go through the",
+      "zh": "同一個模型也能複製名稱，"
+    },
+    {
+      "start": 364.799,
+      "end": 371.92,
+      "en": "application here just paste it something like this that's it and you can leave that nomic",
+      "zh": "貼到應用程式設定，這樣就完成。nomic"
+    },
+    {
+      "start": 371.92,
+      "end": 378.16,
+      "en": "embedded text v2 moe or you can even use the nomic ember text v2 i don't know whether they",
+      "zh": "嵌入模型可以保留，也可以看看 nomic-embed-text-v2"
+    },
+    {
+      "start": 378.16,
+      "end": 385.2,
+      "en": "have the cloud model in this one so nomic nomic text v2",
+      "zh": "是否有雲端版本，"
+    },
+    {
+      "start": 388,
+      "end": 399.519,
+      "en": "embed okay so this model is not a cloud model as you can see it clearly here but if i'm going to go to the models with the embedding models do they have any cloud model",
+      "zh": "這裡顯示它不是雲端模型。到 Embedding 模型清單，"
+    },
+    {
+      "start": 399.519,
+      "end": 410.399,
+      "en": "in embedding you can see that for the embedding model at least they don't have any cloud offering so unfortunately you are you are struck with the local olama there so you should be using",
+      "zh": "目前至少沒有雲端嵌入服務，所以仍需要本機"
+    },
+    {
+      "start": 410.399,
+      "end": 421.76,
+      "en": "the olama so now you can see that you can use the combination of olama with the cloud models as well as the local embedding models as well so you can just use them together and this is a very simple",
+      "zh": "Ollama。可以混用雲端聊天模型與本機嵌入模型，"
+    },
+    {
+      "start": 421.76,
+      "end": 429.279,
+      "en": "model like 900 gb 900 mb of the model so your gpu will not be hampered anyways all right so i'm just",
+      "zh": "嵌入模型大約 900 MB——講師先說 GB 再更正——因此對 GPU 負擔較小。"
+    },
+    {
+      "start": 429.279,
+      "end": 434.559,
+      "en": "going to stop the back end here completely like that and i'm going to be running this uecon main",
+      "zh": "現在停止後端，再執行 uvicorn main:app，"
+    },
+    {
+      "start": 434.559,
+      "end": 446.32,
+      "en": "app host in the back end folder make sure that you have also used the source activate for the virtual environment if not this is not going to work and then if you're going to be running this",
+      "zh": "請確認在 backend 目錄，而且已 source 啟用虛擬環境，否則無法運作。"
+    },
+    {
+      "start": 446.32,
+      "end": 457.519,
+      "en": "particular application you can see that now we are using the nimotron 3 ultra cloud and now if i'm going to go to the local host of 3000 you can see that our application will be actually very",
+      "zh": "現在應用程式使用 Nemotron 3 Ultra Cloud，到 localhost:3000，"
+    },
+    {
+      "start": 457.519,
+      "end": 469.04,
+      "en": "very faster and even the chat bot will become super responsive so now if i'm going to ask can you show me all the running shoes you have and this is going to be actually using the nimotron",
+      "zh": "預期應用與聊天會更快。輸入「列出所有跑鞋」，這次使用 Nemotron"
+    },
+    {
+      "start": 469.04,
+      "end": 480.079,
+      "en": "3 ultra model you see that it's a bit slower because it is doing a lot of thinking and it's coming up from cloud but it is actually very very intelligent model so it is going to bring up the",
+      "zh": "3 Ultra，但有點慢，因為它思考較多，也要從雲端回應。不過模型很聰明，"
+    },
+    {
+      "start": 480.079,
+      "end": 491.359,
+      "en": "data i don't know why it is so slow by the way but it used to be not that slow yeah now see it's pretty faster for the very first time it took a bit of a time but you see that how the how rich",
+      "zh": "應該會提供資訊。我也不知道為何這麼慢，通常不會。現在好了，第一次要等一下，"
+    },
+    {
+      "start": 491.359,
+      "end": 496.559,
+      "en": "the the outputs are and it's also asking me one side by side comparison of the two models if i'm",
+      "zh": "但回應內容很豐富，還詢問要不要比較兩個產品，"
+    },
+    {
+      "start": 496.559,
+      "end": 503.519,
+      "en": "going to say yes can you compare both of these shoes for me and also the colors and size and",
+      "zh": "我回答：「幫我比較兩雙鞋的顏色、尺寸等資訊。」"
+    },
+    {
+      "start": 503.519,
+      "end": 509.279,
+      "en": "things and if i'm gonna see how the system is going to be behaving it's going to be behaving",
+      "zh": "看看系統會如何回應，"
+    },
+    {
+      "start": 509.279,
+      "end": 518.239,
+      "en": "pretty faster and you'll also notice that within my model usage uh the the request will increase",
+      "zh": "應該較快，而且用量頁的請求數也會增加，"
+    },
+    {
+      "start": 518.239,
+      "end": 530.08,
+      "en": "see this now it's 223 requests so the moment i'm going to do any of the uh request in the application like any of the operation the application this particular um usage request",
+      "zh": "目前是 223 次。每次在應用程式執行操作，"
+    },
+    {
+      "start": 530.08,
+      "end": 537.919,
+      "en": "will increase so you will be fine for the for the entire course to use this particular usage like",
+      "zh": "請求用量都會增加。課程期間使用這些"
+    },
+    {
+      "start": 537.919,
+      "end": 543.039,
+      "en": "free usage and make sure you check the page for the model sometimes they retire the model",
+      "zh": "免費額度應該足夠，但務必查看頁面，因為模型可能被移出"
+    },
+    {
+      "start": 543.039,
+      "end": 550.64,
+      "en": "out from the freeze queue so you should be using the model which they have listed here as the free",
+      "zh": "免費清單，要使用當時列出的"
+    },
+    {
+      "start": 550.64,
+      "end": 561.359,
+      "en": "model that you can use during the time you are going to be using it right so this is the time that i'm recording the video right now so these are the model listed this could easily change",
+      "zh": "免費模型。這是錄影時的清單，很容易改變，"
+    },
+    {
+      "start": 561.359,
+      "end": 566.239,
+      "en": "they will retire these models pretty soon all right so now that it is coming through so we have",
+      "zh": "可能很快就會移除某些模型。現在回應開始出來，"
+    },
+    {
+      "start": 566.32,
+      "end": 578,
+      "en": "223 requests now i hope that they have changed it uh or maybe not oh this is still going through that's the reason why we have not seen any change in the total number of",
+      "zh": "用量仍是 223，可能還沒更新，因為請求仍在執行，"
+    },
+    {
+      "start": 578.88,
+      "end": 584.96,
+      "en": "usage requests there you see that still 223 let it complete okay now it is completed",
+      "zh": "先等它完成。好了，已經完成，"
+    },
+    {
+      "start": 586,
+      "end": 597.919,
+      "en": "and if i'm gonna refresh it see it says 224 so the Nemotron 3 ultra the request has increased to 24 this time cool so you got the idea right so you can actually use the cloud models as well",
+      "zh": "重新整理變成 224，所以 Nemotron 3 Ultra 的請求增加了一次。"
+    },
+    {
+      "start": 598.799,
+      "end": 608.799,
+      "en": "while you're going to be using for your application under test so one model down so you can use your uh your actual olama with the cloud model so your machine will be faster",
+      "zh": "這就是如何讓受測應用程式使用雲端模型，減少本機負擔，"
+    },
+    {
+      "start": 608.799,
+      "end": 616.96,
+      "en": "and you can use it the same thing goes for the upcoming sections a prompt foo as well",
+      "zh": "後續使用 Promptfoo 也能採類似方式，"
+    },
+    {
+      "start": 616.96,
+      "end": 626,
+      "en": "where you can use prompt foos cloud generation and the minimax or some other",
+      "zh": "例如用 Promptfoo 雲端產生案例，搭配 MiniMax 或其他"
+    },
+    {
+      "start": 627.2,
+      "end": 638.719,
+      "en": "models like open ai models are cloud model as the grader and evaluated whatever and then you can use them but again that's something which we'll be discussing in our",
+      "zh": "OpenAI 等雲端模型當 grader／evaluator，後面會討論。"
+    },
+    {
+      "start": 638.719,
+      "end": 641.679,
+      "en": "next section but at least for now this should be good enough for you",
+      "zh": "目前先理解這些就夠了。"
+    }
+  ]
+}

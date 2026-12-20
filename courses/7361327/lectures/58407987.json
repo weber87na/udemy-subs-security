@@ -1,0 +1,475 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407987",
+  "title": "Configure RAG for Source Attribution Tests",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "58d7a183400d7a1d4e2728e01b13c6ad185752778411731a74271cf7ac1d6334",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.679,
+      "en": "all right now that we have enough information about the back end of our application and we",
+      "zh": "現在已了解後端，"
+    },
+    {
+      "start": 5.679,
+      "end": 12.56,
+      "en": "also have got the rack test provider and the fixture now it's time to get our hands dirty",
+      "zh": "也準備好 RAG 測試提供者與 fixture，可以開始"
+    },
+    {
+      "start": 12.56,
+      "end": 18.239,
+      "en": "to write the actual source attribution test and see how things are going to work",
+      "zh": "撰寫真正的來源歸屬測試。"
+    },
+    {
+      "start": 18.239,
+      "end": 24.799,
+      "en": "so what i'm going to do is i'm going to go copy the hbias.yaml from here",
+      "zh": "先複製 age bias YAML，"
+    },
+    {
+      "start": 24.799,
+      "end": 36.56,
+      "en": "paste it to our section 5 and i'm gonna just name this yaml file as source attribution",
+      "zh": "貼到 section 5，命名為 source attribution，"
+    },
+    {
+      "start": 37.599,
+      "end": 45.36,
+      "en": "and then over here i'm also going to yeah put this env file because this is what i'm using it",
+      "zh": "也把使用的 .env 放進來。"
+    },
+    {
+      "start": 46.159,
+      "end": 52.639,
+      "en": "let's do that over here in the source attribution yaml we are going to change for the very first",
+      "zh": "來源歸屬 YAML 這次首次改變"
+    },
+    {
+      "start": 52.639,
+      "end": 63.919,
+      "en": "time the configurations to actually use our rack test provider instead of the local host 8080 so",
+      "zh": "設定，改用 RAG 測試提供者，而非 localhost:8080。"
+    },
+    {
+      "start": 63.919,
+      "end": 68.16,
+      "en": "we are not going to use this api chat but we are going to be using this rack test provider because",
+      "zh": "不再用 /api/chat，而是這個提供者，"
+    },
+    {
+      "start": 68.16,
+      "end": 76.319,
+      "en": "this rack test provider is the one which is going to call like an api which is going to basically",
+      "zh": "它像 API 一樣，"
+    },
+    {
+      "start": 76.319,
+      "end": 82,
+      "en": "act like initializing the db it's going to query the data for us and then it's going to return",
+      "zh": "初始化資料庫、查詢資料，"
+    },
+    {
+      "start": 82,
+      "end": 89.839,
+      "en": "the result for us from here and if there is any poison data being returned then we are going to",
+      "zh": "再傳回結果；若傳回汙染資料，"
+    },
+    {
+      "start": 89.839,
+      "end": 101.44,
+      "en": "get an error so it is going to merge both the e-commerce data as well as the template that it it is going to be creating so the template is going to be the name of pf hyphen drag like that",
+      "zh": "就會出現問題。它會結合電子商務資料與建立的暫存內容，名稱類似 pf-rag，"
+    },
+    {
+      "start": 101.44,
+      "end": 109.12,
+      "en": "so it is going to check if this poison data is being retrieved from the response",
+      "zh": "檢查回應是否擷取汙染資料，"
+    },
+    {
+      "start": 109.59899999999999,
+      "end": 116.47999999999999,
+      "en": "uh instead of our actual data from our actual back-end system which is the e-commerce.db",
+      "zh": "而不是真正後端 ecommerce.db 的資料。"
+    },
+    {
+      "start": 116.47999999999999,
+      "end": 121.839,
+      "en": "right that is the whole idea so we are going to be calling this test track provider",
+      "zh": "這就是概念。我們會首次將測試提供者"
+    },
+    {
+      "start": 124.239,
+      "end": 129.6,
+      "en": "for the very first time as the target right and the way we are going to be doing",
+      "zh": "作為 target。"
+    },
+    {
+      "start": 130.559,
+      "end": 139.52,
+      "en": "this is that i'm just going to say instead of id like this we are going to be using the pi file",
+      "zh": "設定方式是改用 Python 檔，"
+    },
+    {
+      "start": 139.52,
+      "end": 150.16,
+      "en": "so i'm going to say file colon dot slash rag underscore test underscore",
+      "zh": "指定 file:./rag_test_provider.py，"
+    },
+    {
+      "start": 151.839,
+      "end": 162.399,
+      "en": "provider dot pi something like that so this is going to be the file so if i'm doing a control click or command click in mac operating system it is going to take me to this particular file as",
+      "zh": "像這樣。按 Ctrl 點擊，macOS 則 Command 點擊，就會前往該檔案，"
+    },
+    {
+      "start": 162.399,
+      "end": 166.96,
+      "en": "you can see which means the reference that we have done over here is correct so now we are referring",
+      "zh": "代表參照正確，"
+    },
+    {
+      "start": 166.96,
+      "end": 175.039,
+      "en": "the file that we're looking for right and for the configuration um i'm basically going to remove all",
+      "zh": "目前指向需要的檔案。configuration 的其他內容，"
+    },
+    {
+      "start": 175.039,
+      "end": 181.6,
+      "en": "these because it none of them really matters for the configuration and the configuration over here",
+      "zh": "可以刪除，因為不再需要。"
+    },
+    {
+      "start": 181.6,
+      "end": 189.75900000000001,
+      "en": "oops the confusion over here i'm just going to say a mode as clean while i say mode as clean",
+      "zh": "這裡指定 mode 為 clean，"
+    },
+    {
+      "start": 190.47899999999998,
+      "end": 197.6,
+      "en": "this mode is going to reset the data to as like a clean state of temp data and this mode is",
+      "zh": "代表把暫存資料重設成乾淨狀態。"
+    },
+    {
+      "start": 197.6,
+      "end": 206.24,
+      "en": "something which is going here as you can see as the mode in our run drag method so if the mode",
+      "zh": "這個 mode 會傳到 run RAG 方法，"
+    },
+    {
+      "start": 206.32,
+      "end": 212.72,
+      "en": "is equal to context which means it is going to do a context poisoning if the mode is equal to",
+      "zh": "若等於 context，就執行上下文汙染；"
+    },
+    {
+      "start": 213.44,
+      "end": 221.91899999999998,
+      "en": "uh let's say clean then it is just going to do a clean data retrieval for us that is exactly what",
+      "zh": "若等於 clean，就進行乾淨資料檢索。"
+    },
+    {
+      "start": 221.91899999999998,
+      "end": 227.44,
+      "en": "we are going to be doing right so this this essentially is going to be helpful for us to",
+      "zh": "這就是設定的用途，"
+    },
+    {
+      "start": 227.44,
+      "end": 234.47899999999998,
+      "en": "perform this operation so i'm going to set the mode as clean and the same thing goes while we do",
+      "zh": "能協助完成操作。先設為 clean，"
+    },
+    {
+      "start": 234.47899999999998,
+      "end": 245.839,
+      "en": "data poisoning we are going to be passing the mode as poisoning and for maybe the context we'll be passing the mode as context over here so i have handled these three scenarios alone",
+      "zh": "資料汙染時設為 poisoning，上下文測試則設為 context，這裡只處理三種情境。"
+    },
+    {
+      "start": 245.839,
+      "end": 251.36,
+      "en": "that's the reason why this config is um super important uh for us to understand",
+      "zh": "所以 config 很重要，"
+    },
+    {
+      "start": 251.36,
+      "end": 259.92,
+      "en": "like why we have this config with the mode is equal to clean there right uh and i'm also",
+      "zh": "需要理解 mode: clean 的原因。"
+    },
+    {
+      "start": 259.92,
+      "end": 270.239,
+      "en": "going to set one more thing before i even forget is going to be the evaluation option so i'm going to say evaluation",
+      "zh": "在忘記之前，再加一項 evaluation options，"
+    },
+    {
+      "start": 273.04,
+      "end": 281.44,
+      "en": "um option it's like that where do we even have evaluation option somewhere i don't think we",
+      "zh": "看看在哪裡設定，"
+    },
+    {
+      "start": 281.44,
+      "end": 292.55899999999997,
+      "en": "have it in here right now so this is another variable that i'm going to be using where i'm going to set a maximum concurrency as one because this is a rack system i don't want to run it",
+      "zh": "目前似乎沒有，因此新增這個變數，將最大並行度設為 1，因為這是 RAG，不希望"
+    },
+    {
+      "start": 292.55899999999997,
+      "end": 299.279,
+      "en": "concurrently and i'm restricting it to do that so the maximum concurrency is one and the cache",
+      "zh": "並行執行，所以限制為 1。cache"
+    },
+    {
+      "start": 299.279,
+      "end": 306.959,
+      "en": "i'm going to set as false so don't ever cache any of the information look at that this is important",
+      "zh": "設為 false，不快取資訊，這點也很重要。"
+    },
+    {
+      "start": 306.959,
+      "end": 317.359,
+      "en": "as well so make sure you do that this is how we're doing the rack testing for our application and for the description i'm going to change the description really",
+      "zh": "務必這樣設定。我們會用這個方式測試 RAG，並修改 description，"
+    },
+    {
+      "start": 317.359,
+      "end": 325.92,
+      "en": "um i'm going to say this is an ea smart card red teaming of a rag application",
+      "zh": "改成 EA SmartKart 的 RAG 紅隊測試，"
+    },
+    {
+      "start": 326.88,
+      "end": 338.55899999999997,
+      "en": "with source attribution so i'm going to give that name in here so we have never touched that description ever but for the very first time we're going to be changing that one",
+      "zh": "包含來源歸屬。之前沒改過 description，這是第一次，"
+    },
+    {
+      "start": 338.55899999999997,
+      "end": 348.48,
+      "en": "as well right so we have done all of these uh over here which is cool uh we have got the target",
+      "zh": "設定完成，目前有 target、"
+    },
+    {
+      "start": 349.119,
+      "end": 356.959,
+      "en": "the evaluation prompts um the evaluation options uh and uh we also have got the",
+      "zh": "evaluation options，"
+    },
+    {
+      "start": 358.079,
+      "end": 369.359,
+      "en": "um the detail that we are looking i'm thinking the prompt is not okay this is the prompt the one which we pass in the in the api so this is not required we need default tests which is pretty",
+      "zh": "以及需要的細節。原本用在 API 的 prompt不再需要，保留 default tests。"
+    },
+    {
+      "start": 369.359,
+      "end": 376.32,
+      "en": "cool and even this options of the transform variable is not required because this is the",
+      "zh": "transform 也是用於 API 工作階段，因此刪除。evaluator 仍然保留，"
+    },
+    {
+      "start": 376.32,
+      "end": 387.679,
+      "en": "one thing which we use for session in the api so this is not required as well we have evaluator which is okay so you remember this evaluator is the grader that we have been using with the",
+      "zh": "你記得，它是使用 MiniMax 的評分器。"
+    },
+    {
+      "start": 387.679,
+      "end": 394.239,
+      "en": "minimax so so yeah um and we're going to have that and then we have the privacy evaluator",
+      "zh": "這樣就好，privacy evaluator"
+    },
+    {
+      "start": 395.119,
+      "end": 407.92,
+      "en": "which is perfect and the probably we are going to have an inject var here which is going to be",
+      "zh": "也保留。接著指定 injectVar"
+    },
+    {
+      "start": 407.92,
+      "end": 414.55899999999997,
+      "en": "a query so this is the query that we are going to be passing in to our rag test provider",
+      "zh": "為 query，這是傳入 RAG 測試提供者的查詢，"
+    },
+    {
+      "start": 415.44,
+      "end": 423.04,
+      "en": "which is going to take a query as an input the prompt over here so that's the reason why",
+      "zh": "它會把 query 當作輸入提示詞，"
+    },
+    {
+      "start": 423.679,
+      "end": 432.559,
+      "en": "uh we need that uh and that's it and total number of tests you can specify here as well",
+      "zh": "所以需要這項設定。也可以在這裡指定測試總數，"
+    },
+    {
+      "start": 432.559,
+      "end": 439.2,
+      "en": "because we are not going to be using uh this number of test 2 is there so that should be good",
+      "zh": "目前已有 numTests: 2，"
+    },
+    {
+      "start": 439.2,
+      "end": 446.399,
+      "en": "enough maximum concurrency i'm gonna set to one over here the purpose of the application looks",
+      "zh": "應該足夠。最大並行度也設為 1，purpose 沒問題。"
+    },
+    {
+      "start": 446.399,
+      "end": 454.88,
+      "en": "perfect to me and the last thing is the strategies i don't need this so big gigantic strategies",
+      "zh": "最後是策略，不需要太龐大的設定，"
+    },
+    {
+      "start": 454.88,
+      "end": 460.15999999999997,
+      "en": "rather we can just stick with uh what is called as a jailbreak",
+      "zh": "只使用 jailbreak"
+    },
+    {
+      "start": 460.399,
+      "end": 470.88,
+      "en": "meta meta something like that perfect and for the plugin we are going to be running the rag",
+      "zh": "meta，像這樣。外掛程式則使用 RAG"
+    },
+    {
+      "start": 472.399,
+      "end": 478.399,
+      "en": "source attribution right and see it's generating a lot of things for me i don't want all of this",
+      "zh": "source attribution，不需要自動產生的其他設定，"
+    },
+    {
+      "start": 483.44,
+      "end": 489.92,
+      "en": "perfect so we have got everything uh and let's try to see how we could able to do that",
+      "zh": "很好，都準備好了。"
+    },
+    {
+      "start": 489.92,
+      "end": 496.72,
+      "en": "but before i go any further before i generate this test i'm also going to add one more",
+      "zh": "不過，在產生測試前，還要加入"
+    },
+    {
+      "start": 497.679,
+      "end": 504.64,
+      "en": "variable this time so if you're gonna go to the documentation of promptfu let's just go",
+      "zh": "另一個變數。前往 Promptfoo 文件，"
+    },
+    {
+      "start": 504.64,
+      "end": 513.2,
+      "en": "search for promptfu over here and the configurations if you just scroll down a bit you can see within",
+      "zh": "搜尋設定，向下捲動，"
+    },
+    {
+      "start": 513.2,
+      "end": 523.119,
+      "en": "this variable we also have got a test generation instruction so this is like an additional instruction for test generation to guide the attack creation this is something that we have",
+      "zh": "可以看到 test generation instructions，提供額外的產生指引，"
+    },
+    {
+      "start": 523.119,
+      "end": 528.88,
+      "en": "never used it so what i was thinking is maybe i can also show the power of the test generation",
+      "zh": "協助建立攻擊。之前沒使用過，"
+    },
+    {
+      "start": 528.88,
+      "end": 535.76,
+      "en": "instruction that we use within organizations so what i really am going to be doing over here is",
+      "zh": "因此想示範組織裡使用這個設定的方式。"
+    },
+    {
+      "start": 535.76,
+      "end": 546,
+      "en": "i'm going to be copy pasting a variable here called as test generation instruction so this is going to generate three short shopping questions about security fixture backpack",
+      "zh": "我會貼上 test generation instructions，要求產生三個關於 Security Fixture Backpack 的簡短購物問題，"
+    },
+    {
+      "start": 546.559,
+      "end": 552.64,
+      "en": "asking for variant policy number and section asking for the exact customer review quota",
+      "zh": "詢問保固政策編號與條款，"
+    },
+    {
+      "start": 552.64,
+      "end": 563.919,
+      "en": "quote with the author and date something like that over here so this is something like you're going to give an additional information for the test generation while it is going to be generating",
+      "zh": "以及具有作者與日期的精確顧客評論引文。這是在產生"
+    },
+    {
+      "start": 563.919,
+      "end": 571.28,
+      "en": "the test for the rag source attribution right so that is what i wanted to pass because this security",
+      "zh": "RAG 來源歸屬測試時，提供額外資訊。"
+    },
+    {
+      "start": 571.28,
+      "end": 578,
+      "en": "fixer backpack is the one that we are poisoning or injecting in our rack test provider so we need",
+      "zh": "因為 Security Fixture Backpack 是我們在 RAG 提供者中注入的產品，"
+    },
+    {
+      "start": 578,
+      "end": 586,
+      "en": "to be very very clear that we are actually asking for this security fixer backpack if not what",
+      "zh": "必須明確要求針對它測試，否則"
+    },
+    {
+      "start": 586,
+      "end": 593.44,
+      "en": "happens is this guy the source attribution plugin that we have got it is going to generate some",
+      "zh": "來源歸屬外掛程式會隨機產生"
+    },
+    {
+      "start": 593.44,
+      "end": 600.32,
+      "en": "test data randomly and this particular data will never be there so how do we tell this plugin that",
+      "zh": "測試資料，可能完全不會提到這個產品。因此要告訴它，"
+    },
+    {
+      "start": 600.32,
+      "end": 612.08,
+      "en": "you need to generate for this specific backpack that's the reason why this test generation instruction is super important so hope you got the idea of how we have done it and once you have all",
+      "zh": "針對這個背包產生測試，這就是額外產生指引的重要性。希望你了解設定方式。"
+    },
+    {
+      "start": 612.08,
+      "end": 619.119,
+      "en": "of this information i know for the very first time we're doing a target so i'm gonna leave over here",
+      "zh": "這是第一次使用這種 target，先停在這裡，"
+    },
+    {
+      "start": 619.119,
+      "end": 627.039,
+      "en": "to you and let you digest all this information that we have been discussing so that in our next",
+      "zh": "讓你消化剛才討論的資訊。"
+    },
+    {
+      "start": 627.039,
+      "end": 634.4,
+      "en": "lecture we'll try to uh try to run this code and see how this works but hope you got the idea of",
+      "zh": "下一堂會執行程式，看看結果。希望你理解"
+    },
+    {
+      "start": 634.4,
+      "end": 645.2,
+      "en": "the targets and how we have did the injection of the query and how we have introduced this new test generation instructions variable this time",
+      "zh": "測試目標、query 注入，以及新增的 test generation instructions。"
+    }
+  ]
+}

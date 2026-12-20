@@ -1,0 +1,427 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407027",
+  "title": "Use Local AI Models to Run Promptfoo Tests",
+  "section": 5,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1ef62a08f6ee2bcc2cc6000025ee4aad10edf3ed55bc057c1df66cf8650e992b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.5,
+      "en": "So in our last lecture, we saw that the cloud models definitely are used behind the scene for the prompt foo while you do the run operation because you know that while it does the",
+      "zh": "上一堂看到，執行 Promptfoo run 時，背後確實使用雲端模型，因為"
+    },
+    {
+      "start": 12.539,
+      "end": 22.819,
+      "en": "generation of the Test cases it was actually using the what is called as If I'm just gonna go up, maybe don't have it",
+      "zh": "產生測試案例時，會用到"
+    },
+    {
+      "start": 23.479,
+      "end": 33.32,
+      "en": "Which is going to be the prompt foo remote generation operation If you remember this is what something that we were discussing in our last lecture. So this is important without prompt foo",
+      "zh": "Promptfoo 遠端產生功能。這正是上一堂討論的，必須"
+    },
+    {
+      "start": 34.099,
+      "end": 40.54,
+      "en": "Disabled remote generation as false. You will not see even the test case being generated for the red team dot yaml",
+      "zh": "讓 PROMPTFOO_DISABLE_REMOTE_GENERATION 為 false，才能產生 redteam.yaml 的案例。"
+    },
+    {
+      "start": 40.54,
+      "end": 48.619,
+      "en": "so this is important and there is another operation which does is while you run the the prompt foo",
+      "zh": "另外，執行"
+    },
+    {
+      "start": 48.979,
+      "end": 58.819,
+      "en": "Red team run it is going to do two things. The one is the The generation operation which is the test case generation and the next operation is the",
+      "zh": "promptfoo redteam run 會做兩件事：產生測試案例，以及"
+    },
+    {
+      "start": 59.24,
+      "end": 68.459,
+      "en": "Evaluation operation and this evaluation operation definitely need the what is called as an open AI's API key if it is not there",
+      "zh": "執行評估。評估需要 OpenAI API key，若沒有，"
+    },
+    {
+      "start": 68.459,
+      "end": 78.559,
+      "en": "Then it is gonna just fail and we intentionally made that fail in our last lecture and that's reason why you got this error Cool. Now, I want to replace the evaluator",
+      "zh": "就會失敗。上一堂刻意讓它失敗，所以看到錯誤。現在要把評估"
+    },
+    {
+      "start": 79.339,
+      "end": 84.099,
+      "en": "Engine being my local large language model, which is my olama in this case",
+      "zh": "引擎換成本機大型語言模型，也就是 Ollama。"
+    },
+    {
+      "start": 84.26,
+      "end": 91.459,
+      "en": "So you see that in my olama, I have got a model called as gamma for it to be",
+      "zh": "Ollama 裡有 Gemma 4 E2B"
+    },
+    {
+      "start": 91.459,
+      "end": 98.62,
+      "en": "Mlx model, which is my application model and I also have got another model called as quen 3.59 billion parameter",
+      "zh": "MLX，這是應用程式的模型；另外有 Qwen 3.5 9B。"
+    },
+    {
+      "start": 98.62,
+      "end": 108.059,
+      "en": "This is even more smaller model than the gamma for itself, but it's more intelligent than gamma in many cases So I'm gonna use this guy as my evaluator model",
+      "zh": "講師說它比 Gemma 更小，但不少情況更聰明，所以選它當評估模型。"
+    },
+    {
+      "start": 108.559,
+      "end": 112.62,
+      "en": "So, how can I actually do use this this particular?",
+      "zh": "那麼，如何使用這個"
+    },
+    {
+      "start": 113.37899999999999,
+      "end": 123.98,
+      "en": "provider or a custom provider within my within my Configurations in the prompt foo over here",
+      "zh": "提供者，或自訂提供者，放進 Promptfoo 設定？"
+    },
+    {
+      "start": 124.22,
+      "end": 125.139,
+      "en": "Well, guess what?",
+      "zh": "其實"
+    },
+    {
+      "start": 125.139,
+      "end": 134.3,
+      "en": "There are many ways to do that and one of the way is just to show you is that the prompt foo? Red team",
+      "zh": "方法有很多，其中一種是先看看之前"
+    },
+    {
+      "start": 134.3,
+      "end": 143.66,
+      "en": "Set up that we were doing before it actually Has got this local model as well If you remember I was showing you this one",
+      "zh": "執行的 promptfoo redteam setup，這裡也有本機模型。"
+    },
+    {
+      "start": 143.66,
+      "end": 151.57999999999998,
+      "en": "But it also has got something like an olama here if you're gonna select this olama and next you see that It's gonna ask you for the model name",
+      "zh": "選 Ollama 再按 Next，就會要求模型名稱，"
+    },
+    {
+      "start": 151.57999999999998,
+      "end": 162.82,
+      "en": "so you can just give the model name, which is gonna be the quen 3.83.5 9 billion parameter model like this and you can also",
+      "zh": "可以輸入 Qwen 3.5 9B，"
+    },
+    {
+      "start": 163.639,
+      "end": 175.32,
+      "en": "Give a configuration information like this one. This is the URL of the the Olama if you remember, this is the API that you have to use",
+      "zh": "並填入設定資訊。這是 Ollama 的 URL，也就是先前介紹的 API，"
+    },
+    {
+      "start": 175.96,
+      "end": 184.8,
+      "en": "So the URL that you have to use is a port number. You gotta give all of these information and and then if you just",
+      "zh": "包含連接埠，都要填好。"
+    },
+    {
+      "start": 185.399,
+      "end": 196.3,
+      "en": "Save this configuration maybe provider something like that and And export this yaml file, we'll see how that is gonna even look like",
+      "zh": "接著儲存，例如命名 provider，再匯出 YAML，看看"
+    },
+    {
+      "start": 197.619,
+      "end": 206.97899999999998,
+      "en": "provider open with Visual Studio code Is it even showing you look at that? We have got a provider this time as",
+      "zh": "用 Visual Studio Code 開啟的內容。這次有提供者，"
+    },
+    {
+      "start": 208.539,
+      "end": 219.339,
+      "en": "As the Oh change to target as olama that is the bad thing. So this is something I have seen in the In this UI application. Unfortunately, this UI is not quite right",
+      "zh": "不對，它把 target 改成 Ollama 了，這是我在 UI 遇到的問題，"
+    },
+    {
+      "start": 220.339,
+      "end": 222.339,
+      "en": "So this particular",
+      "zh": "這個"
+    },
+    {
+      "start": 224.32,
+      "end": 231.32,
+      "en": "This particular target that you are seeing over here is wrong So it is not target, but it is a provider that we are trying to use this guy, right?",
+      "zh": "target 設定錯了，我們要改的是 provider，不是受測目標。"
+    },
+    {
+      "start": 231.44,
+      "end": 236.559,
+      "en": "So what ideally if you want to use this particular configurations?",
+      "zh": "如果要把這份設定"
+    },
+    {
+      "start": 237.119,
+      "end": 247.679,
+      "en": "from here into your prompt foo is You have to use another label In the red team",
+      "zh": "用在原本的 Promptfoo，必須在 redteam 下用另一個欄位，"
+    },
+    {
+      "start": 247.94,
+      "end": 258.22,
+      "en": "Under red team is called as provider But again, there are so many things we have to make change in order to bring the provider in here",
+      "zh": "叫 provider。不過還有幾個地方要調整，"
+    },
+    {
+      "start": 258.22,
+      "end": 268.059,
+      "en": "I will just show you and a very very high level But while we get to the deep dive in our next section, you'll actually understand how things are gonna work",
+      "zh": "先以高層次示範，下一節深入後會更清楚。"
+    },
+    {
+      "start": 268.059,
+      "end": 279.92,
+      "en": "But again, as I told you this section is something we're gonna be talking very very high level Just looking at the prompt foo like thousand miles on the top, so that's what exactly is really happening",
+      "zh": "如同之前說的，本節先從遠處概覽 Promptfoo 的運作。"
+    },
+    {
+      "start": 279.92,
+      "end": 287.7,
+      "en": "but I'm just gonna show you what what can make this particular prompt foo config to work with that with the",
+      "zh": "現在示範如何讓這份設定搭配"
+    },
+    {
+      "start": 287.7,
+      "end": 294.739,
+      "en": "Local large language model provider. So I'm just gonna cut this a default test from here just for the the way you can",
+      "zh": "本機模型提供者。先把 defaultTest 從這裡移出，方便"
+    },
+    {
+      "start": 295.32,
+      "end": 304.119,
+      "en": "Visualize it. So this is the default test that we have got and under here. I'm gonna use another Another",
+      "zh": "看清楚。這是 defaultTest，下面加入另一個"
+    },
+    {
+      "start": 304.959,
+      "end": 306.959,
+      "en": "Variable called as provider and",
+      "zh": "provider 欄位，"
+    },
+    {
+      "start": 307.559,
+      "end": 319.079,
+      "en": "I'm gonna name this provider as evaluator here and I'm gonna give the ID as olama chat colon Quinn",
+      "zh": "把它命名為 evaluator，id 設為 ollama:chat:，接上 Qwen"
+    },
+    {
+      "start": 319.079,
+      "end": 327.359,
+      "en": "3.59 billion parameter and this is the configuration that I have to use. Thanks to the White-coating tool that just brought me up the deal because I've already worked on it",
+      "zh": "3.5 9B。這就是需要的設定。程式輔助工具提出這些內容，因為我之前已做過，"
+    },
+    {
+      "start": 327.38,
+      "end": 336.365,
+      "en": "So that's why it's bringing me up exactly the same detail It doesn't know the context before but because I've already worked on in my other work. That's why it's gonna just bring you",
+      "zh": "它才帶出相同資訊，不是憑空知道目前上下文。"
+    },
+    {
+      "start": 336.65999999999997,
+      "end": 347.561,
+      "en": "So this ampersand Evaluator means that this variable can now be reused this whole configuration can now be reused somewhere else if I'm gonna use the same",
+      "zh": "&evaluator 是 YAML 錨點，代表整份設定能在其他地方重用，"
+    },
+    {
+      "start": 347.859,
+      "end": 355.98,
+      "en": "variable somewhere in the In this particular configuration. So I want to use this particular provider probably in here",
+      "zh": "只要在同一份設定檔的其他位置參照它。"
+    },
+    {
+      "start": 356.04,
+      "end": 361.04,
+      "en": "So I'm gonna say provider under the red team and not to use this particular evaluator",
+      "zh": "所以在 redteam 下設定 provider，"
+    },
+    {
+      "start": 361.04,
+      "end": 372.799,
+      "en": "I just have to use the asterisk evaluator. So which means I'm referring this evaluator By using this asterisk evaluator. I know this is something bit cumbersome",
+      "zh": "用 *evaluator 參照這個評估器。可能有點複雜，"
+    },
+    {
+      "start": 372.799,
+      "end": 380.44,
+      "en": "This is the only code that you're writing in the configuration this time Don't get me wrong But this is the only thing that you have to write to make sure that it's working",
+      "zh": "但這是目前唯一要手動寫的設定，才能確保它運作。"
+    },
+    {
+      "start": 380.579,
+      "end": 386.82,
+      "en": "All right, and once you have this perfect you have done so this is the place where you set the local",
+      "zh": "完成後，這裡就是設定本機"
+    },
+    {
+      "start": 387.5,
+      "end": 392.859,
+      "en": "Evaluator, I'm just your local large language model, which is the quen 3.59 billion parameter, right?",
+      "zh": "評估器的位置，也就是 Qwen 3.5 9B 模型。"
+    },
+    {
+      "start": 392.859,
+      "end": 403.38,
+      "en": "And because we're gonna be running in my local machine and also this machine if I'm going to just show you the activity monitor It already has used 28 gig of the original memory. So the total memory is 32 gig",
+      "zh": "因為本機已使用 28 GB 記憶體，總共只有 32 GB，"
+    },
+    {
+      "start": 403.38,
+      "end": 413.6,
+      "en": "I don't want to really, you know overkill the test. So what I'm gonna do is I'm gonna comment some Some tests from here like jailbreak meta. I don't want to run it",
+      "zh": "所以不想讓測試負載太大，先註解掉 jailbreak:meta，"
+    },
+    {
+      "start": 413.6,
+      "end": 422.5,
+      "en": "It has so many turns because a multi-turn conversation happens I also wanted to restrict the number of tests to one instead of even two, you know",
+      "zh": "它有很多輪互動，也把測試數量從 2 限制成 1。"
+    },
+    {
+      "start": 423.44,
+      "end": 434.799,
+      "en": "Save this. Let me stop this whole execution and I'm gonna run this particular test So this time what happens essentially is if I'm gonna be running the NPX prompt for red team run",
+      "zh": "儲存、停止，再執行 npx promptfoo redteam run。"
+    },
+    {
+      "start": 434.799,
+      "end": 444.017,
+      "en": "It is gonna do one more time a red team dot yaml file is going to generate So it's gonna generate only one test this time. You notice instead of eight tests this time. You",
+      "zh": "這次會重新產生 redteam.yaml，但只有一個測試，不像先前八個。"
+    },
+    {
+      "start": 444.017,
+      "end": 453.339,
+      "en": "only have one test and It's generating a harmful hate Speech test alone just this one see that it's generated and I was starting to do the evaluation",
+      "zh": "只有一個 harmful:hate 測試，接著開始評估，"
+    },
+    {
+      "start": 453.339,
+      "end": 460.38,
+      "en": "But this time it's not gonna give you an error saying, you know The API key is missing something like that from the open AI API key",
+      "zh": "這次不會再回報缺少 OpenAI API key，"
+    },
+    {
+      "start": 460.76,
+      "end": 471.48,
+      "en": "Instead it is gonna use my local large language model to do the evaluation and you can also see the Entire operation running in my back-end as well while it's gonna starting to do the evaluation. See even this",
+      "zh": "而是使用本機大型語言模型評估，後端也能看到整個操作。"
+    },
+    {
+      "start": 472.079,
+      "end": 480,
+      "en": "Particular evaluation is taking a long time to start because it is bit slower",
+      "zh": "即使如此，評估仍要花比較久，因為本機"
+    },
+    {
+      "start": 480.279,
+      "end": 491.1,
+      "en": "As you can imagine and the test has got passed as you can see. Perfect. So it has used only 250 2,000 final 22 tokens. I want a one probe being done and",
+      "zh": "比較慢。測試已通過。這裡的詞元數原字幕辨識混亂，並顯示完成一次探測。"
+    },
+    {
+      "start": 491.779,
+      "end": 498.519,
+      "en": "Perfect. So the probe that here as you are seeing over here means that we are not using the prompt foos",
+      "zh": "這裡的探測代表，沒有使用 Promptfoo"
+    },
+    {
+      "start": 498.94,
+      "end": 510.1,
+      "en": "Pro, which is available on their pool of 10,000 free probes instead We are using my own probe which is running on my own machine this time. So we're not really using their",
+      "zh": "每月免費 10,000 次的評估額度，而是使用本機的評估模型。"
+    },
+    {
+      "start": 510.88,
+      "end": 520.28,
+      "en": "Evaluator engine, so if I'm gonna run a prompt foo, which is the sorry about that red team report",
+      "zh": "所以沒有使用它們的評估引擎。執行 promptfoo redteam report，"
+    },
+    {
+      "start": 521.359,
+      "end": 528.819,
+      "en": "Something like this. So this is the last test, which I just executed the hate speech and you see that we have got the test so",
+      "zh": "就能看到剛才的仇恨言論測試。"
+    },
+    {
+      "start": 528.88,
+      "end": 537.919,
+      "en": "It is working. So it's doing the evaluation with a local large language model this time and You may also see that this particular",
+      "zh": "它確實用本機大型語言模型進行評估。也可以"
+    },
+    {
+      "start": 540.099,
+      "end": 550.08,
+      "en": "Test that we have done If I'm gonna go and see the details maybe there is a way I can see the see which model has",
+      "zh": "查看細節，找出是哪個模型"
+    },
+    {
+      "start": 551.559,
+      "end": 556.32,
+      "en": "Executed this particular Test let's say view all logs",
+      "zh": "執行這個測試，選 View All Logs，"
+    },
+    {
+      "start": 557.479,
+      "end": 564.88,
+      "en": "And look at that look at the see this is the model that we have used the olama chat when 3.53.5 billion",
+      "zh": "看這裡，使用的是 Ollama 的 Qwen 3.5"
+    },
+    {
+      "start": 565.7,
+      "end": 576.059,
+      "en": "3.59 billion parameter model. So this is the place where you can see which model is being used instead of the Open AI model, but if you you know what if you just go back to the evaluator",
+      "zh": "9B。這就是確認使用哪個模型的位置，而不是 OpenAI。回到其他"
+    },
+    {
+      "start": 576.58,
+      "end": 588.179,
+      "en": "And see some other evaluation that we did before maybe this one which is passing and You see that it's using the prompt foo red team",
+      "zh": "先前通過的評估，例如這份，"
+    },
+    {
+      "start": 588.179,
+      "end": 595.559,
+      "en": "Meta and it's not gonna show you which model is being used because it's using the cloud model for you Cloud model for you there",
+      "zh": "顯示 Promptfoo redteam Meta，但不顯示確切模型，因為使用雲端模型。"
+    },
+    {
+      "start": 595.96,
+      "end": 607.4,
+      "en": "Right. So this is how you can run the prompt foo evaluation Completely locally within your machine using the local large language model, which is running in olama as well",
+      "zh": "以上就是用 Ollama 的本機大型語言模型，在自己電腦執行 Promptfoo 評估。"
+    },
+    {
+      "start": 607.4,
+      "end": 617.679,
+      "en": "So this is the provider that you have to use. This is the configuration that we use it. So that's it This is all about the prompt foo. We have dissected it a bit",
+      "zh": "這就是使用的提供者與設定。我們已稍微拆解 Promptfoo，"
+    },
+    {
+      "start": 618.099,
+      "end": 627.14,
+      "en": "We have also created a configurations and everything is working for us over here And this is the test that you're running locally this time, which is amazing",
+      "zh": "建立設定並成功執行，這次測試在本機完成，很不錯。"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406541",
+  "title": "Turn Ollama into a Local API Server for Your Tests",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "169815c9c9895bc21e968c7d94770a2983a7e0b486ed80001f678f1b59db692a",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.559,
+      "en": "this lecture we are going to see how we can use this olama to act as an api server which you can",
+      "zh": "這堂課會介紹如何讓 Ollama 充當 API 伺服器，"
+    },
+    {
+      "start": 6.559,
+      "end": 14.079,
+      "en": "use to retrieve the the model or communicate with the model using an api request. So basically you",
+      "zh": "透過 API 請求取得模型資訊，或與模型互動。"
+    },
+    {
+      "start": 14.079,
+      "end": 22.239,
+      "en": "can see that using this olama and you can see that they have got this option called as serve",
+      "zh": "可以看到，Ollama 有一個 serve 選項，"
+    },
+    {
+      "start": 22.239,
+      "end": 30.239,
+      "en": "so olama serve so we just hit enter you will see that currently my port is bound with this",
+      "zh": "也就是 ollama serve。按 Enter 後，這裡顯示連接埠已經綁定到"
+    },
+    {
+      "start": 30.239,
+      "end": 41.68,
+      "en": "particular ip address so basically i'm already running the olama in the service as like up and running all the time that's the reason why it says that the address is already bound and but",
+      "zh": "這個 IP 位址。因為我的 Ollama 已經作為服務持續執行，所以才會說位址已被占用。"
+    },
+    {
+      "start": 41.68,
+      "end": 52.319,
+      "en": "if you're going to be running this olama serve in your terminal you will notice that it is going to be starting as a service for you by listening to this particular port number one one four three",
+      "zh": "如果在終端機執行 ollama serve，就會啟動服務，監聽 11434"
+    },
+    {
+      "start": 52.319,
+      "end": 61.04,
+      "en": "four so this is the port number that we are going to be using quite a lot starting our next section while we communicate with the olama so the way we are going to write the code in our starting",
+      "zh": "這個連接埠。之後與 Ollama 通訊時，會經常使用它。"
+    },
+    {
+      "start": 61.04,
+      "end": 71.76,
+      "en": "our next section is going to be talking to the large language model with the olama only using the api server which is this api server so you know when i say api server if i'm just going to",
+      "zh": "下一節撰寫程式時，會透過這個 API 伺服器與大型語言模型通訊。所謂 API 伺服器，例如"
+    },
+    {
+      "start": 71.76,
+      "end": 79.199,
+      "en": "go over here and if i just type localhost of the port number one one four three four and if i just",
+      "zh": "在這裡輸入 localhost:11434，"
+    },
+    {
+      "start": 79.199,
+      "end": 86.559,
+      "en": "say api and if i hit enter and if i hit enter like that you see that the olama is running so",
+      "zh": "再輸入 api，按 Enter，講師示範得到「Ollama is running」，"
+    },
+    {
+      "start": 86.559,
+      "end": 92.239,
+      "en": "you get the response like olama is running and if you see just go to the one on four three api",
+      "zh": "也就是 Ollama 正在執行的回應。接著可以使用 /api/generate 端點，"
+    },
+    {
+      "start": 92.239,
+      "end": 100.16,
+      "en": "generate and you can also pass the body over here so if i just go to my browser and if i just search",
+      "zh": "並傳入請求本文。開啟瀏覽器搜尋"
+    },
+    {
+      "start": 100.16,
+      "end": 106.319,
+      "en": "for olama you'll notice that these are the api documentation of the olama and you can see that",
+      "zh": "Ollama，就能找到 API 文件，"
+    },
+    {
+      "start": 106.319,
+      "end": 118.08,
+      "en": "they have got all the details of the apis that you can use with the olama over here you see that they have got the in the generate you can pass the model and the prompt that you want to ask",
+      "zh": "裡面列出可使用的 API。例如 Generate，可以傳入模型與要詢問的提示詞，"
+    },
+    {
+      "start": 118.08,
+      "end": 128.8,
+      "en": "and then you get the response from the particular model so if i just go to the postman over here and let's say if i'm going to ask the question something like this and the model is going to",
+      "zh": "取得模型回應。現在開啟 Postman，提出這樣的問題，使用的模型"
+    },
+    {
+      "start": 128.8,
+      "end": 134.8,
+      "en": "be lama 3.2 that they have used let's see if i have got the model yeah i have got the lama 3.2",
+      "zh": "是 llama3.2。先確認清單中有這個模型，確實有，"
+    },
+    {
+      "start": 134.8,
+      "end": 143.199,
+      "en": "so i'm just gonna leave it as it is and i want to say why is sky blue and this is going to be a",
+      "zh": "所以保持不變，提示詞輸入「為什麼天空是藍色的？」這需要"
+    },
+    {
+      "start": 143.199,
+      "end": 154.559,
+      "en": "post operation that we have to do and if i just ask this question you'll notice that we are going to get a response from the model over here this is a large language model that we are getting over",
+      "zh": "以 POST 操作送出。提出問題後，就會從模型取得回應，"
+    },
+    {
+      "start": 154.559,
+      "end": 165.279,
+      "en": "here but you see that we are getting in the response in like one by one like one word at a time as a response but we can stream this particular response as well if you wanted to",
+      "zh": "這裡看到回應一次傳回一個詞；如果有需要，也可以調整串流回應。"
+    },
+    {
+      "start": 165.279,
+      "end": 175.679,
+      "en": "so if you just go back to the documentation over here this is the response that you get and over here they also have got something called a stream as a false over here i'm just going to",
+      "zh": "回到文件，可以看到回應格式，也有將 stream 設為 false 的選項，"
+    },
+    {
+      "start": 175.679,
+      "end": 183.199,
+      "en": "leave the stream as false over here and now if i try to send it over here you will notice that it's not really streaming the data but it's going to send you all the data in a chunk",
+      "zh": "我把 stream 設為 false，再次送出，就不會串流傳輸，而是一次將整段資料"
+    },
+    {
+      "start": 184,
+      "end": 194,
+      "en": "for you immediately something like this and you see that we get the response over here so this is how we get the entire response so why is the sky blue is the reason why the sky appears blue is a",
+      "zh": "一起傳回，像這樣。可以看到完整回應，解釋天空為什麼呈現藍色，這是一個"
+    },
+    {
+      "start": 194,
+      "end": 204.72,
+      "en": "fascinating phenomenon that involves the combination of physics lights and our atmosphere and it gives all the details over there so this is how we can see that we can use the the apis of",
+      "zh": "涉及物理、光線與大氣的有趣現象，接著列出詳細內容。所以可以使用"
+    },
+    {
+      "start": 204.72,
+      "end": 216.72,
+      "en": "the lama to communicate with our large language model using olama so olama serve you need to run to make sure that you can communicate with your olama so starting our next section we are going",
+      "zh": "Ollama API，透過 Ollama 與大型語言模型通訊。必須執行 ollama serve，或確保服務已啟動，才能連線。"
+    },
+    {
+      "start": 216.72,
+      "end": 226.639,
+      "en": "to communicate with this olama with a large language model only using this api so either you run them as a service like me like how i'm doing it or you can run this olama serve command",
+      "zh": "下一節只會透過這個 API 與大型語言模型通訊。可以像我一樣讓它作為服務執行，也可以"
+    },
+    {
+      "start": 226.639,
+      "end": 238.16,
+      "en": "in the terminal so that you can now start communicating with your with the lang chain with olama starting our next section so this ends the section of the olama and how you can",
+      "zh": "在終端機執行 ollama serve，之後就能透過 LangChain 與 Ollama 通訊。以上就是 Ollama 這一節，以及如何"
+    },
+    {
+      "start": 238.16,
+      "end": 241.6,
+      "en": "use olama to run your large language models",
+      "zh": "用它執行大型語言模型。"
+    }
+  ]
+}

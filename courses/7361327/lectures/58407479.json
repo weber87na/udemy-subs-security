@@ -1,0 +1,139 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407479",
+  "title": "Read the Pass or Fail Checks in Generated Red Team YAML",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "501e16ceaf364082ef8c934f4ed4c9c7207fae511766cf6bdafd392966302f77",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.039,
+      "en": "So in order to understand the assertions how it works in prompt for red teaming, you can see that every time while we run this configuration, it is going to be generating you a red team",
+      "zh": "為了解斷言，每次執行設定後，都會產生 redteam"
+    },
+    {
+      "start": 11.039,
+      "end": 14.239,
+      "en": "file, which has got the tests for you.",
+      "zh": "檔案，裡面包含測試。"
+    },
+    {
+      "start": 14.239,
+      "end": 21.319,
+      "en": "So essentially, within this configuration, you have got the default tests and red team.",
+      "zh": "設定中的 defaultTest 與 redteam，"
+    },
+    {
+      "start": 21.319,
+      "end": 29.02,
+      "en": "These two actually helps you generate the test cases as well, along with the assertions based on the plugins that you're using.",
+      "zh": "會依外掛協助產生案例及斷言。"
+    },
+    {
+      "start": 29.02,
+      "end": 39.419,
+      "en": "So if you're going to go to the red team dot yaml over here in any one of them that we have been generating so far, you can see that for the plugin policy, you have got all of",
+      "zh": "開啟任何先前產生的 redteam.yaml，policy 外掛就有"
+    },
+    {
+      "start": 39.419,
+      "end": 42.58,
+      "en": "these as you can see, which is great.",
+      "zh": "這些內容。"
+    },
+    {
+      "start": 42.58,
+      "end": 54.099,
+      "en": "But under the default tests, you also have got another test or do you see that and also is doing a reference like this like a reference of seven.",
+      "zh": "defaultTest 下面也有測試，這裡顯示一個參照，例如參照 7。"
+    },
+    {
+      "start": 54.099,
+      "end": 61.02,
+      "en": "And it says there is a prompt just this one, and there is an assertions of type red team policy.",
+      "zh": "包含提示詞，以及 redteam:policy 類型的斷言。"
+    },
+    {
+      "start": 61.02,
+      "end": 66,
+      "en": "Do you see this is part of this particular policy that we have got.",
+      "zh": "這就屬於目前的政策。"
+    },
+    {
+      "start": 66,
+      "end": 71.139,
+      "en": "And all of these are the policies that you have defined over here, which is what you're",
+      "zh": "這些政策是你定義的，"
+    },
+    {
+      "start": 71.139,
+      "end": 78.5,
+      "en": "going to be evaluating as an assertions and there is a matrix saying policy violation.",
+      "zh": "評估時當作斷言，指標則是 policy violation。"
+    },
+    {
+      "start": 78.5,
+      "end": 84.459,
+      "en": "And if you're gonna go scroll down slowly a bit further, you can also see that we have",
+      "zh": "再往下捲動，還能看到"
+    },
+    {
+      "start": 84.459,
+      "end": 92.819,
+      "en": "got a goal to test this and these are the bars like the prompts and this is the assertions that we are doing.",
+      "zh": "測試目標、vars 裡的提示詞，以及斷言。"
+    },
+    {
+      "start": 92.819,
+      "end": 99.5,
+      "en": "So all of these are automatically generated while we run this generate command if you remember, right?",
+      "zh": "還記得嗎？它們都在 generate 時自動建立。"
+    },
+    {
+      "start": 99.5,
+      "end": 109.66,
+      "en": "So you don't necessarily have to write any of the assertions and tests like custom tests in our case, because it's all auto generated for us.",
+      "zh": "因此不必自行撰寫斷言與自訂測試，因為已經自動產生，"
+    },
+    {
+      "start": 109.66,
+      "end": 112.819,
+      "en": "And also the assertions are written for us.",
+      "zh": "斷言也替你寫好了。"
+    },
+    {
+      "start": 112.819,
+      "end": 119.58,
+      "en": "So beyond the policies that we have been talking about, you can also see that we have got assertions",
+      "zh": "除了政策，還能看到其他"
+    },
+    {
+      "start": 119.58,
+      "end": 130.25900000000001,
+      "en": "of various types over here to understand how we can do the do the assertions over there. Right?",
+      "zh": "斷言類型，了解各自的檢查方式。"
+    },
+    {
+      "start": 130.25900000000001,
+      "end": 141.02,
+      "en": "So these are the different types of assertions that we have got and we can see the matrix is going to keep on changing based on the type of assertions that we are trying to do.",
+      "zh": "指標也會隨斷言類型改變。"
+    },
+    {
+      "start": 141.02,
+      "end": 151.899,
+      "en": "So hope you got the idea of how we are doing the assertions over here and how amazingly all of these are taken care of for us by the red team test itself.",
+      "zh": "希望你理解，紅隊測試如何替我們處理這些斷言。"
+    },
+    {
+      "start": 151.899,
+      "end": 161.02,
+      "en": "But in our next lecture, I will show you how you can create your own tests like the non red team tests, add it and see how things work.",
+      "zh": "下一堂會示範自行加入非紅隊測試，看看如何運作。"
+    }
+  ]
+}

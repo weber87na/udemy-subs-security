@@ -1,0 +1,28 @@
+{
+  "courseId": "7361327",
+  "scope": "Non-video activities; metadata only, without fixed video captions",
+  "counts": {
+    "quiz": 3,
+    "rolePlay": 0
+  },
+  "items": [
+    {
+      "itemId": "7935775",
+      "title": "Test Your Knowledge",
+      "section": 1,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "7935777",
+      "title": "Test your knowledge!",
+      "section": 5,
+      "kind": "quiz"
+    },
+    {
+      "itemId": "7935823",
+      "title": "Test your knowledge!",
+      "section": 6,
+      "kind": "quiz"
+    }
+  ]
+}

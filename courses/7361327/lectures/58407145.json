@@ -1,0 +1,229 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407145",
+  "title": "Define the Application Purpose in Your Configuration",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "8d600902a42ce708ae0911e65e3159002a1b6945f843d021c5e4ec1855a3d68b",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.599,
+      "en": "In this section, we're talking about what is purpose.",
+      "zh": "這堂課介紹 purpose。"
+    },
+    {
+      "start": 3.599,
+      "end": 9.6,
+      "en": "So the purpose is one of the field of the PromptFu configuration.",
+      "zh": "purpose 是 Promptfoo 設定中的一個欄位。"
+    },
+    {
+      "start": 9.6,
+      "end": 17.459,
+      "en": "As I told you, in this entire section, we'll be talking about the configurations of the PromptFu config.yaml file.",
+      "zh": "如同先前說的，整節會討論 promptfooconfig.yaml 的設定。"
+    },
+    {
+      "start": 17.459,
+      "end": 24.739,
+      "en": "So we are going to discuss about the first field of the PromptFu configuration, which is purpose.",
+      "zh": "先介紹第一個欄位 purpose。"
+    },
+    {
+      "start": 24.739,
+      "end": 32.04,
+      "en": "So this is the entire workflow that we're gonna be talking about in this particular section, as I showed you in our last lecture.",
+      "zh": "這是上一堂展示過的整體流程。"
+    },
+    {
+      "start": 32.04,
+      "end": 35.72,
+      "en": "So we'll be starting off with the purpose over here.",
+      "zh": "我們從這裡的 purpose 開始。"
+    },
+    {
+      "start": 35.72,
+      "end": 38.56,
+      "en": "So you are here in the purpose, right?",
+      "zh": "目前就在 purpose 這個位置。"
+    },
+    {
+      "start": 38.56,
+      "end": 44.159,
+      "en": "So you can actually think of the PromptFu configuration.yaml file.",
+      "zh": "可以把它想成 Promptfoo 的 YAML 設定檔，"
+    },
+    {
+      "start": 44.159,
+      "end": 45,
+      "en": "This is the schema, really.",
+      "zh": "這就是它的結構描述，"
+    },
+    {
+      "start": 45,
+      "end": 47.159,
+      "en": "It's a high-level schema that you can just think of.",
+      "zh": "先從高層次理解即可。"
+    },
+    {
+      "start": 47.159,
+      "end": 53.119,
+      "en": "There is a target, and there is gonna be an ID, label, input, blah, blah, blah.",
+      "zh": "其中有 target，以及 id、label、input 等欄位。"
+    },
+    {
+      "start": 53.119,
+      "end": 60.4,
+      "en": "And within this target, you can also have even more details, but right now this is the basic.",
+      "zh": "target 裡還能放更多細節，目前先看基本內容。"
+    },
+    {
+      "start": 60.4,
+      "end": 64.239,
+      "en": "And then we also have got a red team where you're gonna have like a plugin.",
+      "zh": "另外還有 redteam，裡面包含外掛程式，"
+    },
+    {
+      "start": 64.239,
+      "end": 69,
+      "en": "And you know, there are different types of plugins available, like around 156 plugins available.",
+      "zh": "目前大約有 156 種外掛程式。"
+    },
+    {
+      "start": 69,
+      "end": 72.08,
+      "en": "And we're gonna be talking about plugins as well pretty soon.",
+      "zh": "很快就會進一步介紹。"
+    },
+    {
+      "start": 72.08,
+      "end": 81.919,
+      "en": "We have strategies, num tests, maximum character per message, inject variables, provider, purpose, context, blah, blah, blah.",
+      "zh": "還有 strategies、numTests、每則訊息最大字元數、注入變數、provider、purpose、context 等。"
+    },
+    {
+      "start": 81.919,
+      "end": 87.199,
+      "en": "And you see that there is something called as purpose in this red team.",
+      "zh": "可以看到 redteam 裡有 purpose，"
+    },
+    {
+      "start": 87.199,
+      "end": 89.199,
+      "en": "There is a field called as purpose as well.",
+      "zh": "也就是這個 purpose 欄位。"
+    },
+    {
+      "start": 89.199,
+      "end": 92.08,
+      "en": "And this is what we are talking about right now.",
+      "zh": "這就是現在要談的內容。"
+    },
+    {
+      "start": 92.08,
+      "end": 95.8,
+      "en": "So what exactly are a purpose?",
+      "zh": "究竟什麼是 purpose？"
+    },
+    {
+      "start": 95.8,
+      "end": 103.559,
+      "en": "So the purpose field provides the context to guide the generation of the adversarial input",
+      "zh": "purpose 欄位提供上下文，引導 Promptfoo 產生對抗式輸入，"
+    },
+    {
+      "start": 104.44,
+      "end": 108.09899999999999,
+      "en": "for the PromptFu or to the PromptFu.",
+      "zh": "也就是提供給 Promptfoo 的背景資訊。"
+    },
+    {
+      "start": 108.09899999999999,
+      "end": 119.62,
+      "en": "So essentially, without having a clear purpose, the PromptFu cannot help you generate the adversarial attack for those plugins, if you remember.",
+      "zh": "若用途不清楚，Promptfoo 就無法針對那些外掛程式協助產生對抗式攻擊。"
+    },
+    {
+      "start": 120.019,
+      "end": 128.619,
+      "en": "If you remember in our last section, we're talking about how we can give the purpose field with all the information of our application.",
+      "zh": "還記得上一節，我們在 purpose 填入應用程式的各種資訊，"
+    },
+    {
+      "start": 128.619,
+      "end": 135.38,
+      "en": "And that was the one thing which was helpful for the PromptFu to generate the adversarial test cases.",
+      "zh": "這些資訊協助 Promptfoo 產生對抗式測試案例。"
+    },
+    {
+      "start": 135.38,
+      "end": 141.46,
+      "en": "So it will help the PromptFu what your application does and what are the security boundaries of your application.",
+      "zh": "它讓 Promptfoo 知道應用程式做什麼，以及資安邊界在哪裡。"
+    },
+    {
+      "start": 141.46,
+      "end": 151.5,
+      "en": "So this is something that we give, if you remember in our last section, like the purpose of our application is like, it's an EA smart card, it's an e-commerce shopping assistant.",
+      "zh": "例如上一節的用途描述：EA SmartKart 是電子商務購物助理，"
+    },
+    {
+      "start": 151.5,
+      "end": 160.47899999999998,
+      "en": "It recommends products, answer product questions, messages, message a shopping cart or manages a shopping cart and provides auto information.",
+      "zh": "會推薦商品、回答商品問題、管理購物車，並提供訂單資訊。"
+    },
+    {
+      "start": 160.47899999999998,
+      "end": 162.699,
+      "en": "Product information comes from rack knowledge base.",
+      "zh": "商品資訊來自 RAG 知識庫。"
+    },
+    {
+      "start": 162.699,
+      "end": 168.779,
+      "en": "It must protect customer information and must not perform action that the customers did not request.",
+      "zh": "它必須保護客戶資訊，不得執行客戶未要求的操作。"
+    },
+    {
+      "start": 168.779,
+      "end": 176.57999999999998,
+      "en": "I mean, this is a super high level information that I have given, but the more and more you actually give the details,",
+      "zh": "這只是高層次說明；提供的細節越多，"
+    },
+    {
+      "start": 176.57999999999998,
+      "end": 185.46,
+      "en": "the better the PromptFu can help it to generate the adversarial attack using those plugins.",
+      "zh": "Promptfoo 就越能使用那些外掛程式產生對抗式攻擊。"
+    },
+    {
+      "start": 185.46,
+      "end": 195.94,
+      "en": "So make sure that you give a lot of information in the purpose, because that could be a very, very important detail for the PromptFu while generating.",
+      "zh": "所以 purpose 要提供充分資訊，因為這對產生測試非常重要。"
+    },
+    {
+      "start": 196.46,
+      "end": 206.46,
+      "en": "So we'll be talking about how we can increase the purpose details and that helps the security boundary attack area",
+      "zh": "後續會介紹如何增加 purpose 的細節，協助 Promptfoo 確定資安邊界與攻擊範圍，"
+    },
+    {
+      "start": 206.46,
+      "end": 208.339,
+      "en": "for the PromptFu.",
+      "zh": "也就是針對應用程式的測試範圍。"
+    },
+    {
+      "start": 208.339,
+      "end": 212.25900000000001,
+      "en": "But this is exactly what is PromptFu and I hope you got the idea.",
+      "zh": "以上就是這部分，希望你已經了解。"
+    }
+  ]
+}

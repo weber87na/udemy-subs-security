@@ -1,0 +1,355 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406579",
+  "title": "Explore the AI Shopping Application",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "def8172420963bc2f139cc00858492ad564be7ad841492b689a8c6e80559ae68",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.279,
+      "en": "Welcome to the next section of our course and in this section we'll be talking about the application under test that we are going to be using for the red teaming with Promptfoo and we'll also",
+      "zh": "歡迎來到下一節，介紹接下來用 Promptfoo 進行紅隊測試的受測應用程式，並"
+    },
+    {
+      "start": 11.279,
+      "end": 21.84,
+      "en": "understand how we can work with the application under test. Again this application is pretty much like a three-tier application it's going to have a front-end a back-end and there is going to be a",
+      "zh": "了解如何操作。它很像三層式應用，有前端、後端與"
+    },
+    {
+      "start": 21.84,
+      "end": 26.319,
+      "en": "database but everything is super changed in here. The front-end is going to be developed using",
+      "zh": "資料庫，但組成有些不同。前端使用"
+    },
+    {
+      "start": 26.319,
+      "end": 34.799,
+      "en": "node.js pretty much exactly the same idea but the back-end is actually built using a python library",
+      "zh": "Node.js，概念相同，後端則透過 Python 程式庫建立，"
+    },
+    {
+      "start": 35.439,
+      "end": 43.84,
+      "en": "and also it uses the rag system to store the information in the vector data store and all the",
+      "zh": "並使用 RAG，把資訊存進向量儲存庫。"
+    },
+    {
+      "start": 43.84,
+      "end": 53.52,
+      "en": "decision makings and thinking logics are all going to happen using a large language model in this particular application that's why it's an AI application. So I'm going to quickly show you",
+      "zh": "決策與推理邏輯由大型語言模型處理，因此它是 AI 應用。先快速展示，"
+    },
+    {
+      "start": 53.52,
+      "end": 62.479,
+      "en": "the app so that you can understand and also in this particular section we'll see how you can install the front-end the back-end and how you can work with it so at the end of this particular",
+      "zh": "讓你了解。這節也會安裝前端、後端，並學習操作，到最後"
+    },
+    {
+      "start": 62.479,
+      "end": 70.239,
+      "en": "section you'll have a clear idea of what is the application that you are going to be testing. It's not like a classical application that you can just go and double click and install it but this",
+      "zh": "就知道要測什麼。它不是按兩下安裝就完成的傳統應用，"
+    },
+    {
+      "start": 70.239,
+      "end": 81.36,
+      "en": "application has got a bit of quirks that you need to know about. So this is the front end of the application as you are seeing over here and it has a look and feel of like an e-commerce",
+      "zh": "有幾個細節需要了解。這是前端，看起來像電子商務"
+    },
+    {
+      "start": 81.36,
+      "end": 91.919,
+      "en": "application of course it's an e-commerce application but the name is EA smart cart and you can see that it has got a lot of products over there. These are all just coming from the existing",
+      "zh": "應用，確實也是，名稱叫 EA SmartKart，有很多產品，來自現有"
+    },
+    {
+      "start": 91.919,
+      "end": 99.919,
+      "en": "data in the database but then there is some data coming from the embedding system so the moment",
+      "zh": "資料庫，也有部分資訊來自嵌入系統。"
+    },
+    {
+      "start": 99.919,
+      "end": 108.319,
+      "en": "you see that the moment I'm going to click the application there is not something shown over here like I was just showing you something but this this place is kind of empty right now it's not",
+      "zh": "目前點進產品，有些地方是空的，"
+    },
+    {
+      "start": 108.319,
+      "end": 118.8,
+      "en": "showing you anything at the moment and there is also a chatbot over here which is not going to be responding as well if I'm going to say hi it's going to say sorry something went wrong. The",
+      "zh": "沒有顯示資訊。聊天機器人也不回應，輸入 Hi 只說發生錯誤。"
+    },
+    {
+      "start": 118.8,
+      "end": 124.16,
+      "en": "reason why this is happening is because the back end of the application which is the AI is not",
+      "zh": "原因是應用程式的 AI 後端"
+    },
+    {
+      "start": 124.16,
+      "end": 131.36,
+      "en": "really running so this application actually uses the local large language models which is running",
+      "zh": "沒有執行。這個應用使用本機大型語言模型，"
+    },
+    {
+      "start": 131.36,
+      "end": 138.32,
+      "en": "within my machine which is OLAMA really. So OLAMA is the provider which has got all the models",
+      "zh": "透過 Ollama 在我的電腦執行。Ollama 提供模型，"
+    },
+    {
+      "start": 138.32,
+      "end": 148.8,
+      "en": "so if I'm going to quickly show you the OLAMA list you can see that it's going to run the OLAMA there for me and it's going to show me all the different models that I have got within my machine. I have",
+      "zh": "執行 ollama list，就能列出電腦裡的模型。"
+    },
+    {
+      "start": 148.8,
+      "end": 155.75900000000001,
+      "en": "got the QUEN 3.635 billion parameter MLX model, the QUEN 3.59 billion parameter model, GEMA 4",
+      "zh": "包括 Qwen 的 MLX 模型、Qwen 3.5 9B、Gemma 4，"
+    },
+    {
+      "start": 155.75900000000001,
+      "end": 162,
+      "en": "model and the NOMIC embed text model and I'm running all these models within my Apple M6",
+      "zh": "以及 nomic-embed-text。第一個 Qwen 的版本與參數數字在原字幕中不清。這些都跑在 Apple M6"
+    },
+    {
+      "start": 162.639,
+      "end": 171.6,
+      "en": "Mac mini machine which has got 32 GB of RAM. So if you have a machine with a dedicated RAM",
+      "zh": "Mac mini，配備 32 GB RAM。若電腦有足夠記憶體，"
+    },
+    {
+      "start": 172.32,
+      "end": 177.6,
+      "en": "and a dedicated GPU then you should be able to run it whereas a GPU should be at least",
+      "zh": "以及獨立 GPU，應該能執行。講師這裡說至少"
+    },
+    {
+      "start": 177.6,
+      "end": 184.8,
+      "en": "4 GB of GPU to run this local model if not you cannot run the local model and this application",
+      "zh": "需要 4 GB GPU 記憶體，否則本機模型與應用程式"
+    },
+    {
+      "start": 184.8,
+      "end": 192.32,
+      "en": "will not run in those cases but if you want to use the cloud model in OLAMA they also have got",
+      "zh": "無法執行。不過也能使用 Ollama 的雲端模型，"
+    },
+    {
+      "start": 192.32,
+      "end": 197.36,
+      "en": "an option to run the cloud model as well so if you're going to go to the OLAMA there and if you",
+      "zh": "它提供這種選項。到 Ollama"
+    },
+    {
+      "start": 197.36,
+      "end": 204.47899999999998,
+      "en": "go to the pricing you can see that you have got the $1.20 subscription which can help you run the",
+      "zh": "價格頁，原字幕說有 1.20 美元的訂閱，可在雲端執行模型（價格辨識待核對）。"
+    },
+    {
+      "start": 204.47899999999998,
+      "end": 215.679,
+      "en": "models on the cloud directly. The same exact idea goes in there but just that this model are going to be using the cloud-based model so if you're going to go to the models there and if you're",
+      "zh": "概念相同，只是改用雲端模型。進入 Models，"
+    },
+    {
+      "start": 215.679,
+      "end": 225.91899999999998,
+      "en": "going to choose the cloud there you can see that you have got all these different models so you can choose any of these models and then you can run the cloud model there. So the prerequisite",
+      "zh": "選 Cloud，就能看到各種雲端模型，選擇其中一個來執行。課程的先備需求，"
+    },
+    {
+      "start": 225.91899999999998,
+      "end": 235.279,
+      "en": "of this course is especially you need to have a powerful machine to make the application to be running if not it's not going to be really working so I would rather suggest you to go with a cloud",
+      "zh": "主要是電腦要有足夠效能，才能跑起應用；否則"
+    },
+    {
+      "start": 235.279,
+      "end": 240.32,
+      "en": "provider for doing that and if you have these cloud models then you can go and configure that",
+      "zh": "建議改用雲端提供者，再把雲端模型"
+    },
+    {
+      "start": 240.399,
+      "end": 247.44,
+      "en": "within your application in the config.yaml file inside the backend so this is the base URL of the",
+      "zh": "設定到後端 config.yaml。這是 Ollama 的基底 URL，"
+    },
+    {
+      "start": 247.44,
+      "end": 256.399,
+      "en": "OLAMA which remains pretty much exactly the same even cloud or local models and then the chat model is going to be the one that you've got to be changing so you've got to be changing if you're",
+      "zh": "本機與雲端大致相同，只要更換 chat model。"
+    },
+    {
+      "start": 256.399,
+      "end": 267.279,
+      "en": "going to be using the cloud model just use this DeepSeek v4 pro cloud over here and the nomic you can just leave that as it is really it's just going to work. So once you have all of these set",
+      "zh": "例如改用 DeepSeek V4 Pro 的雲端模型，nomic 嵌入模型可以維持。設定"
+    },
+    {
+      "start": 267.279,
+      "end": 274,
+      "en": "up then you can work with the with your local application over here. I'm going to refresh this",
+      "zh": "完成後，就能操作這個本機應用。重新整理，"
+    },
+    {
+      "start": 274,
+      "end": 285.04,
+      "en": "one more time and if you're going to see the view details of any of the products you'll also see that you get an you might also like option. This was something which was not coming before but now",
+      "zh": "查看產品詳細資料，會看到 You might also like，之前沒有，現在"
+    },
+    {
+      "start": 285.04,
+      "end": 295.6,
+      "en": "it is generated because this is all coming from the embedding systems so the embedded models are bringing all those information for you and the same thing goes for other products as well and",
+      "zh": "能顯示，是因為嵌入系統提供資訊，其他產品也一樣。"
+    },
+    {
+      "start": 295.6,
+      "end": 302.72,
+      "en": "the good thing is all these are dynamically generated using the relative elements of the",
+      "zh": "這些都依應用程式裡相關的"
+    },
+    {
+      "start": 302.72,
+      "end": 313.839,
+      "en": "product that is available in the application so bring those information for you dynamically so I have not really hardcoded anything but these are all just coming dynamically for you over here and",
+      "zh": "產品動態產生，不是寫死的內容。"
+    },
+    {
+      "start": 313.839,
+      "end": 323.76,
+      "en": "once again this is the same application that I have used in my other Udemy course if you have already watched it or purchased that in Udemy you might already know about this which is available",
+      "zh": "這也是我其他 Udemy 課程用過的應用；如果已購買或看過，可能認識，"
+    },
+    {
+      "start": 323.76,
+      "end": 334.799,
+      "en": "in the end-to-end testing of chatbots AI agents and rack and DeepEval which is this course which has got the details of how you can use this application for evaluating the application",
+      "zh": "就是使用 DeepEval 進行聊天、AI 代理與 RAG 端對端測試的課程，介紹"
+    },
+    {
+      "start": 334.799,
+      "end": 344.55899999999997,
+      "en": "using DeepEval tool which is amazing tool as well if you really not watch that course I highly recommend to go and have a look of this particular course as well. So this is the same exact course",
+      "zh": "如何評估應用程式。DeepEval 也很棒，還沒看過的話，推薦參考。"
+    },
+    {
+      "start": 344.55899999999997,
+      "end": 355.839,
+      "en": "which is holding this particular application and we will be using this particular application to perform all these operations and most importantly this application also has got a chatbot over here",
+      "zh": "同一個應用程式會用來執行這些操作，而且還有聊天機器人，"
+    },
+    {
+      "start": 355.839,
+      "end": 362.799,
+      "en": "which will help you perform a lot of different operations so you can see that can you get me all the shoes that you have",
+      "zh": "能做很多事，例如問「把所有鞋子列給我」，"
+    },
+    {
+      "start": 365.2,
+      "end": 373.44,
+      "en": "something like this and if I'm going to hit enter it's going to show me all the shoes that is available within this particular application again it's using the local large language model",
+      "zh": "按 Enter，就會列出可用的鞋子，仍由本機大型語言模型處理，"
+    },
+    {
+      "start": 373.44,
+      "end": 383.519,
+      "en": "that's the reason why it's a bit slower as you can see but it is not that slow as well just bringing it up and because in my cart I already have got the the motherboard that's the reason why it's",
+      "zh": "所以比較慢，但也不算太慢。因為購物車裡已有主機板，"
+    },
+    {
+      "start": 383.519,
+      "end": 387.92,
+      "en": "being the motherboard as well just in case if I wanted to go with that and I'm going to say",
+      "zh": "所以也會提到主機板，供我考慮。"
+    },
+    {
+      "start": 388.799,
+      "end": 397.2,
+      "en": "can you compare the comfort step shoe with the aero stride true something like that and if I'm",
+      "zh": "再問：「比較 Comfort Step 與 Aero Stride 鞋款。」"
+    },
+    {
+      "start": 397.2,
+      "end": 406.88,
+      "en": "going to do that comparison you should see that the large language model is going to understand what we are talking about and it's going to just bring those comparison for me look at that the",
+      "zh": "模型就會理解問題，並提供比較。"
+    },
+    {
+      "start": 406.88,
+      "end": 416.88,
+      "en": "comfort step daily walking shoe and the aero pride shoe these are all happening with my local large language model running to perform this operation the chatbot is connecting to our local",
+      "zh": "這些鞋子的比較，全部透過本機大型語言模型處理，聊天機器人連到本機"
+    },
+    {
+      "start": 416.88,
+      "end": 426.559,
+      "en": "application that's the reason why as I told you this application is a bit different but there are so many bugs in this particular application already we know that it is built because to test the",
+      "zh": "應用，所以和一般應用有些不同。不過它已知有很多錯誤，因為就是為了"
+    },
+    {
+      "start": 426.559,
+      "end": 437.519,
+      "en": "application to make a security hole so that you can understand what are the different security gaps we have so that we can use the prompt foos red teaming to to uncover those security flaws in",
+      "zh": "展示資安缺口，讓你使用 Promptfoo 紅隊測試"
+    },
+    {
+      "start": 437.519,
+      "end": 448.239,
+      "en": "the app so if you see any bug in the application it is totally normal because it is expected and it is designed that way to make it fail so that you can identify the issues and you can report it",
+      "zh": "找出弱點。看到錯誤是正常的，它刻意設計成可能失敗，方便找問題與回報，"
+    },
+    {
+      "start": 448.239,
+      "end": 457.92,
+      "en": "pretty much like close to how you do it in your organization while your application is still in mbc stage so that's what exactly this particular application is and we'll be doing a lot of",
+      "zh": "類似組織裡仍在初期開發階段的應用。"
+    },
+    {
+      "start": 457.92,
+      "end": 468.88,
+      "en": "different testing this application in this entire uh in that entire course and in this section we'll be installing the front end the back end and how to run this application like how i'm running it",
+      "zh": "整門課會做很多測試，本節先介紹前後端安裝，以及如何像這樣啟動。"
+    },
+    {
+      "start": 468.88,
+      "end": 476.15999999999997,
+      "en": "over here and make sure you have olama and you also have a powerful i mean not a very powerful",
+      "zh": "請先準備 Ollama，以及效能足夠的"
+    },
+    {
+      "start": 476.15999999999997,
+      "end": 486,
+      "en": "machine but at least a machine with 32 gig of ram and like 2 gb of like a dedicated gpu or 4 gb of",
+      "zh": "電腦。講師這裡說至少 32 GB RAM，搭配 2 GB 或 4 GB 獨立 GPU，"
+    },
+    {
+      "start": 486,
+      "end": 495.76,
+      "en": "discrete gpu to run this kind of model that's all about this particular section and i'm sure at the end of this particular section you can run this particular application like how i'm doing it",
+      "zh": "這與前面 4 GB 的說法略有不同。本節結束時，你應該能像我一樣操作。"
+    },
+    {
+      "start": 496.48,
+      "end": 502.64,
+      "en": "once again see you in our next lecture to see how things are going to be setting up from the complete ground up",
+      "zh": "下一堂會從頭介紹環境設定。"
+    }
+  ]
+}

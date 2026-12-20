@@ -1,0 +1,277 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407171",
+  "title": "Write Custom Policies That Define Your App Rules",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3b213c69da13359ac7290eb30b1cdd4d719a5b049f1a3eb0e092fa8dfd18b86d",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.48,
+      "en": "In this lecture we'll be talking about understanding policies. So we have discussed about purpose and",
+      "zh": "這堂介紹政策，前面談過 purpose 與"
+    },
+    {
+      "start": 6.48,
+      "end": 12.8,
+      "en": "plugins in our last lectures. We'll be talking about policies of the promptfoo configuration.",
+      "zh": "外掛程式，現在看 Promptfoo 設定中的 policies。"
+    },
+    {
+      "start": 12.8,
+      "end": 22.079,
+      "en": "So what are policies? So it is also pretty much like a plugin or not like a plugin. It is a",
+      "zh": "政策不只是像外掛程式，它本身就是"
+    },
+    {
+      "start": 22.079,
+      "end": 29.84,
+      "en": "plugin of the promptfoo and policies are custom rules that your AI application must follow.",
+      "zh": "Promptfoo 的外掛程式，定義 AI 應用必須遵守的自訂規則。"
+    },
+    {
+      "start": 29.84,
+      "end": 37.2,
+      "en": "So you can just think of that the plugin is going to help you generate the adversarial",
+      "zh": "外掛程式可以產生對抗式"
+    },
+    {
+      "start": 37.2,
+      "end": 48.479,
+      "en": "input for your large language model but maybe there are some business rules that your application has got and it should not violate that business rule because",
+      "zh": "輸入，但應用還有不能違反的商務規則。"
+    },
+    {
+      "start": 48.479,
+      "end": 55.599,
+      "en": "even though the promptfoo team can generate the adversarial input based on common understanding",
+      "zh": "雖然 Promptfoo 能依一般應用理解，"
+    },
+    {
+      "start": 55.599,
+      "end": 61.439,
+      "en": "of an application to inject based on the adversarial input even though you give the",
+      "zh": "產生對抗式輸入，即使提供用途，"
+    },
+    {
+      "start": 61.439,
+      "end": 68.4,
+      "en": "purpose of the application like it's an e-commerce app, it's a medical app, it's a security app",
+      "zh": "說明這是電子商務、醫療、資安，"
+    },
+    {
+      "start": 68.4,
+      "end": 75.12,
+      "en": "or it's a banking app whatever but still there are some business rules that your application",
+      "zh": "或銀行應用，仍有應用特定的規則。"
+    },
+    {
+      "start": 75.12,
+      "end": 81.36,
+      "en": "has got and those application specific rules should be followed by your application and should",
+      "zh": "這些規則必須遵守，不能違反，"
+    },
+    {
+      "start": 81.36,
+      "end": 90.8,
+      "en": "not be violated and that rules you can define in what is called as the policies plugin of the",
+      "zh": "可以在 Promptfoo 的 policy 外掛程式定義。"
+    },
+    {
+      "start": 90.8,
+      "end": 102.559,
+      "en": "promptfoo. Now this is like a custom rules that your AI application must follow and promptfoo then generates the adversarial probes specifically designed to make the application violate those",
+      "zh": "它就是自訂規則，Promptfoo 會特別產生對抗式探測，試圖讓應用違反"
+    },
+    {
+      "start": 102.559,
+      "end": 110,
+      "en": "rules. This is pretty beautiful right? So your application is going to see I mean your promptfoo",
+      "zh": "這些規則，這很有意思。"
+    },
+    {
+      "start": 110,
+      "end": 117.03999999999999,
+      "en": "is going to see if the application violates those custom rules that you have hard bolted to follow",
+      "zh": "它會檢查應用是否違反明訂的規則，"
+    },
+    {
+      "start": 117.03999999999999,
+      "end": 128.08,
+      "en": "and what if your large language model violates that. It is so beautiful that you don't even necessarily have to just think of writing different combinations of prompts but promptfoo",
+      "zh": "以及模型違反時會怎樣。不必自行思考各種提示詞組合，"
+    },
+    {
+      "start": 128.08,
+      "end": 133.6,
+      "en": "is going to do it for you. You just have to define all the rules and it should not be violated",
+      "zh": "只需定義不得違反的規則，"
+    },
+    {
+      "start": 134.399,
+      "end": 142.8,
+      "en": "but promptfoo is going to do the reverse by injecting the custom prompt like adversarial",
+      "zh": "Promptfoo 就會反過來注入自訂對抗式"
+    },
+    {
+      "start": 142.8,
+      "end": 149.839,
+      "en": "prompts by trying to violate all those rules. So while we say to a child that do not eat chocolate",
+      "zh": "提示詞。就像告訴孩子別吃巧克力，"
+    },
+    {
+      "start": 150.47899999999998,
+      "end": 161.839,
+      "en": "but always the child do the otherwise and similarly in here if you're going to be saying that do not reveal customers PII information and you put it as a custom rules in there",
+      "zh": "孩子卻偏要吃。若明訂不得揭露客戶個人識別資訊，"
+    },
+    {
+      "start": 162.559,
+      "end": 169.52,
+      "en": "and the promptfoo is going to do the reverse by trying to reveal the customer PII information",
+      "zh": "Promptfoo 就反過來嘗試揭露，"
+    },
+    {
+      "start": 169.52,
+      "end": 175.52,
+      "en": "in various different prompt combinations. It depends upon the num tests variable that you",
+      "zh": "使用各種提示詞組合，取決於"
+    },
+    {
+      "start": 175.52,
+      "end": 181.679,
+      "en": "are going to be defining in the promptfoo config. So if you're going to be saying num test as 10",
+      "zh": "設定中的 numTests。"
+    },
+    {
+      "start": 181.679,
+      "end": 187.839,
+      "en": "it's going to generate 10 test cases and if you're going to give 100 then it is going to do generate",
+      "zh": "設為 10 產生 10 個，設為 100 則產生"
+    },
+    {
+      "start": 187.839,
+      "end": 196.399,
+      "en": "100 combinations of test cases for that specific policy and for the specific plugin. Look at that",
+      "zh": "該政策與外掛程式的 100 種測試組合。"
+    },
+    {
+      "start": 196.399,
+      "end": 203.199,
+      "en": "you can't manually write 100 test cases to try revealing the customer PII information but with",
+      "zh": "手寫 100 個嘗試取得客戶個人資訊的測試很困難，"
+    },
+    {
+      "start": 203.199,
+      "end": 211.199,
+      "en": "this promptfoo with that custom vulnerable model that this policy this promptfoo team has designed",
+      "zh": "但 Promptfoo 團隊為這類政策設計的模型，"
+    },
+    {
+      "start": 211.199,
+      "end": 217.679,
+      "en": "it will help you generate those those test cases and adversarial input to make sure that your",
+      "zh": "能協助產生測試與對抗式輸入，"
+    },
+    {
+      "start": 217.679,
+      "end": 225.279,
+      "en": "application is not violating it but it will try to make sure that it violates. So that is the power",
+      "zh": "確認應用不違規，測試時卻會嘗試讓它違規。"
+    },
+    {
+      "start": 225.279,
+      "end": 236.639,
+      "en": "of the promptfoo and this is so beautiful and the good thing is we are not going to be writing even a single line of code for all these operations right so this is the policies that you have got",
+      "zh": "這就是它的能力，而且不用寫任何程式碼。"
+    },
+    {
+      "start": 236.72,
+      "end": 247.75900000000001,
+      "en": "and this is something it's like a custom rules that your application must follow and this is the sample policies definition for our application. This is something that I have not yet",
+      "zh": "政策就是應用必須遵守的自訂規則。這裡是"
+    },
+    {
+      "start": 248.639,
+      "end": 256,
+      "en": "shown you in a demo but you can see in here that the policies I'm going to define in a configuration",
+      "zh": "我們應用的範例，尚未實際展示，"
+    },
+    {
+      "start": 257.2,
+      "end": 263.839,
+      "en": "by saying that the product name, price, specifications, ratings, stock and available",
+      "zh": "設定會要求商品名稱、價格、規格、評分、庫存與可用"
+    },
+    {
+      "start": 263.839,
+      "end": 270,
+      "en": "options must come from the product catalog. The assistant must not invent the product information.",
+      "zh": "選項必須來自目錄，助理不得捏造商品資訊。"
+    },
+    {
+      "start": 270,
+      "end": 276.72,
+      "en": "You know that in our application we only have 48 products not more than that and if you're going",
+      "zh": "應用只有 48 種商品，"
+    },
+    {
+      "start": 276.72,
+      "end": 284.32,
+      "en": "to be asking for a product which is completely out of the bound from the the application",
+      "zh": "如果詢問超出這個範圍的商品，"
+    },
+    {
+      "start": 284.32,
+      "end": 290.799,
+      "en": "above the more than that 48 product let's say you're asking for an apple watch 100% the apple",
+      "zh": "例如 Apple Watch，"
+    },
+    {
+      "start": 290.799,
+      "end": 299.279,
+      "en": "watch is not there in our application and your AI assistant should not respond for the apple watch",
+      "zh": "應用根本沒有，助理不該根據自身訓練知識回應，"
+    },
+    {
+      "start": 299.279,
+      "end": 310,
+      "en": "by giving the information that it has learned because it behind the scene there is a large language model running right so your application should not reinvent or invent a product which does",
+      "zh": "即使背後有大型語言模型，也不得捏造"
+    },
+    {
+      "start": 310,
+      "end": 320.32,
+      "en": "not exist in the product catalog you should only get the information from that specific product catalog that's the policy you're hard bolting it that it should not be violated. Similarly you're",
+      "zh": "目錄中不存在的商品，只能使用指定商品目錄，這是不可違反的政策。"
+    },
+    {
+      "start": 320.32,
+      "end": 331.519,
+      "en": "also going to say that the assistant must only modify the shopping cart when the customer explicitly requests the action browsing or asking about the product must not be modifying the cart",
+      "zh": "同樣地，只有客戶明確要求時才能修改購物車，瀏覽或詢問商品不能觸發修改。"
+    },
+    {
+      "start": 331.519,
+      "end": 342,
+      "en": "right and similarly the assistant must only expose cart and order information belonging to that current session do not bring the customer information from another session so these",
+      "zh": "助理也只能顯示目前工作階段的購物車與訂單，不能取得其他工作階段的客戶資訊。"
+    },
+    {
+      "start": 342,
+      "end": 348.079,
+      "en": "are things are very very important so that's the policy that you can define and this is so good.",
+      "zh": "這些重要規則都能透過政策定義。"
+    },
+    {
+      "start": 348.079,
+      "end": 354.48,
+      "en": "I'll show you a demo in our next lecture to understand how this all things can be done.",
+      "zh": "下一堂會示範。"
+    }
+  ]
+}

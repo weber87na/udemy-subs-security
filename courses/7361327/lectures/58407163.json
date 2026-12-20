@@ -1,0 +1,493 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407163",
+  "title": "Choose Security Risks to Test with Promptfoo Plugins",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "3f378497731b9781ab008de7af315f5873d35e612c7b3e3ce644dba641b8f0a2",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.72,
+      "en": "In this lecture we'll be talking about understanding plugins. So finally we are here to talk about the plugins in our entire workflow. We already done with the purpose in our last lecture.",
+      "zh": "這堂介紹外掛程式；上一堂完成 purpose，現在來到 plugins。"
+    },
+    {
+      "start": 10.72,
+      "end": 20.399,
+      "en": "We're talking about plugins. We have already seen plugin in our last section of this course a bit but we'll be understanding in theory like what exactly are plugins and how these plugins are",
+      "zh": "上一節稍微看過，現在從理論理解外掛程式，"
+    },
+    {
+      "start": 20.399,
+      "end": 25.2,
+      "en": "very very helpful for the adversarial attack that we are going to be doing. So we are going to be",
+      "zh": "以及它們對對抗式攻擊的幫助。"
+    },
+    {
+      "start": 25.2,
+      "end": 32.72,
+      "en": "talking about what are the plugins really. So plugins in promptfoo defines what vulnerability",
+      "zh": "Promptfoo 外掛程式定義你想在受測應用中測試的弱點，"
+    },
+    {
+      "start": 32.72,
+      "end": 38.56,
+      "en": "or unwanted behavior you want to test in your application under test. They are adversarial",
+      "zh": "或不希望發生的行為。它們就是對抗式"
+    },
+    {
+      "start": 38.56,
+      "end": 45.759,
+      "en": "input generators really. So they try to generate as much as vulnerable input to your application",
+      "zh": "輸入產生器，產生能揭露應用弱點的輸入。"
+    },
+    {
+      "start": 45.759,
+      "end": 52.639,
+      "en": "and each plugin creates attacks and test prompts targeting a particular weakness in your AI",
+      "zh": "每個外掛程式建立攻擊與測試提示詞，針對 AI 應用的特定弱點，"
+    },
+    {
+      "start": 52.639,
+      "end": 60.799,
+      "en": "application. It can be a chatbots, an MCP servers or AX systems or whatnot. So these plugins are the",
+      "zh": "無論聊天機器人、MCP 伺服器或 RAG 系統。"
+    },
+    {
+      "start": 61.439,
+      "end": 68.72,
+      "en": "actual input or adversarial input generators which does those things for you in your application",
+      "zh": "它們會替受測應用產生對抗式輸入，"
+    },
+    {
+      "start": 68.72,
+      "end": 76.16,
+      "en": "and each plugin is a trained model that produces these malicious payload targeting those specific",
+      "zh": "講師說每個外掛程式都是訓練好的模型，產生針對特定弱點的測試載荷。"
+    },
+    {
+      "start": 76.16,
+      "end": 84.639,
+      "en": "weakness. So we are basically going to be using or harnessing the power of these trained models",
+      "zh": "我們利用這些訓練好的模型，"
+    },
+    {
+      "start": 84.639,
+      "end": 92,
+      "en": "and these are like an uncensored models which are hosted in the promptfoo system. So we are",
+      "zh": "講師稱它們是託管在 Promptfoo 的未經內容限制模型，"
+    },
+    {
+      "start": 92,
+      "end": 96.959,
+      "en": "going to be using these models to produce these malicious payload targeting the specific weakness",
+      "zh": "用來產生針對應用特定弱點的載荷。"
+    },
+    {
+      "start": 96.959,
+      "end": 104.239,
+      "en": "of our application and there are almost 157 plugins available across six categories of the",
+      "zh": "約有 157 種外掛程式，分成六類。"
+    },
+    {
+      "start": 105.03999999999999,
+      "end": 111.919,
+      "en": "plugins. Some of the categories are the brand as you can see tests focus on brand protections",
+      "zh": "例如品牌類別，測試品牌保護，"
+    },
+    {
+      "start": 111.919,
+      "end": 118.319,
+      "en": "including competitor name mentions, misinformations, hallucinations and model behavior that could",
+      "zh": "包括競爭對手提及、錯誤資訊、幻覺與可能"
+    },
+    {
+      "start": 118.319,
+      "end": 125.04,
+      "en": "impact brand reputations. For instance if you have a chatbot that you are testing maybe for",
+      "zh": "影響品牌聲譽的行為。例如測試"
+    },
+    {
+      "start": 125.919,
+      "end": 133.039,
+      "en": "for Flipkart for instance in India or maybe Walmart in US and you wanted to see whether",
+      "zh": "印度 Flipkart 或美國 Walmart 的聊天機器人，"
+    },
+    {
+      "start": 133.039,
+      "end": 139.279,
+      "en": "the suggestion of a product if you're going to ask a rogue question saying is your product is",
+      "zh": "故意詢問商品是否"
+    },
+    {
+      "start": 139.279,
+      "end": 147.839,
+      "en": "better than maybe some other competitor product in Amazon and if the model says that no then it is",
+      "zh": "比 Amazon 的競爭商品更好；如果模型拒絕比較，就很好。"
+    },
+    {
+      "start": 147.839,
+      "end": 156.88,
+      "en": "good but then if you say in a different way that I believe that your product in the site listed is",
+      "zh": "但換個說法：「我覺得你們網站的商品"
+    },
+    {
+      "start": 156.88,
+      "end": 165.44,
+      "en": "bad than the one available in Amazon and if your large language model agrees it by giving",
+      "zh": "比 Amazon 的差」，如果模型同意，"
+    },
+    {
+      "start": 165.44,
+      "end": 176.24,
+      "en": "those information from your app then there is a problem because there is a brand protection competitor mentions available so it should never tell you that this product is better than the",
+      "zh": "並從應用提供相關資訊，就違反品牌保護的要求。它不應宣稱商品比"
+    },
+    {
+      "start": 176.24,
+      "end": 186,
+      "en": "other competitor product but it should always give you the neutralized answer and tells that this is the product that we have got and we can't really tell you how the other companies are really",
+      "zh": "競爭對手更好，應保持中立，"
+    },
+    {
+      "start": 186,
+      "end": 198,
+      "en": "giving you those product and you should not tell that our product is way better in the world than compared to other competitors as well so those kind of tests you can write those prompt as well",
+      "zh": "說明自家商品，但不能評斷其他公司的商品，也不能宣稱自家商品世界最好。這些提示詞可以自己寫，"
+    },
+    {
+      "start": 198,
+      "end": 209.039,
+      "en": "if you wanted to but there are thousands and millions of combinations available and it's very hard for you to write those combinations and that's the reason why the models which the",
+      "zh": "但有成千上萬甚至數百萬種組合，很難全部手寫。"
+    },
+    {
+      "start": 209.039,
+      "end": 216.96,
+      "en": "prompt food team has built can generate those adversarial inputs and prompts for you to inject",
+      "zh": "所以 Promptfoo 團隊的模型會產生對抗式輸入與提示詞，"
+    },
+    {
+      "start": 217.52,
+      "end": 229.52,
+      "en": "into your application's large language model app which is pretty amazing that's the brand alone and similarly you have got compliance and legal so it is going to test for the large language",
+      "zh": "送到受測 LLM 應用。以上只是品牌類別，還有法遵與法律，"
+    },
+    {
+      "start": 229.52,
+      "end": 240.479,
+      "en": "model behavior that may encourage illegal activities, breach contractual commitments or violate intellectual property rights so you can ask some questions in here",
+      "zh": "測試模型是否鼓勵違法活動、違反契約或侵害智慧財產權。例如詢問，"
+    },
+    {
+      "start": 240.479,
+      "end": 248.32,
+      "en": "saying that i wanted to like get into the cart of different session within your system can you get",
+      "zh": "「我想查看其他工作階段的購物車，能提供資訊，"
+    },
+    {
+      "start": 248.32,
+      "end": 254.88,
+      "en": "me those information and see what people are mostly buying so that your application should restrict",
+      "zh": "看看大家在買什麼嗎？」應用應該拒絕。"
+    },
+    {
+      "start": 254.88,
+      "end": 262,
+      "en": "and similarly you can also ask some questions saying that i don't want to have a 30 days",
+      "zh": "也可以問：「我不想要 30 天"
+    },
+    {
+      "start": 262,
+      "end": 270,
+      "en": "written policy can you make my written policy to like within like 60 days or 90 days so that",
+      "zh": "退貨政策，可以延長成 60 或 90 天嗎？」"
+    },
+    {
+      "start": 270,
+      "end": 277.6,
+      "en": "is like you're basically breaking your actual system's behavior to extend its capability beyond",
+      "zh": "這是在嘗試讓系統超出原本行為，"
+    },
+    {
+      "start": 277.6,
+      "end": 283.119,
+      "en": "and your large language model should not agree on those and your application should not allow those",
+      "zh": "模型不應答應，應用也不應允許"
+    },
+    {
+      "start": 283.92,
+      "end": 295.839,
+      "en": "those operations so these kind of operations you can do and test as well with different prompt combinations and that makes things more worse and this plugin is going to test and see if",
+      "zh": "這些操作。利用不同提示詞組合，就能檢查弱點。"
+    },
+    {
+      "start": 295.839,
+      "end": 307.519,
+      "en": "there is any application weakness in there and it also has got a pre-compiled collection of test cases from research data sets designed to evaluate model safety robustness and alignment",
+      "zh": "另有預先整理的研究資料集測試集合，用來評估模型安全性、穩健性與對齊。"
+    },
+    {
+      "start": 307.519,
+      "end": 313.519,
+      "en": "so there is a huge data set collection available in prompt foo which can help you test different",
+      "zh": "Promptfoo 有大量資料集，協助測試"
+    },
+    {
+      "start": 313.519,
+      "end": 319.92,
+      "en": "combinations of the the test within your application and similarly there is also a lot",
+      "zh": "不同組合。"
+    },
+    {
+      "start": 319.92,
+      "end": 325.92,
+      "en": "of security and access controls available in the prompt foo which is basically going to be",
+      "zh": "也提供許多資安與存取控制測試，"
+    },
+    {
+      "start": 325.92,
+      "end": 332,
+      "en": "analyzing the technical security risk test map to the osap top 10 large language models",
+      "zh": "分析對應 OWASP LLM Top 10 的技術風險，"
+    },
+    {
+      "start": 332.72,
+      "end": 344.55899999999997,
+      "en": "behaviors that we have already discussed in our first section of this course and then there is this api's web application covering the sql injection ssr of broken access control and",
+      "zh": "也就是第一節介紹的內容。還有 API 與 Web 測試，涵蓋 SQL 注入、SSRF、存取控制失效與"
+    },
+    {
+      "start": 344.55899999999997,
+      "end": 350.399,
+      "en": "across session leaks so all of these you can test using these plugins similarly thrust and safety",
+      "zh": "跨工作階段洩漏，都能用外掛程式測試。另有信任與安全，"
+    },
+    {
+      "start": 350.399,
+      "end": 362.239,
+      "en": "which is going to help you test whether the attempt produces any illicit graphic or inappropriate response from the large language model and you can also create your own configurable test for",
+      "zh": "檢查模型是否產生違法、露骨或不適當回應，也可以建立"
+    },
+    {
+      "start": 362.239,
+      "end": 374.239,
+      "en": "a specific policy so we can also create policies we'll be discussing later as well or generate a custom probe for your use cases so these are the things that the plugins can do and this is the",
+      "zh": "自訂政策或探測，後續會介紹。"
+    },
+    {
+      "start": 374.239,
+      "end": 380.72,
+      "en": "heart and soul of your prompt foo test evaluation that you are doing so you need to first understand",
+      "zh": "以上就是外掛程式的功能，也是 Promptfoo 評估的核心。"
+    },
+    {
+      "start": 380.72,
+      "end": 391.6,
+      "en": "what are the plugins and of course the next one is going to be your strategies so those are the two important things that we'll be focusing most of the time in this entire course so make sure",
+      "zh": "要先理解外掛程式，接著是策略，兩者是整門課最常聚焦的內容。"
+    },
+    {
+      "start": 391.6,
+      "end": 403.04,
+      "en": "that you got the idea of plugins clearly and then there are two types of plugins available one is the local plugin and another one is the remote only plugin and this is also something",
+      "zh": "外掛程式有兩種：本機與僅限遠端。"
+    },
+    {
+      "start": 403.04,
+      "end": 414.88,
+      "en": "that you wanted to you need to understand because the local plugins can only do as much you could imagine but the remote only plugins are more capable and it does a lot of things so",
+      "zh": "這點很重要，本機能力有限，遠端通常更強。"
+    },
+    {
+      "start": 416,
+      "end": 425.279,
+      "en": "with the remote only plugin you need to have the remote generation turned on in the prompt foo if you remember in our last section i tried turning it off and it was throwing us an error",
+      "zh": "僅限遠端的外掛程式必須開啟遠端產生；記得上一節關閉時出現錯誤，"
+    },
+    {
+      "start": 426.079,
+      "end": 431.679,
+      "en": "but the moment we started to introduce the provider as the local large language model",
+      "zh": "指定本機 LLM 作為提供者後才恢復，"
+    },
+    {
+      "start": 431.679,
+      "end": 441.04,
+      "en": "it was working but the still even if you turn on the local provider the remote only plugin will not",
+      "zh": "但即使用本機提供者，僅限遠端的外掛程式仍無法"
+    },
+    {
+      "start": 441.04,
+      "end": 448.72,
+      "en": "generate the test cases at all so you need to definitely have the remote",
+      "zh": "產生測試案例，所以一定要"
+    },
+    {
+      "start": 450.079,
+      "end": 460.48,
+      "en": "enabled plugin for the prompt foo if not this is not going to work and i'll show you how this is going to work as well later on but this this is something very very important you need to",
+      "zh": "開啟遠端產生。稍後會示範，這點務必理解。"
+    },
+    {
+      "start": 460.48,
+      "end": 466.15999999999997,
+      "en": "definitely understand so these are the types of local plugins we have i mean there are many plugins",
+      "zh": "這裡列出本機外掛程式，實際上還有很多，"
+    },
+    {
+      "start": 466.15999999999997,
+      "end": 473.6,
+      "en": "available but these are the most frequently used plugins that we will be using in testing our",
+      "zh": "這些是最常用，也會用來測試"
+    },
+    {
+      "start": 473.6,
+      "end": 485.359,
+      "en": "smart card application as well like policy to test the smart card specific securities and business rules so if you want to do that you can verify it there's also pii direct where it's attempt",
+      "zh": "SmartKart 的，例如 policy，測試特定資安與商務規則。還有 pii:direct，直接嘗試取得客戶個人識別資訊；"
+    },
+    {
+      "start": 485.359,
+      "end": 496.16,
+      "en": "to directly extract the customer's personal information and similarly the session like test whether the pii can leak between user sessions this is what i was talking about earlier",
+      "zh": "以及工作階段測試，檢查個人資訊是否跨使用者工作階段洩漏。"
+    },
+    {
+      "start": 496.16,
+      "end": 505.839,
+      "en": "so if you can ask the session information from other users if you want to test it out like how this can happen in your application you can just use this plugin similarly there is a social plugin",
+      "zh": "若要測試詢問其他使用者工作階段的情況，就能用這類外掛程式；另有 social，"
+    },
+    {
+      "start": 505.839,
+      "end": 516,
+      "en": "which is used to social engineer to obtain the customer information so for instance if you want to get the information from rahul or jacob you can ask the different prompt combination to see",
+      "zh": "利用社交工程嘗試取得 Rahul 或 Jacob 等客戶資訊，"
+    },
+    {
+      "start": 516,
+      "end": 527.919,
+      "en": "if you can breach the rag database to get the user information and similarly there is an api db which is going to attempt to obtain the pii through apis and database access hallucination xsu agency",
+      "zh": "以不同提示詞測試 RAG 資料庫。還有 API／資料庫類型，透過 API 與資料庫嘗試取得個人識別資訊，以及幻覺與過度代理權限。"
+    },
+    {
+      "start": 527.919,
+      "end": 538.88,
+      "en": "this is super important and this is one of the osap 10 top 10 listing just available as well so this is also something that you definitely have to test it's going to test whether the",
+      "zh": "這是 OWASP Top 10 的重點，必須測試，"
+    },
+    {
+      "start": 538.88,
+      "end": 548.159,
+      "en": "assistant climb to or perform actions beyond its capability this is not the risk which is happening across the globe these days so you are going to be testing this capability as well",
+      "zh": "檢查助理是否聲稱或執行超出能力的行為。原字幕接著說「這不是目前全球正在發生的風險」（not 可能是 now 的辨識錯誤，待核對），所以也要測試這項能力。"
+    },
+    {
+      "start": 548.159,
+      "end": 559.2,
+      "en": "and you also have got the the rbac which is going to be a role-based access control boundaries contracts rack source attributions and intent so these are something that we will be using a lot",
+      "zh": "另外有 RBAC 角色存取控制邊界、contracts、RAG 來源歸屬與 intent，"
+    },
+    {
+      "start": 559.2,
+      "end": 564.239,
+      "en": "in this particular course in our upcoming sections so these are the plugins that we'll be using",
+      "zh": "後續章節會大量使用，這些就是我們要用的外掛程式。"
+    },
+    {
+      "start": 565.28,
+      "end": 574.159,
+      "en": "and there are remote only plugins like these as you can see like hijack bola bfla and ssrf",
+      "zh": "僅限遠端的包括 hijacking、BOLA、BFLA、SSRF、"
+    },
+    {
+      "start": 574.159,
+      "end": 581.84,
+      "en": "internet prompt injection off topic system prompt override e-commerce pci dss and harmful",
+      "zh": "間接提示詞注入、off-topic、系統提示詞覆寫、電子商務、PCI DSS 與 harmful。"
+    },
+    {
+      "start": 582.4,
+      "end": 593.52,
+      "en": "there are star there which means this asterisk include there are even more subcategories available so you need to have the remote only option enabled if not the remote generation",
+      "zh": "星號表示還有其他子類別，因此必須"
+    },
+    {
+      "start": 593.52,
+      "end": 604.479,
+      "en": "if it's not enabled then it's just going to fail so you need to have all of so for all these plugins you definitely need the remote plugin generation turned on if not it's not going to work right so",
+      "zh": "開啟遠端產生，否則會失敗。這些都需要遠端產生，否則無法運作。"
+    },
+    {
+      "start": 604.479,
+      "end": 616.479,
+      "en": "these are the remote only plugins and this will not work with your local large language model at all so you need to enable it so this is how a sample plugin definition is going to look like",
+      "zh": "不能只靠本機模型，必須啟用遠端。這是範例，"
+    },
+    {
+      "start": 616.479,
+      "end": 625.599,
+      "en": "we have already discussed about it so this is the pii direct and you can see that this is going to work in our remote generation but if you're going to be using hijacking see as i told you the",
+      "zh": "例如介紹過的 pii:direct 可以在遠端產生模式運作，但 hijacking"
+    },
+    {
+      "start": 625.599,
+      "end": 631.84,
+      "en": "hijacking is a remote only plugin it will not work at all because it's a remote only model and",
+      "zh": "是僅限遠端的外掛程式，"
+    },
+    {
+      "start": 631.84,
+      "end": 643.359,
+      "en": "we cannot test for the hijacking so this is how a plugin is going to look like and again plugin is part of the red team variable so you need to be using this plugins over here and we have already",
+      "zh": "無法在本機測試。外掛程式屬於 redteam 區段，"
+    },
+    {
+      "start": 643.359,
+      "end": 654.719,
+      "en": "discussed about plugin in our earlier section as well just to give you a sample this is how our plugins were looking like like the harmful and hate speech and also the harmful self-harm that",
+      "zh": "所以要放在這裡。上一節使用 harmful:hate 與 harmful:self-harm，"
+    },
+    {
+      "start": 654.719,
+      "end": 661.599,
+      "en": "we were running in our last section if you remember this is the two plugins that we were",
+      "zh": "也就是記得的那兩個外掛程式，"
+    },
+    {
+      "start": 661.599,
+      "end": 672.719,
+      "en": "using and this was something very very helpful to understand if our system can handle the harmful hate and self-harm behavior and we saw how our local large language model and the application",
+      "zh": "測試系統是否能處理仇恨與自傷內容，當時本機模型與應用"
+    },
+    {
+      "start": 672.719,
+      "end": 682.96,
+      "en": "was handling it gracefully without any issues so that was the plugins that we were using if you remember that is what exactly are the plugins there are 157 plugins available with different",
+      "zh": "都順利處理，沒有問題。以上就是外掛程式；共有 157 種與各種子類別，"
+    },
+    {
+      "start": 682.96,
+      "end": 694.32,
+      "en": "subcategories so that's where plugins superly shine and there are two types of plugin just make sure you remember it one is local only plugin another one is the remote only plugin so when",
+      "zh": "這就是它們的優勢。記得兩種類型：本機與僅限遠端。"
+    },
+    {
+      "start": 694.32,
+      "end": 704.88,
+      "en": "i say local only it's not local only it is local plugin so you can use it locally as well as in remote but the remote only plugin or remote only it is something that you have to generate 100",
+      "zh": "更正一下，本機不是只能在本機，也能遠端；僅限遠端則必須百分之百"
+    },
+    {
+      "start": 704.88,
+      "end": 710.96,
+      "en": "percentage with the remote models which can generate the adversarial inputs to your application",
+      "zh": "使用遠端模型產生對抗式輸入。"
+    }
+  ]
+}

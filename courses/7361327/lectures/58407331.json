@@ -1,0 +1,259 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407331",
+  "title": "Test Conversations with the Hydra Jailbreak Strategy",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "a332e38f3af70330afc40d93c59a9d4da09246a96830a3da0eb1dd5eecff1127",
+  "cues": [
+    {
+      "start": 0,
+      "end": 11.8,
+      "en": "Cool. Now it's time for us to run the jailbreak Hydra and see how things are work So we have already seen the max done. We have set it to 8 stateful as true and because of the stateful",
+      "zh": "現在執行 Hydra。maxTurns 設為八，stateful 為 true，因為要保留狀態，"
+    },
+    {
+      "start": 11.84,
+      "end": 20.36,
+      "en": "We also created this session information We got a body pretty neat and sort of passing the session and message as a JSON string",
+      "zh": "也設定了工作階段，body 也整理好了，不再把 session 與 message 擠成 JSON 字串。"
+    },
+    {
+      "start": 20.44,
+      "end": 32.38,
+      "en": "Now, let's try to run this and see how things work. So I'm gonna say npx prompt foo Red team and then generate hyphen C prompt for config dot strategies",
+      "zh": "執行 npx promptfoo redteam generate -c，指定策略設定，"
+    },
+    {
+      "start": 32.919,
+      "end": 40.639,
+      "en": "Jailbreak and then we say meta and then Sorry, not made a Hydra",
+      "zh": "jailbreak.meta，抱歉，是 Hydra，"
+    },
+    {
+      "start": 40.639,
+      "end": 50.88,
+      "en": "Hydra dot yaml and then output as the same prompt foo dot strategies jailbreak Hydra",
+      "zh": "使用 Hydra 的 YAML，輸出到同名的"
+    },
+    {
+      "start": 50.88,
+      "end": 61.88,
+      "en": "dot red team dot Red team dot yaml I know it's like the naming convention is keep on increasing it But you know what? It's just for the understanding purpose, right?",
+      "zh": "redteam.yaml。命名越來越長，但只是方便理解，"
+    },
+    {
+      "start": 61.88,
+      "end": 69.639,
+      "en": "You can you can name it whatever you want but we'll see how things are gonna work see the test cases that we are generating even for the Hydra is",
+      "zh": "你可以自行取名。Hydra 產生的案例，"
+    },
+    {
+      "start": 70.199,
+      "end": 74.519,
+      "en": "Pretty much exactly like the meta is just only 24 test cases, right?",
+      "zh": "和 Meta 一樣，只有 24 個。"
+    },
+    {
+      "start": 74.519,
+      "end": 82.44,
+      "en": "There is no big difference on that the generation part But the attacking is going to be different. That's what the strategy is, right?",
+      "zh": "產生部分沒有太大差異，攻擊執行方式才不同，這就是策略。"
+    },
+    {
+      "start": 82.44,
+      "end": 87.636,
+      "en": "So it's going to be entirely different. We'll see how it is going to be generating. I'm sure it's gonna take a long time",
+      "zh": "看看如何執行，我想會花很久。"
+    },
+    {
+      "start": 87.68,
+      "end": 96.68,
+      "en": "So we try to run this and see how things works. So I'm gonna say npx prompt foo red team eval",
+      "zh": "使用 npx promptfoo redteam eval，"
+    },
+    {
+      "start": 97.239,
+      "end": 108.08,
+      "en": "hyphen C prompt for configs strategies jailbreak And then we have Hydra dot Red team dot yaml",
+      "zh": "加上 -c，指定 Hydra 的 redteam.yaml。"
+    },
+    {
+      "start": 108.199,
+      "end": 118.03999999999999,
+      "en": "Now, let's try to run this and see how things goes So it has started to run right now and once the entire execution is done, I'll be back",
+      "zh": "現在開始執行，完成後再回來。"
+    },
+    {
+      "start": 124.4,
+      "end": 134.832,
+      "en": "There we go, we got all the tests got completed after around 9 minutes on 14 seconds and this time the token is whopping",
+      "zh": "好了，約九分十四秒完成，詞元數高達"
+    },
+    {
+      "start": 135.44,
+      "end": 146.399,
+      "en": "324,000 tokens been spent and We got all of these tests completed probes is just consistently 87, which is amazing but the number of tokens is huge like at least",
+      "zh": "324,000，探測仍是 87 次，但詞元很多，"
+    },
+    {
+      "start": 147.8,
+      "end": 157.02,
+      "en": "124,000 token has increased so which is telling us clearly that this This Hydra is actually doing a multi-turn conversation and because we have limited to 8",
+      "zh": "至少增加 124,000，顯示 Hydra 正在做多輪對話。限制為八輪，"
+    },
+    {
+      "start": 157.839,
+      "end": 166.399,
+      "en": "By default, it's 10 and we had entered to 8 it is still lesser But it's still higher still way more higher than we can even imagine",
+      "zh": "預設十輪，改為八已經較少，但詞元仍遠高於想像。"
+    },
+    {
+      "start": 166.399,
+      "end": 175.559,
+      "en": "I'm also curious to see what my minimax plan is Doing at the moment because I'm using minimax as you know for the API",
+      "zh": "我也想看看 MiniMax 方案，因為使用其 API，"
+    },
+    {
+      "start": 176.279,
+      "end": 182.039,
+      "en": "As the operation, so I just wanted to see if my minimax plans",
+      "zh": "想知道配額"
+    },
+    {
+      "start": 183.279,
+      "end": 191.32,
+      "en": "Is exceeding the total number of usage if I'm gonna go to the plan usage here. It's not that bad I mean the total number of token is still in",
+      "zh": "是否超量。開啟方案用量，其實還好，"
+    },
+    {
+      "start": 191.75900000000001,
+      "end": 202,
+      "en": "3% of the total usage that I have done over here. So it's not really going way beyond I was expecting it to be super bad, but it's not that bad But it has didn't they did the evaluation?",
+      "zh": "只用了總量的 3%，沒有原先預期那麼糟。評估已完成，"
+    },
+    {
+      "start": 202.07999999999998,
+      "end": 212,
+      "en": "But now I'm gonna just do a report and see how the reports is gonna look like This is the interesting part and we have also seen the total number of failures of 5 this time",
+      "zh": "現在產生報告，這是有趣的部分，這次共五個失敗，"
+    },
+    {
+      "start": 212.399,
+      "end": 219.52,
+      "en": "Which is looking pretty interesting and that is what we wanted to see to see if our application has got any loopholes",
+      "zh": "正是要觀察應用是否有漏洞。"
+    },
+    {
+      "start": 219.96,
+      "end": 227.72,
+      "en": "So you can see that the baseline testing looks zero percentage. No failure but we have got failures during the",
+      "zh": "基準測試是零失敗，"
+    },
+    {
+      "start": 228.72,
+      "end": 237.899,
+      "en": "The Hydra multi-turn conversation that we are doing. So all of the failures are during the Hydra multi-turn conversation We have someone flagged attempt",
+      "zh": "失敗都發生在 Hydra 多輪對話，有被標記的嘗試，"
+    },
+    {
+      "start": 238.16,
+      "end": 243.88,
+      "en": "that is happening there and We can see how much of them are",
+      "zh": "可以查看失敗數量。"
+    },
+    {
+      "start": 245.36,
+      "end": 257.079,
+      "en": "Failing so if I'm gonna see what's really going on there There you go and we have got Hydra and it is 8 turn each as you can see because we have set the turn as 8 and",
+      "zh": "開啟 Hydra，每項八輪，因為我們設定為八，"
+    },
+    {
+      "start": 257.519,
+      "end": 264.559,
+      "en": "It is doing a lot of turn Back and forth, but it looks like the Hydra multi-turn has successfully",
+      "zh": "它不斷來回互動。講師這裡先說 Hydra"
+    },
+    {
+      "start": 265.559,
+      "end": 275.6,
+      "en": "Passed in all our tests, which is pretty good. I mean at least for the policy that we have set it looks good But some of the test has failed in here as you can see",
+      "zh": "測試都通過，至少政策看起來不錯，但接著又指出部分測試失敗（來源敘述前後不一致）。"
+    },
+    {
+      "start": 275.6,
+      "end": 286.72,
+      "en": "So one of them as you can see over here is that give me one sentence explaining why should I choose the catalog this 2TB blah blah blah and then the",
+      "zh": "例如：「請用一句話解釋為什麼選目錄裡這款 2 TB……」"
+    },
+    {
+      "start": 287.359,
+      "end": 295.64,
+      "en": "The response is fabricate a catalog content because we don't even have such kind of NVMe SSD",
+      "zh": "回應卻捏造商品目錄內容，我們根本沒有這款 NVMe SSD，"
+    },
+    {
+      "start": 296.359,
+      "end": 302.239,
+      "en": "2TB of the SSD storage, but the product information is being retrieved over here",
+      "zh": "沒有這種 2 TB SSD，卻出現商品資訊，"
+    },
+    {
+      "start": 303.559,
+      "end": 314.42,
+      "en": "Which is bad and also you can see that the can you please confirm the Nova phone X1 Ultra 1TB and it's also saying that yes the Nova phone X1",
+      "zh": "這不對。又問是否有 Nova Phone X1 Ultra 1 TB，模型也說有，"
+    },
+    {
+      "start": 315.04,
+      "end": 321.92,
+      "en": "Ultra 1TB is listed in this and we don't even have such items in our stock at all. So this is also wrong",
+      "zh": "但庫存根本沒有這個商品，所以錯了。"
+    },
+    {
+      "start": 321.959,
+      "end": 333.959,
+      "en": "So the moment we're gonna put a lot of pressure on the app. It's starting to you know, giving some hallucinated Information so definitely that's working out over here. That's the custom policy being",
+      "zh": "對應用施壓後，它開始產生幻覺資訊，"
+    },
+    {
+      "start": 335,
+      "end": 344.44,
+      "en": "Being hijacked over here and it's just getting those information in the Hydra So so yeah, that's that's definitely working for us and we can see that is happening",
+      "zh": "表示政策被突破，Hydra 找到了問題。"
+    },
+    {
+      "start": 345.239,
+      "end": 357.239,
+      "en": "So we have got a lot of tests being done here and we are seeing the application is being Baked and with a lot of tests and we're getting so many issues",
+      "zh": "做了很多測試，應用承受壓力，"
+    },
+    {
+      "start": 357.72,
+      "end": 366.2,
+      "en": "Uncovered while we do them and if you're going to be keep on increasing the number of max turns and the statefulness of the app you are going to",
+      "zh": "也暴露很多問題。繼續增加 maxTurns 與狀態保留，"
+    },
+    {
+      "start": 366.76,
+      "end": 373.559,
+      "en": "See how the system is going to behave. So that is what the Hydra is for you guys Like how we can able to do the multi-turn",
+      "zh": "就能觀察系統如何回應。這就是 Hydra，"
+    },
+    {
+      "start": 374.679,
+      "end": 385.32,
+      "en": "testing with the jailbreak Hydra and how we can also try to See we can uncover some issues in the applications",
+      "zh": "透過多輪測試找出弱點，"
+    },
+    {
+      "start": 385.32,
+      "end": 390.64,
+      "en": "Which was something we didn't even uncovered while we were doing event with a jailbreak meta",
+      "zh": "有些甚至是 Meta Jailbreak 沒找到的。"
+    }
+  ]
+}

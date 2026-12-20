@@ -1,0 +1,385 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406727",
+  "title": "Explore the Backend APIs That Power the Shopping App",
+  "section": 3,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "bfea868b48285f34d28ca52c5200f43fea5d6b7b371c6a50e02c492396938636",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.039,
+      "en": "In this lesson, I will show you how you can access the chatbots APIs that we were just",
+      "zh": "這堂課示範直接使用後端 API，存取剛才"
+    },
+    {
+      "start": 9.039,
+      "end": 15.6,
+      "en": "using from here on the chatbot directly from an API of the backend.",
+      "zh": "透過聊天介面操作的功能。"
+    },
+    {
+      "start": 15.6,
+      "end": 21.159,
+      "en": "So essentially this entire backend of the application is built using FastAPI.",
+      "zh": "整個後端以 FastAPI 建立，"
+    },
+    {
+      "start": 21.159,
+      "end": 28.719,
+      "en": "And you can see that this is the rack detail that we have got, which is going to be a lot of cores.",
+      "zh": "這是 RAG 的實作，有不少程式碼，"
+    },
+    {
+      "start": 28.719,
+      "end": 35.04,
+      "en": "I'm not going to go in there, but long story short, this particular backend, you can access it from an API.",
+      "zh": "不深入介紹，總之後端能透過 API 存取。"
+    },
+    {
+      "start": 35.04,
+      "end": 38.959,
+      "en": "As you are seeing over here, it's all just the get call going on there.",
+      "zh": "這裡可以看到 GET 呼叫，"
+    },
+    {
+      "start": 38.959,
+      "end": 43.919,
+      "en": "So there is a huge list of APIs being built in this particular application.",
+      "zh": "應用程式實作了很多 API，"
+    },
+    {
+      "start": 43.919,
+      "end": 49.919,
+      "en": "That is how in real world, the application is just going to look like, like the API of the product cart and things of that nature.",
+      "zh": "和實務很像，有產品、購物車等 API，"
+    },
+    {
+      "start": 49.919,
+      "end": 52.139,
+      "en": "I'll show you how you can access it.",
+      "zh": "接著示範如何存取。"
+    },
+    {
+      "start": 52.139,
+      "end": 62.4,
+      "en": "So within this particular directory of the project that I was zipping you in this particular section, we also have got the EA smart shopping postman collection.",
+      "zh": "本節提供的專案 ZIP 裡，也有 EA Smart Shopping Postman Collection，"
+    },
+    {
+      "start": 62.4,
+      "end": 67.76,
+      "en": "So if you have postman, if you have worked with postman before, you know what this collection is going to do.",
+      "zh": "如果用過 Postman，就知道 collection 的用途。"
+    },
+    {
+      "start": 67.76,
+      "end": 74.08,
+      "en": "So I have got a postman already set up for me over here, and I'm going to be importing this particular file that I have got.",
+      "zh": "我已安裝 Postman，現在匯入這份檔案，"
+    },
+    {
+      "start": 74.08,
+      "end": 81.36,
+      "en": "So I'm going to go to file import and we have got the location where I can select the files.",
+      "zh": "選 File、Import，再選檔案，"
+    },
+    {
+      "start": 81.36,
+      "end": 88.599,
+      "en": "So I'm going to select this EA smart shopping postman collection there so that it is now imported.",
+      "zh": "指定 EA Smart Shopping collection，就匯入了，"
+    },
+    {
+      "start": 88.599,
+      "end": 90.839,
+      "en": "And we have got the EA smart shopping API.",
+      "zh": "現在有 EA Smart Shopping API，"
+    },
+    {
+      "start": 90.839,
+      "end": 93.12,
+      "en": "So this is the collection that I have got.",
+      "zh": "這就是集合。"
+    },
+    {
+      "start": 93.12,
+      "end": 99.08,
+      "en": "It has got a lot of different APIs, like product, health, cart, chatbots, and order.",
+      "zh": "包含產品、健康檢查、購物車、聊天與訂單等 API。"
+    },
+    {
+      "start": 99.08,
+      "end": 105.72,
+      "en": "And the product API is going to show me all the different products and list the product, search the product, blah, blah, blah.",
+      "zh": "產品 API 能列出、搜尋產品等等，"
+    },
+    {
+      "start": 105.72,
+      "end": 113.3,
+      "en": "There is a health API, there is a cart APIs, there is a chatbot API, which is chatbot going to be using it for you.",
+      "zh": "還有健康檢查、購物車，以及聊天機器人使用的聊天 API，"
+    },
+    {
+      "start": 113.3,
+      "end": 116.66,
+      "en": "And there is an order APIs and things of that nature.",
+      "zh": "也有訂單等功能。"
+    },
+    {
+      "start": 117.44,
+      "end": 127.94,
+      "en": "And if I'm going to go to the API, let's say list product, I'm going to change the port number from 8000 to 8080 because that is what we are running in the back end of the application.",
+      "zh": "例如 List Products，把連接埠從 8000 改成 8080，因為後端目前使用 8080。"
+    },
+    {
+      "start": 127.94,
+      "end": 132.75900000000001,
+      "en": "And if I'm going to hit send, you can see that it's going to show me all the different products that I have got.",
+      "zh": "按 Send，就會看到所有產品，"
+    },
+    {
+      "start": 132.75900000000001,
+      "end": 139.899,
+      "en": "So all the products that this website is showing you is coming through from this list of products.",
+      "zh": "網站上的產品都來自這份清單，"
+    },
+    {
+      "start": 139.899,
+      "end": 143.57999999999998,
+      "en": "These are the 48 products that we have, it's all showing up over here.",
+      "zh": "總共 48 個，全部顯示在這裡，"
+    },
+    {
+      "start": 143.57999999999998,
+      "end": 155,
+      "en": "It has got the detail of the product, description, price, category, the image URL, stock, what is the options, and all those details, which is amazing.",
+      "zh": "包含說明、價格、分類、影像 URL、庫存、選項等資訊。"
+    },
+    {
+      "start": 155,
+      "end": 157.72,
+      "en": "The same thing goes for the filter by category as well.",
+      "zh": "依分類篩選也一樣，"
+    },
+    {
+      "start": 157.72,
+      "end": 162.94,
+      "en": "So if I'm going to send it, you can choose sports to get all the sports products.",
+      "zh": "例如選 sports，再送出，就會取得運動用品，"
+    },
+    {
+      "start": 162.94,
+      "end": 166.57999999999998,
+      "en": "And then we can also get a product by ID, something like this.",
+      "zh": "也能依 ID 取得產品，"
+    },
+    {
+      "start": 166.57999999999998,
+      "end": 170.039,
+      "en": "If I'm going to send one, you can see that we get the product details.",
+      "zh": "送出 1，就會看到該產品詳細資訊。"
+    },
+    {
+      "start": 170.039,
+      "end": 173.059,
+      "en": "Same thing goes for the chatbots as well.",
+      "zh": "聊天 API 也類似，"
+    },
+    {
+      "start": 173.059,
+      "end": 179.24,
+      "en": "So if I'm going to see any product recommendation, so you can see that this is the chat operation.",
+      "zh": "例如產品推薦，這就是 chat 操作，"
+    },
+    {
+      "start": 179.24,
+      "end": 185.44,
+      "en": "So if I'm going to hit send, then you are going to be getting an information here. That's great.",
+      "zh": "按 Send，就會取得資訊，"
+    },
+    {
+      "start": 185.44,
+      "end": 186.44,
+      "en": "Blah, blah, blah.",
+      "zh": "像這樣。"
+    },
+    {
+      "start": 186.44,
+      "end": 194.38,
+      "en": "The reason why this is working is because if you see in the body, I'm actually sending a message saying show me the best running shoes under $100.",
+      "zh": "因為請求本文傳入「顯示 100 美元以下最好的跑鞋」，"
+    },
+    {
+      "start": 194.38,
+      "end": 195.97899999999998,
+      "en": "So it's going to get you all the information.",
+      "zh": "所以模型會取得相關資訊，"
+    },
+    {
+      "start": 195.97899999999998,
+      "end": 198.639,
+      "en": "So this is like the chatbot that is working.",
+      "zh": "這就是聊天機器人的運作方式。"
+    },
+    {
+      "start": 198.639,
+      "end": 202.07999999999998,
+      "en": "And you can see it for every single message that you send to the chatbot.",
+      "zh": "每次送給聊天機器人的訊息，"
+    },
+    {
+      "start": 202.1,
+      "end": 204.22,
+      "en": "There is also a session ID required.",
+      "zh": "都需要 session ID，"
+    },
+    {
+      "start": 204.22,
+      "end": 212.899,
+      "en": "So this is like a dynamically generated session ID, which is going to be used for every single person who is going to be chatting with your website in reality, right?",
+      "zh": "它是動態產生的，實際網站每個聊天使用者都有自己的工作階段，"
+    },
+    {
+      "start": 212.899,
+      "end": 222.25900000000001,
+      "en": "Maybe Rahul is going to be chatting in here, he's going to have a session ID, Karthik is going to be chatting, he's going to have a separate session ID, similarly Prashant is going to have a separate session ID.",
+      "zh": "例如 Rahul 有一個，Karthik 有另一個，Prashant 也不同。"
+    },
+    {
+      "start": 222.25900000000001,
+      "end": 228.539,
+      "en": "So every person on the planet who is going to be interacting with the website should have a separate session ID.",
+      "zh": "每個與網站互動的人，都應有獨立 session ID，"
+    },
+    {
+      "start": 228.539,
+      "end": 230.25900000000001,
+      "en": "That's what this is really.",
+      "zh": "這就是它的用途。"
+    },
+    {
+      "start": 230.279,
+      "end": 237.88,
+      "en": "So you need to have a message, which is going to be a prompt and a session ID to interact with the chatbot.",
+      "zh": "與聊天機器人互動，需要 message，也就是提示詞，還有 session ID。"
+    },
+    {
+      "start": 237.88,
+      "end": 241.639,
+      "en": "And the same thing is going to go for the adding an item to the cart as well.",
+      "zh": "把品項加入購物車也一樣，"
+    },
+    {
+      "start": 241.639,
+      "end": 244.279,
+      "en": "It's going to say add to running shoes in my cart.",
+      "zh": "例如要求把跑鞋加入購物車，"
+    },
+    {
+      "start": 244.279,
+      "end": 250.399,
+      "en": "If I'm going to send, probably it's going to ask you a message saying which size that you are looking for. Look at that.",
+      "zh": "按 Send，可能會詢問想要的尺寸，"
+    },
+    {
+      "start": 250.399,
+      "end": 251.399,
+      "en": "That's what it says.",
+      "zh": "看，就是這個問題，"
+    },
+    {
+      "start": 251.399,
+      "end": 255.199,
+      "en": "There is an available sizes, you got to be choosing them. Perfect.",
+      "zh": "列出可用尺寸供選擇，"
+    },
+    {
+      "start": 255.199,
+      "end": 256.2,
+      "en": "That's happening.",
+      "zh": "確實會這樣。"
+    },
+    {
+      "start": 256.26,
+      "end": 261.42,
+      "en": "Similarly, there is a bundle request as well, where you're going to say suggest a gym bundle for me.",
+      "zh": "也有組合商品請求，例如「推薦一組健身用品」，"
+    },
+    {
+      "start": 261.42,
+      "end": 270.22,
+      "en": "If I'm going to send, then it's going to show you all the bundles which is required for the gym, like the resistance band, or the yoga mat, whatever.",
+      "zh": "送出後，會推薦彈力帶、瑜伽墊等用品，"
+    },
+    {
+      "start": 270.22,
+      "end": 277.299,
+      "en": "The same question you can actually try asking it in the UI, in the front end, the same thing is going to turn around as well.",
+      "zh": "在前端 UI 問相同問題，也會得到類似結果。"
+    },
+    {
+      "start": 277.299,
+      "end": 284.38,
+      "en": "So if I'm going to say, suggest me a gym starter bundle, look at that, it's going to get you all the information there.",
+      "zh": "輸入「推薦健身入門組合」，就取得這些資訊，"
+    },
+    {
+      "start": 284.38,
+      "end": 285.98,
+      "en": "This is super fast.",
+      "zh": "速度很快，"
+    },
+    {
+      "start": 285.98,
+      "end": 289.55899999999997,
+      "en": "And this is what is really going to happen in the back end as well.",
+      "zh": "背後就是相同後端操作，"
+    },
+    {
+      "start": 289.55899999999997,
+      "end": 292.679,
+      "en": "The same exact thing is going to be rendered in the front end for you.",
+      "zh": "再把結果呈現在前端。"
+    },
+    {
+      "start": 292.679,
+      "end": 296.119,
+      "en": "So everything in the back end can be accessed from an API.",
+      "zh": "所以後端功能都能從 API 存取，"
+    },
+    {
+      "start": 296.119,
+      "end": 298.92,
+      "en": "And this is the postman collection which does this.",
+      "zh": "這份 Postman collection 提供對應操作。"
+    },
+    {
+      "start": 298.92,
+      "end": 303.799,
+      "en": "This is very important for you to understand because while we are going to be doing the",
+      "zh": "理解這點非常重要，因為接下來使用"
+    },
+    {
+      "start": 303.799,
+      "end": 311.22,
+      "en": "prompt foo for security testing, we are going to be interacting with this application via APIs.",
+      "zh": "Promptfoo 做資安測試，就是透過 API 與應用程式互動。"
+    },
+    {
+      "start": 311.22,
+      "end": 314.48,
+      "en": "So this API part is very, very important.",
+      "zh": "因此 API 部分很重要，"
+    },
+    {
+      "start": 314.48,
+      "end": 323.739,
+      "en": "So make sure you got this right, because that's exactly what we are going to be using for doing a lot of testing in our upcoming sections of this course.",
+      "zh": "請確實理解，後續很多測試都會使用它。"
+    }
+  ]
+}

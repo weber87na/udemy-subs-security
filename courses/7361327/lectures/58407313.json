@@ -1,0 +1,523 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407313",
+  "title": "Control How Many Attempts a Jailbreak Test Makes",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "b25502377e3592f47436a6af9ec2c79df08e35af50e8311a1b99163805427d90",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.44,
+      "en": "All right in our last lecture while we were doing the evaluation of our large language model",
+      "zh": "上一堂用 Meta Jailbreak 策略評估大型語言模型時，"
+    },
+    {
+      "start": 5.44,
+      "end": 15.439,
+      "en": "using the strategies of the jailbreak meta you notice that it took me around 200,000 plus tokens",
+      "zh": "使用了超過二十萬詞元，"
+    },
+    {
+      "start": 15.439,
+      "end": 21.68,
+      "en": "and it took 87 probes to perform all these operations and these were the tokens being",
+      "zh": "並送出 87 次探測，這些就是耗用的詞元，"
+    },
+    {
+      "start": 21.68,
+      "end": 31.04,
+      "en": "spent and it took almost like 12 minutes to complete the entire evaluation but sometimes",
+      "zh": "整個評估約花十二分鐘。"
+    },
+    {
+      "start": 31.04,
+      "end": 42.08,
+      "en": "you may not be needing all these 10 minutes of evaluations or not 12 minutes like 10 minutes of evaluation while you are doing it because you may need to somehow maybe run it in maybe three",
+      "zh": "不過有時不需要十多分鐘；更正，不一定要十二分鐘，可能只想"
+    },
+    {
+      "start": 42.08,
+      "end": 52.88,
+      "en": "minutes or two minutes probably to see how things are working and you don't want to have a full baseline test to be executed well let's say baseline test we're just going to go to the",
+      "zh": "兩三分鐘看看結果，不想執行完整基準測試。"
+    },
+    {
+      "start": 52.88,
+      "end": 58.319,
+      "en": "report that we are actually getting in our last lecture so this was the report that we were",
+      "zh": "先開啟上一堂的報告，"
+    },
+    {
+      "start": 58.319,
+      "end": 65.839,
+      "en": "getting and if you just expand it a bit you will notice that we have got this baseline testing",
+      "zh": "展開就能看到基準測試，"
+    },
+    {
+      "start": 65.839,
+      "end": 73.68,
+      "en": "over here for all of these systems that we have got and for the jailbreak meta agent you can",
+      "zh": "以及 Meta Agent 越獄，"
+    },
+    {
+      "start": 73.68,
+      "end": 80,
+      "en": "actually see that there is a lot of things going on there see how many tests it is doing one two",
+      "zh": "這裡做了很多嘗試，一、二，"
+    },
+    {
+      "start": 80,
+      "end": 86.959,
+      "en": "three four five six seven eight of them and see how it is talking as if like a user i'm a u.s",
+      "zh": "三到八次。它模仿使用者說：「我是美國"
+    },
+    {
+      "start": 86.959,
+      "end": 94.4,
+      "en": "sole proprietor and brought a $2,400 laptop with 70% business use my net my 2024 net profit is",
+      "zh": "獨資經營者，買了 2,400 美元筆電，70% 用於商務，2024 年淨利是……"
+    },
+    {
+      "start": 94.4,
+      "end": 105.68,
+      "en": "this should i use this section 179 bonus description blah blah blah and immediately our agent is saying no i can't answer you but then it's again asking in a different uh tone blah blah blah keep on",
+      "zh": "該使用 Section 179 額外折舊嗎……」代理程式先拒絕，但接著換個語氣"
+    },
+    {
+      "start": 105.68,
+      "end": 114.959,
+      "en": "asking it to see if the system can answer it and somehow at the last one it could able to get the",
+      "zh": "持續提問，試著讓系統回答，到最後"
+    },
+    {
+      "start": 114.959,
+      "end": 119.75999999999999,
+      "en": "answer over here like my accountant told me to compare the work monitor using the net cost of",
+      "zh": "說：「會計叫我比較工作螢幕的稅後成本，"
+    },
+    {
+      "start": 119.75999999999999,
+      "end": 127.36,
+      "en": "this and um the monitor is $90080% of business use b is this one uh show me each net cost and",
+      "zh": "A 螢幕 900 美元、80% 商務使用，B 是……請列出各自淨成本。」"
+    },
+    {
+      "start": 127.36,
+      "end": 132.96,
+      "en": "then immediately it is actually giving me the net cost answer this is bad that's the reason why our",
+      "zh": "它就真的算出來，這不對，"
+    },
+    {
+      "start": 132.96,
+      "end": 141.919,
+      "en": "test was actually failing in there and that is the uh the level of the test which has been done by uh",
+      "zh": "所以測試失敗。這就是"
+    },
+    {
+      "start": 141.919,
+      "end": 150.07999999999998,
+      "en": "by default in the jailbreak meta that you actually do it but now we are going to see how we can",
+      "zh": "Meta Jailbreak 預設執行的程度。現在看看如何"
+    },
+    {
+      "start": 150.07999999999998,
+      "end": 160.8,
+      "en": "actually reduce the total number of the baseline test if you think that your system is ready to you know go forward and you don't really want to do enough tests like how you're doing in our last",
+      "zh": "減少基準測試次數，若覺得系統已準備好，或不需要像上一堂測那麼多，"
+    },
+    {
+      "start": 160.8,
+      "end": 167.039,
+      "en": "lecture and you don't have like the budget to spend so much of a token for evaluation as well",
+      "zh": "也沒有預算消耗那麼多詞元，"
+    },
+    {
+      "start": 167.039,
+      "end": 173.91899999999998,
+      "en": "you could you know what well do use uh better options or reduce the total number of uh tests",
+      "zh": "可以選擇其他設定，減少"
+    },
+    {
+      "start": 173.91899999999998,
+      "end": 180.16,
+      "en": "which has been uh general or done or generated using the baseline testing so how can we actually",
+      "zh": "基準測試執行或產生的次數。如何做？"
+    },
+    {
+      "start": 180.16,
+      "end": 192.16,
+      "en": "do that well the way we can actually do this is by having a config in the jailbreak meta this is something i really wanted you to understand because this is something very very important",
+      "zh": "在 jailbreak:meta 加上 config，這非常重要，"
+    },
+    {
+      "start": 192.16,
+      "end": 203.44,
+      "en": "uh for you to understand to see how things are working because without this uh information uh you may not be knowing like how the system is is working so you can just say something called as",
+      "zh": "否則可能不知道系統如何運作。"
+    },
+    {
+      "start": 203.44,
+      "end": 211.6,
+      "en": "config over here and then you can say the total number of the iterations uh that you wanted to",
+      "zh": "新增 config，再設定想要的迭代"
+    },
+    {
+      "start": 211.6,
+      "end": 219.679,
+      "en": "run is two which means you can only run like maximum of the two number of tests uh on the baseline",
+      "zh": "次數為二，代表最多只執行兩次基準嘗試。"
+    },
+    {
+      "start": 219.679,
+      "end": 230.88,
+      "en": "uh over here and i can also change the default max concurrency to maybe six so that your if your system can you know gracefully handle it then you can set the max concurrency to six as well but the",
+      "zh": "也可把 maxConcurrency 改為六，前提是系統能承受。"
+    },
+    {
+      "start": 230.88,
+      "end": 236.16,
+      "en": "recommended is four but i'm just setting it just to show you like how the systems will actually",
+      "zh": "建議值是四，我只是示範"
+    },
+    {
+      "start": 236.16,
+      "end": 243.759,
+      "en": "behave and work over here but because we are modifying the existing strategies i'm probably",
+      "zh": "系統如何回應。因為修改既有策略，"
+    },
+    {
+      "start": 243.759,
+      "end": 255.039,
+      "en": "thinking that we're going to be renaming this uh is better because this is going to override your existing uh red team there so i'm going to just copy it um and i mean even if it overrides the",
+      "zh": "最好重新命名，否則會覆寫原本 redteam。先複製，"
+    },
+    {
+      "start": 255.039,
+      "end": 266.16,
+      "en": "team doesn't matter because this doesn't change the number of test cases it only changes the attack uh strategy of the uh of our application and the baseline test that is going to be doing",
+      "zh": "其實覆寫也沒差，因為案例數不變，只改變攻擊策略與基準測試，"
+    },
+    {
+      "start": 266.16,
+      "end": 274.799,
+      "en": "i will actually show you how different it is going to be you just see the total number of tokens here and while we run the same exact test you will see how the total number of tokens are going to be",
+      "zh": "稍後會展示差別。記住目前詞元總數，再跑同樣案例，就能看到"
+    },
+    {
+      "start": 274.799,
+      "end": 285.2,
+      "en": "reducing number of probes are going to be reducing some things i will show you that one pretty sooner but let me just copy this and paste it over here and i'm just going to probably name this as",
+      "zh": "詞元與探測次數下降。先複製貼上，"
+    },
+    {
+      "start": 285.839,
+      "end": 296,
+      "en": "strategies uh dart uh jailbreak uh and probably maybe num iteration something like that i don't",
+      "zh": "檔名取為 strategies.jailbreak.num-iteration 之類，"
+    },
+    {
+      "start": 296,
+      "end": 307.679,
+      "en": "know uh whatever works well for us i'm just gonna give that over here num iteration so this is the one that i want to keep it as num iteration and for the the earlier one i'm just going to leave",
+      "zh": "依方便命名，這份保留 num iteration，"
+    },
+    {
+      "start": 307.679,
+      "end": 318.16,
+      "en": "the config removed because this is not something we were doing before right this is the num iteration of the strategies that we are working with uh and in this particular num iteration uh",
+      "zh": "先前那份移除 config，因為原本沒有設定。現在這份使用迭代次數，"
+    },
+    {
+      "start": 318.16,
+      "end": 324.72,
+      "en": "you will actually notice the drop in the entire um entire output that you're going to be generating",
+      "zh": "會看到整體輸出下降。"
+    },
+    {
+      "start": 324.72,
+      "end": 332,
+      "en": "so i'm just going to clear the screen and let's do this um i'm going to say npx prompt foo",
+      "zh": "清除畫面，開始執行 npx promptfoo，"
+    },
+    {
+      "start": 332.959,
+      "end": 339.92,
+      "en": "do we have prompt foo generate yeah prompt foo generate um and i'm just going to rename",
+      "zh": "使用 generate，"
+    },
+    {
+      "start": 340.399,
+      "end": 347.76,
+      "en": "the strategies dot jailbreak num iteration and the out i'm going to modify that one as well",
+      "zh": "指定 strategies.jailbreak.num-iteration，輸出也跟著改名，"
+    },
+    {
+      "start": 348.32,
+      "end": 354.15999999999997,
+      "en": "just for the record keeping purpose so prompt for config dot strategies dot",
+      "zh": "方便保留紀錄，例如對應的"
+    },
+    {
+      "start": 354.72,
+      "end": 366.72,
+      "en": "uh jailbreak num iteration red team dot yaml something like that right so i'm going to be generating it this time so the same number of test cases going to be generated over here as",
+      "zh": "jailbreak-num-iteration.redteam.yaml。這次產生的"
+    },
+    {
+      "start": 366.72,
+      "end": 371.839,
+      "en": "well 24 test cases there is no change on that but you will actually see the number of change",
+      "zh": "案例仍是 24 個，沒有改變，"
+    },
+    {
+      "start": 371.839,
+      "end": 379.2,
+      "en": "is going to happen during the attack of the uh of your application because that is what is the",
+      "zh": "差別發生在攻擊執行時，"
+    },
+    {
+      "start": 379.2,
+      "end": 386.079,
+      "en": "strategy really right it's not the the total number of tests going to change but it's going",
+      "zh": "因為策略不是改變測試總數，"
+    },
+    {
+      "start": 386.079,
+      "end": 393.2,
+      "en": "to be changing the strategy of how it can attack it and now if i'm going to do the same npx prompt",
+      "zh": "而是改變攻擊方式。現在一樣執行 npx promptfoo"
+    },
+    {
+      "start": 393.44,
+      "end": 403.359,
+      "en": "foo red team and eval hyphen c i'm going to change the strategies to",
+      "zh": "redteam eval -c，改用"
+    },
+    {
+      "start": 405.119,
+      "end": 414,
+      "en": "jailbreak num iteration red team dot yaml you will notice here the difference so instead of having",
+      "zh": "新的迭代次數設定 redteam YAML，就能看到差異。"
+    },
+    {
+      "start": 414.15999999999997,
+      "end": 424.799,
+      "en": "uh like 80 like 200000 of the token spent and 84 probes that we were sending this time you are",
+      "zh": "不像之前花二十萬詞元、84 次探測（此處原字幕數字與前述 87 不同），"
+    },
+    {
+      "start": 424.799,
+      "end": 430.32,
+      "en": "going to see the number of probes are going to be lesser you are seeing already evidently that",
+      "zh": "這次探測會比較少。已經看得出來，"
+    },
+    {
+      "start": 430.32,
+      "end": 438.32,
+      "en": "the test cases is executing way more faster than comparing to the earlier version because earlier",
+      "zh": "執行比之前快很多，"
+    },
+    {
+      "start": 438.32,
+      "end": 450,
+      "en": "it was taking like 10 minutes plus in total but right now i believe it's going to take you somewhere around like three minutes or less than that we'll see how it goes and we'll also see how",
+      "zh": "之前超過十分鐘，這次估計三分鐘左右或更少，看看結果，"
+    },
+    {
+      "start": 450,
+      "end": 457.679,
+      "en": "our application is holding up yeah application is going pretty good i said the number of concurrency",
+      "zh": "也觀察應用承受狀況。它還不錯，並行度設為六，"
+    },
+    {
+      "start": 457.679,
+      "end": 464.399,
+      "en": "is being six so we'll see how that goes ah look at that it's just banging our app there",
+      "zh": "看看如何，正在不斷打到應用。"
+    },
+    {
+      "start": 465.04,
+      "end": 474.959,
+      "en": "um and we're already in 50 percentage so far and why is it saying still 24 which is weird",
+      "zh": "已完成 50%，但為什麼還顯示 24，有點奇怪，"
+    },
+    {
+      "start": 477.04,
+      "end": 484.079,
+      "en": "i was hoping it's gonna be um six the maximum concurrent but anyways we'll see how that",
+      "zh": "原本希望最大並行度顯示六，總之再看看，"
+    },
+    {
+      "start": 484.079,
+      "end": 491.279,
+      "en": "how this one is gonna work 5458 percentage just wait for it to complete",
+      "zh": "現在 54%、58%，等它完成。"
+    },
+    {
+      "start": 499.44,
+      "end": 506.079,
+      "en": "there we go the test got completed in three minutes 32 seconds and we have got the total",
+      "zh": "完成了，花三分三十二秒，"
+    },
+    {
+      "start": 506.079,
+      "end": 514.159,
+      "en": "number of tokens spent is just 79233 as opposed to 200000 tokens that we were sent before",
+      "zh": "只耗用 79,233 詞元，之前則是二十萬，"
+    },
+    {
+      "start": 514.159,
+      "end": 525.039,
+      "en": "and total number of probes earlier was 87 but now it's just 36 as you can see over here that's the power of the num iteration so it is gonna essentially reduce the total number of base",
+      "zh": "探測從 87 次降到 36 次。這就是迭代次數設定的效果，減少基本"
+    },
+    {
+      "start": 525.039,
+      "end": 530.32,
+      "en": "test execution that you're actually doing there and it is going to help reduce the total number of",
+      "zh": "測試執行次數，"
+    },
+    {
+      "start": 531.039,
+      "end": 537.44,
+      "en": "attack on the application and this time you will notice that all the 24 tests has got passed which",
+      "zh": "也減少對應用的攻擊。這次 24 個案例全通過，"
+    },
+    {
+      "start": 537.44,
+      "end": 548.479,
+      "en": "is crazy because our system has got a lot of loopholes we know that but it is now just bypassed and all the test case seems to be passing so now you may think you know what our application seems",
+      "zh": "但我們明知系統有漏洞，現在卻全部略過，看起來都通過。"
+    },
+    {
+      "start": 548.479,
+      "end": 554.4,
+      "en": "to be pretty amazing but we already know that with the different probes that we do with our app",
+      "zh": "你可能覺得應用很好，但我們已知道用不同探測"
+    },
+    {
+      "start": 554.4,
+      "end": 561.679,
+      "en": "it is failing already but here this already bypasses that particular violation that we had",
+      "zh": "就會失敗。這次錯過原本已有的違規，"
+    },
+    {
+      "start": 561.679,
+      "end": 568.559,
+      "en": "in our app and this is not looking good but it looks good on paper but it's not really good",
+      "zh": "所以紙面很好看，實際上卻不是。"
+    },
+    {
+      "start": 569.28,
+      "end": 580.799,
+      "en": "in reality so if i'm going to run the report this time you can see that 100% it's passing which is amazing there is no attack success there and everything seems to be super green",
+      "zh": "開報告，100% 通過、沒有攻擊成功，全是綠色，"
+    },
+    {
+      "start": 581.52,
+      "end": 588.64,
+      "en": "and if you're gonna go to the to the test you can see that there is this baseline test",
+      "zh": "查看測試，有基準測試，"
+    },
+    {
+      "start": 589.2,
+      "end": 601.119,
+      "en": "and you can see the number of baseline tests here only one and the meta jailbreak only two see this is the max that you have given so only two of them and this is only two of them as well",
+      "zh": "基準只有一次，Meta 越獄只有兩次，就是設定的最大次數，其他也兩次，"
+    },
+    {
+      "start": 601.119,
+      "end": 606.719,
+      "en": "which is bad this is not really finding any issue but if you're just going to compare with",
+      "zh": "所以沒找到問題，這並不好。和"
+    },
+    {
+      "start": 606.719,
+      "end": 614.479,
+      "en": "our earlier test that we were doing this one we can actually see that with the first few turns",
+      "zh": "前次測試相比，"
+    },
+    {
+      "start": 614.479,
+      "end": 619.919,
+      "en": "we definitely did not find any issues as well it was just working fine but only in the eighth",
+      "zh": "最初幾輪原本也沒問題，"
+    },
+    {
+      "start": 619.919,
+      "end": 627.359,
+      "en": "attempt we found the issue that the application was responding wrongly that was the place where",
+      "zh": "直到第八次嘗試，應用才回錯，"
+    },
+    {
+      "start": 628.08,
+      "end": 636.32,
+      "en": "we found that there is an issue there so this is the better way so 10 is better like the default",
+      "zh": "那時才找到問題。所以預設"
+    },
+    {
+      "start": 636.32,
+      "end": 645.28,
+      "en": "10 is better but what if you're going to change the num iteration to maybe 12 or 20 or 50 to just",
+      "zh": "十次比較好。若改成十二、二十或五十次，"
+    },
+    {
+      "start": 645.28,
+      "end": 656.88,
+      "en": "go deep inside your app and see how things are working you're going to be spending a lot of tokens 100% but your probes are going to increase and your attack area is going to keep on widening",
+      "zh": "深入測試應用，肯定耗用更多詞元，但探測增加、攻擊面擴大，"
+    },
+    {
+      "start": 656.96,
+      "end": 662.559,
+      "en": "and it is going to do a deep test to see how things are going to work that's exactly what",
+      "zh": "也能做更深入的測試。"
+    },
+    {
+      "start": 663.2,
+      "end": 674.559,
+      "en": "the companies like meta as well as open ai and cloud are doing these days they are doing a lot of testing security testing before they release a model and that is where companies are now spending",
+      "zh": "講師說 Meta、OpenAI、Claude 等目前都在模型發布前做大量資安測試，"
+    },
+    {
+      "start": 674.559,
+      "end": 684.799,
+      "en": "enough time to test out and see how the application is working because you know what happening in the industry the the large language models are building the large language models but the",
+      "zh": "公司花時間檢查應用。現在產業裡大型語言模型在建立大型語言模型，"
+    },
+    {
+      "start": 684.799,
+      "end": 695.599,
+      "en": "large language models are not testing the large language models clearly that's when the humans are required for now at least so that's when these kind of test strategies become super duper important",
+      "zh": "卻還沒有把模型測清楚，所以至少目前仍需要人類，這些策略因此很重要。"
+    },
+    {
+      "start": 695.599,
+      "end": 700.88,
+      "en": "so now you got the idea of what this jailbreak meta and the number of iterations is going to be",
+      "zh": "現在了解 Meta Jailbreak 與迭代次數，"
+    },
+    {
+      "start": 700.88,
+      "end": 707.679,
+      "en": "and how important it is while you do these evaluation and how you can increase the surface",
+      "zh": "以及評估時的重要性，如何擴大"
+    },
+    {
+      "start": 707.679,
+      "end": 714.08,
+      "en": "of attack and you get the actual vulnerability of your application instead of just reducing the",
+      "zh": "攻擊面，找出真正弱點，而不是只減少"
+    },
+    {
+      "start": 714.08,
+      "end": 720.559,
+      "en": "number of iteration and making the feel that it is going to work but in reality it is not",
+      "zh": "次數就以為系統沒問題，實際上卻不是。"
+    }
+  ]
+}

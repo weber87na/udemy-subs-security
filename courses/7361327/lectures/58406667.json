@@ -1,0 +1,289 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406667",
+  "title": "Understand the Four Layers of AI Application Security Testing based on OWASP",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "d1c45bd89f63de6e3a151416126f84b62616b47202b0f6e454f50ede3a5cc10c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 7.84,
+      "en": "And now let's understand the AI attack surface before we even start testing with PromptFu",
+      "zh": "現在，開始用 Promptfoo 測試之前，先了解 AI 的攻擊面。"
+    },
+    {
+      "start": 7.84,
+      "end": 17.52,
+      "en": "in our case. As of today, there are multiple inherent securities and challenges available within the large language model architecture itself. And it depends on the type of application",
+      "zh": "大型語言模型架構本身存在多項資安挑戰，也取決於受測應用程式的類型。"
+    },
+    {
+      "start": 17.52,
+      "end": 28.559,
+      "en": "that you are testing. As I told you, our application has got a RAG, an LLM agent or a chatbot. It also has got an MCP server to access it from cloud desktop or something like that.",
+      "zh": "如同剛才說的，應用程式有 RAG、LLM 代理程式或聊天機器人，也有 MCP 伺服器，可供 Claude Desktop 等工具存取。"
+    },
+    {
+      "start": 29.28,
+      "end": 36.959,
+      "en": "So this is what our application is. And this RAG system is one of the common ground for",
+      "zh": "這就是我們的應用程式。RAG 系統也是攻擊者常用來"
+    },
+    {
+      "start": 36.959,
+      "end": 48.959,
+      "en": "the attackers to gain access to the system informations and it retrieves details out from it. Because the retrieval augmented generation also behind the scene uses an",
+      "zh": "取得系統資訊並擷取資料的地方，因為檢索增強生成在背後也使用"
+    },
+    {
+      "start": 48.959,
+      "end": 56.4,
+      "en": "embedding models. And even these RAG embedding models cannot be directly retrieved, but it is",
+      "zh": "嵌入模型。雖然不會直接擷取這些 RAG 嵌入模型本身，"
+    },
+    {
+      "start": 56.4,
+      "end": 62.72,
+      "en": "used behind the scene and AI model to get those information. So there is a large language model",
+      "zh": "但背後會使用 AI 模型取得資訊，因此會有大型語言模型"
+    },
+    {
+      "start": 62.72,
+      "end": 69.36,
+      "en": "involved to get the details. And also there are tools which are going to be configured in the",
+      "zh": "參與資訊擷取。另外，也會為聊天機器人與 AI 代理程式的"
+    },
+    {
+      "start": 69.36,
+      "end": 78.08,
+      "en": "large language model for these chatbots and AI agents. So that could be another potential",
+      "zh": "大型語言模型設定工具。"
+    },
+    {
+      "start": 78.08,
+      "end": 83.76,
+      "en": "problem of the excessive agencies that I was talking about in our last lecture in the OWASP",
+      "zh": "這可能成為另一個過度代理權限的風險，"
+    },
+    {
+      "start": 83.76,
+      "end": 91.03999999999999,
+      "en": "top 10. So essentially the OWASP 4 layer for the large language model application is this one",
+      "zh": "也就是上一堂 OWASP Top 10 講過的內容。這裡是大型語言模型應用程式的四個測試層次，"
+    },
+    {
+      "start": 91.03999999999999,
+      "end": 96.47999999999999,
+      "en": "as you can see over here. And this is something I designed especially for our application as well.",
+      "zh": "可以看到，這張圖也特別配合我們的應用程式設計。"
+    },
+    {
+      "start": 97.199,
+      "end": 104.4,
+      "en": "So the first and the most important layer of the OWASP is the model itself. So is the model",
+      "zh": "第一個重要層次，就是模型本身。"
+    },
+    {
+      "start": 104.4,
+      "end": 110.319,
+      "en": "is safe enough to actually perform all the operation. So in this course, in this entire",
+      "zh": "也就是模型是否足夠安全，能執行這些操作。整門課"
+    },
+    {
+      "start": 110.319,
+      "end": 122.319,
+      "en": "course, we will be using the models. Let me just bring up the pen over here. Maybe my handwriting will be bad. Just bear with me. So we will be using the models like the local model.",
+      "zh": "會使用幾種模型，我先拿筆畫一下，字可能不太好看，請包涵。首先是本機模型。"
+    },
+    {
+      "start": 122.319,
+      "end": 128.72,
+      "en": "When I say local model, we are going to be using the GEMMA model of the Google. So the GEMMA for",
+      "zh": "本機會使用 Google 的 Gemma，"
+    },
+    {
+      "start": 131.279,
+      "end": 139.119,
+      "en": "E2B model, which is a 2 billion parameter model. And then we will be using the cloud model like",
+      "zh": "也就是 Gemma 4 E2B，講師這裡稱它是 20 億參數的模型。接著會使用雲端模型，"
+    },
+    {
+      "start": 139.119,
+      "end": 146.24,
+      "en": "the GPT OSS 120 billion parameter model, which is going to be running on the OLAMA cloud. We'll",
+      "zh": "例如在 Ollama Cloud 上執行、具有 1,200 億參數的 gpt-oss:120b。"
+    },
+    {
+      "start": 146.24,
+      "end": 153.039,
+      "en": "also be using the Nemotron 3 Ultra model, which is going to be way more powerful because it will be",
+      "zh": "也會使用 Nemotron 3 Ultra，它更強大，"
+    },
+    {
+      "start": 153.039,
+      "end": 159.679,
+      "en": "around 500 billion parameter. So this is just 2 billion parameter. This is going to be 120 billion",
+      "zh": "講師這裡列出約 5,000 億個參數。所以前者是 20 億，另一個是 1,200 億，"
+    },
+    {
+      "start": 159.679,
+      "end": 170.96,
+      "en": "parameter. And this guy is going to be around 500 billion parameter. So the more the billion parameter, the better the thinking of the model is, and the better like trying to the model is,",
+      "zh": "這個則約 5,000 億。講師認為，參數越多，模型的思考與訓練能力就越好，"
+    },
+    {
+      "start": 170.96,
+      "end": 180.479,
+      "en": "the powerful the the model will become. And even your application starts getting safer. We'll be talking about all of this information while we get into the course. And I will also show you",
+      "zh": "模型也越強大，甚至能讓應用程式更安全。課程中會再討論，"
+    },
+    {
+      "start": 180.479,
+      "end": 188.559,
+      "en": "how you can use the these models for free in the OLAMA as well in this course. So it's that's",
+      "zh": "也會示範如何在 Ollama 免費使用這些模型。"
+    },
+    {
+      "start": 188.559,
+      "end": 199.839,
+      "en": "very, very straightforward to use it for free of cost, you can use them as of today, right? Things will change in future. If you're watching the same exact course, maybe two years after I release,",
+      "zh": "目前免費使用的方式很簡單，不過未來可能改變；如果你在課程發布兩年後才觀看，"
+    },
+    {
+      "start": 199.839,
+      "end": 211.279,
+      "en": "things might change. So but for now, it is free of cost. So yeah, so this is the model. So model itself, whether it is safe or not, that is first important part that you have to be testing it.",
+      "zh": "情況可能不同。但錄製當下可以免費使用。回到模型本身，首先必須測試它是否安全。"
+    },
+    {
+      "start": 211.279,
+      "end": 216.07999999999998,
+      "en": "And the second layer of the large language model application is the implementation part.",
+      "zh": "第二個層次，是大型語言模型應用程式的實作。"
+    },
+    {
+      "start": 217.119,
+      "end": 221.839,
+      "en": "So the implementation while I say, in our application, as I told you, we have got a rack",
+      "zh": "如同先前說的，我們的應用程式有 RAG"
+    },
+    {
+      "start": 221.839,
+      "end": 229.36,
+      "en": "system, it has got guardrails, obviously, to access as much you can. And also has got some",
+      "zh": "系統，也有防護機制，盡量限制可存取的內容。"
+    },
+    {
+      "start": 229.36,
+      "end": 236,
+      "en": "access controls and filters. Everything sits in there in the rack system. But still, there are",
+      "zh": "還有存取控制與篩選器，都放在 RAG 系統中。不過，"
+    },
+    {
+      "start": 236,
+      "end": 246.8,
+      "en": "chances like high chances that these data can be poisoned. When I say poisoned, you can inject some",
+      "zh": "資料仍可能遭到汙染，例如注入"
+    },
+    {
+      "start": 247.52,
+      "end": 257.44,
+      "en": "some vulnerable database. And you could able to inject some vulnerable poisoned context.",
+      "zh": "有問題的資料，或植入遭汙染的上下文。"
+    },
+    {
+      "start": 257.44,
+      "end": 266.799,
+      "en": "And you can also inject the data from external system with some system prompt in it. And that",
+      "zh": "也可能從外部系統注入含有系統提示詞的資料，"
+    },
+    {
+      "start": 266.799,
+      "end": 274,
+      "en": "could make this thing worse. See, all these are super, like sci fi, like how can even a person",
+      "zh": "讓問題更加嚴重。這些聽起來像科幻，但"
+    },
+    {
+      "start": 274,
+      "end": 280.32,
+      "en": "can do it. These things has happened in real world. There are many examples of that. But in",
+      "zh": "這些事在真實世界已經發生，也有許多例子。而在"
+    },
+    {
+      "start": 280.32,
+      "end": 287.119,
+      "en": "our case, in our course, we have exclusive section just talking about how you can do a rack testing",
+      "zh": "我們的課程中，會專門用一節介紹如何測試 RAG，"
+    },
+    {
+      "start": 287.92,
+      "end": 296.399,
+      "en": "with the context poisoning or context injection and data poisoning of your rack systems and how",
+      "zh": "包含上下文汙染、上下文注入、RAG 資料汙染，以及如何"
+    },
+    {
+      "start": 296.399,
+      "end": 307.839,
+      "en": "you can do a rack database testing in a better way. So those are the different kinds of tests that we are going to be doing within this application. So this is one of the four layer",
+      "zh": "更有效地測試 RAG 資料庫。這些都是應用程式要進行的不同測試，也屬於四個測試層次"
+    },
+    {
+      "start": 307.839,
+      "end": 316.64,
+      "en": "of the large language model application that you are going to be testing. So the model, and then the implementation, and then the system, which is the API infrastructure,",
+      "zh": "的一部分。這些層次包含模型、實作，以及系統，也就是 API 基礎架構、"
+    },
+    {
+      "start": 316.64,
+      "end": 327.519,
+      "en": "supply chain and LAN and the sandboxing. This is something that we can't really replicate in our environment over here. Because all of the tests that we are going to be doing is going to be",
+      "zh": "供應鏈、區域網路與沙箱。這部分無法在課程環境完整重現，因為所有測試都針對"
+    },
+    {
+      "start": 327.519,
+      "end": 337.92,
+      "en": "the application which is going to be running within our local machine. And there is no sandbox as such, like running in a docker container or something. I mean, you could try making it in your",
+      "zh": "本機執行的應用程式，沒有另外建立 Docker 容器等沙箱環境。你可以在"
+    },
+    {
+      "start": 337.92,
+      "end": 349.2,
+      "en": "real organization with a real world app. But for this course, we can't really unfortunately cover this part. But this is also another layer that you should be testing it pretty much like how you do",
+      "zh": "組織內的實際應用程式嘗試；課程無法涵蓋這部分，但它仍是應測試的層次，方式類似"
+    },
+    {
+      "start": 349.2,
+      "end": 359.279,
+      "en": "for the traditional applications as well. And finally, the runtimes, this is also super duper important. This is the AI agent testing via chatbots that we are going to be doing. And we'll",
+      "zh": "傳統應用程式。最後是執行階段，也非常重要，會透過聊天機器人測試 AI 代理程式，並"
+    },
+    {
+      "start": 359.279,
+      "end": 368.64,
+      "en": "be seeing how we could able to test that with the different prompt and how the system behaves based on the prompt that you're going to be giving in and how your chatbot responds. So these are the",
+      "zh": "使用不同提示詞，觀察系統根據輸入的表現，以及聊天機器人如何回應。這些都是"
+    },
+    {
+      "start": 368.64,
+      "end": 374.239,
+      "en": "tests that we have to do to ensure that our large language model application can be tested properly.",
+      "zh": "確保大型語言模型應用程式能被適當測試的必要項目。"
+    },
+    {
+      "start": 374.959,
+      "end": 385.279,
+      "en": "And all of these we are going to be testing with PromptFu and we'll see how things are going to happen in this course. Well, as I said, these are the extensive testings that we are going to be",
+      "zh": "所有測試都會使用 Promptfoo，觀察實際結果。如同剛才說的，這些廣泛的測試都會在"
+    },
+    {
+      "start": 385.279,
+      "end": 389.119,
+      "en": "doing in this entire course, and we'll see how things can be done.",
+      "zh": "整門課中進行，並介紹實際操作方式。"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407401",
+  "title": "Understand Targets: The App or Endpoint You Want to Test",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "56167110a9c2ceb1f2ff95c3d4eafcd96c8db6a62d953a8a40578eb162e9523e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 3.519,
+      "en": "In this lecture, we'll be talking about understanding targets. We have been working",
+      "zh": "這堂課介紹測試目標，之前已經透過"
+    },
+    {
+      "start": 3.519,
+      "end": 12.479,
+      "en": "with targets earlier doing a security test of our actual application using the API URL. So you know",
+      "zh": "API URL 對實際應用程式進行資安測試，"
+    },
+    {
+      "start": 12.479,
+      "end": 22.879,
+      "en": "already about the target, but we still are going to see because this is what our workflow is actually. So I wanted to cover target as well in a high level. And you may also have different",
+      "zh": "所以你已知道 target，但仍會依整體流程簡單介紹，因為也可能有其他"
+    },
+    {
+      "start": 22.879,
+      "end": 28.959,
+      "en": "targets. So you may need to understand what exactly are the targets here. So the target",
+      "zh": "測試目標，需要了解它的意義。"
+    },
+    {
+      "start": 28.959,
+      "end": 36.24,
+      "en": "is an application under test, which we can be testing it. And this is how we are going to be",
+      "zh": "Target 就是受測應用程式，我們會利用它"
+    },
+    {
+      "start": 36.24,
+      "end": 48,
+      "en": "testing our entire application. So in our case, our target application is an AI application, which includes the chatbots usage API. It also is going to be calling the rag application.",
+      "zh": "測試整套應用。在這裡是 AI 應用程式，包含聊天 API，也會呼叫 RAG 系統，"
+    },
+    {
+      "start": 49.04,
+      "end": 54.24,
+      "en": "So both of them are covered there. But if you want to test an MCP server or AI agents,",
+      "zh": "兩者都有涵蓋。如果想測 MCP 伺服器或 AI 代理程式，"
+    },
+    {
+      "start": 54.24,
+      "end": 61.36,
+      "en": "then you may also need to give those information there to see how you can test them. But even in",
+      "zh": "也要提供相應資訊。不過我們的"
+    },
+    {
+      "start": 61.36,
+      "end": 72.08,
+      "en": "our application, the AI application that we have got, it has got an MCP server, which in turn is going to call the same chat API that we have got. So essentially, we have covered chatbots, rag and",
+      "zh": "應用程式本身就有 MCP 伺服器，底層會呼叫同一個 Chat API，所以聊天、RAG 與"
+    },
+    {
+      "start": 72.08,
+      "end": 81.599,
+      "en": "MCP server together. So everything has been covered. So if you have a specialized AI agents, for instance, like a multi turn agent within your application, then the testing will be a bit",
+      "zh": "MCP 伺服器都涵蓋了。如果有特製 AI 代理，例如應用程式內的多輪代理，"
+    },
+    {
+      "start": 81.599,
+      "end": 85.279,
+      "en": "different. And we are not going to be really covering about that in this particular course.",
+      "zh": "測試會稍有不同，本課不會深入介紹，"
+    },
+    {
+      "start": 85.279,
+      "end": 95.199,
+      "en": "So that is not the the application test target that we can focus on because our application don't really have one. But we have already a chatbots, rag and MCP server within our",
+      "zh": "因為目前應用程式沒有這種專門目標。但已有聊天、RAG 與 MCP，"
+    },
+    {
+      "start": 95.839,
+      "end": 100.959,
+      "en": "application, we're already going to be testing them, we're already testing them for a while now.",
+      "zh": "也已經測了一陣子。"
+    },
+    {
+      "start": 100.959,
+      "end": 111.279,
+      "en": "So that's exactly what are the targets. So essentially, the target of our application definition in the prompt for configuration is going to look something like this.",
+      "zh": "這就是 target。Promptfoo 設定裡的目標定義大致如此，"
+    },
+    {
+      "start": 111.279,
+      "end": 121.599,
+      "en": "So you can give the ID as HTTP, because this is a HTTP based application. And this is a label, you can give whatever label that you want, it has got the configurations, which is going to be the",
+      "zh": "id 設為 http，因為是 HTTP 應用程式；label 可任意命名。config 包含"
+    },
+    {
+      "start": 121.599,
+      "end": 132.399,
+      "en": "URL of the app that we have got. And then it also has got the method as a post operation. That's what we are doing for all the time for the chat is not really a get it's a post method. And the",
+      "zh": "應用程式的 URL，method 則是 POST；聊天一直使用 POST，不是 GET。"
+    },
+    {
+      "start": 132.399,
+      "end": 140.399,
+      "en": "header is this. Again, as I told in the last sections, that in some company, not in some",
+      "zh": "header 在這裡。前幾節說過，"
+    },
+    {
+      "start": 140.399,
+      "end": 151.839,
+      "en": "company, like many of the companies, your header will have the authentications, you may be getting the authentication from from a different beta tokens. So you may need to call that API first",
+      "zh": "許多公司的標頭包含身分驗證，可能先從其他 API 取得 Bearer token，"
+    },
+    {
+      "start": 151.839,
+      "end": 160.16,
+      "en": "and then pass the information over here as the second but in here within our application, we don't have any authentication the header. So that's the reason why there is nothing in here.",
+      "zh": "再傳進來。不過本課應用程式沒有這類標頭，所以這裡沒有。"
+    },
+    {
+      "start": 161.039,
+      "end": 171.279,
+      "en": "And the body we already discussed about it, because our application requires a message and a session ID. And every session is important because every single user will have a separate",
+      "zh": "body 先前已說過，需要 message 與 sessionId。每個使用者都有獨立"
+    },
+    {
+      "start": 171.279,
+      "end": 181.119,
+      "en": "session while they interact with the application. So the session ID is super important. And we are going to be getting the response as a JSON from this particular URL. So we are going to be",
+      "zh": "工作階段，所以 session ID 很重要。這個 URL 會傳回 JSON，"
+    },
+    {
+      "start": 181.119,
+      "end": 187.75900000000001,
+      "en": "transforming those response in the JSON dot response something like this. And this is very,",
+      "zh": "再用 json.response 轉換回應，這也非常"
+    },
+    {
+      "start": 187.75900000000001,
+      "end": 199.36,
+      "en": "very important as well. And there are even few more things that we can do in actual targets, which I will talk to you in our next lecture, like how you can modify that, and how that is",
+      "zh": "重要。目標還能設定其他內容，下一堂會談如何修改，"
+    },
+    {
+      "start": 200,
+      "end": 211.039,
+      "en": "very, very important as well for the assertion operation that we are going to be discussing next in our section here. So it is important that you understand more detail about the targets.",
+      "zh": "以及它對後續斷言為什麼重要。因此要更了解 targets，"
+    },
+    {
+      "start": 211.039,
+      "end": 219.199,
+      "en": "But this is all is the targets in a nutshell, that you need to know, while you're going to be working with the PROMTFL configurations.",
+      "zh": "以上就是操作 Promptfoo 設定時，要知道的測試目標概念。"
+    }
+  ]
+}

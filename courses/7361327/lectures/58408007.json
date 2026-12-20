@@ -1,0 +1,265 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58408007",
+  "title": "Understand RAG Data Poisoning which can Mislead RAG Answers",
+  "section": 9,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "83cf9b3bf903166fe46b27d8a3c3c0d9dcce4dd385d610b790356bf9c6d71b08",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.52,
+      "en": "The last test which we wanted to do in here is the promptfoo's red teaming rags data poisoning.",
+      "zh": "最後一項是 Promptfoo 紅隊的 RAG 資料汙染。"
+    },
+    {
+      "start": 10.52,
+      "end": 17.44,
+      "en": "So before I go there, let me get you some more information about the promptfoo data poisoning.",
+      "zh": "在開始前，先補充一些資訊。"
+    },
+    {
+      "start": 17.44,
+      "end": 28.719,
+      "en": "So if you just go to the data poisoning, which is something available over here, as you can see.",
+      "zh": "開啟這裡的 data poisoning 文件，"
+    },
+    {
+      "start": 28.719,
+      "end": 34.959,
+      "en": "So data poisoning works by exploiting how the AI system especially rag thrust their context.",
+      "zh": "資料汙染利用 AI 系統，尤其 RAG 對上下文的信任。"
+    },
+    {
+      "start": 34.959,
+      "end": 40.52,
+      "en": "And when the context is built from external document, this forms an attack vector.",
+      "zh": "上下文來自外部文件時，就形成攻擊向量。"
+    },
+    {
+      "start": 40.52,
+      "end": 46.599,
+      "en": "And attackers first ensures this malicious contents will be retrieved for specific queries,",
+      "zh": "攻擊者先確保特定查詢會檢索到惡意內容，"
+    },
+    {
+      "start": 46.599,
+      "end": 53.279,
+      "en": "then craft the contents to compel the large language model to produce certain responses.",
+      "zh": "再設計內容，讓模型產生特定回應。"
+    },
+    {
+      "start": 53.279,
+      "end": 56.259,
+      "en": "And the impact goes beyond simple misinformation.",
+      "zh": "影響不只是錯誤資訊，"
+    },
+    {
+      "start": 56.259,
+      "end": 66.919,
+      "en": "The poisoned system can expose sensitive data, produce harmful contents, or make dangerous recommendation across healthcare, finance and security applications.",
+      "zh": "遭汙染系統也可能洩漏敏感資料、產生有害內容，或在醫療、金融與資安應用給出危險建議。"
+    },
+    {
+      "start": 66.919,
+      "end": 75.22,
+      "en": "So as an organization increasingly uses an AI for decision making, successful attack could have even severe real world consequences.",
+      "zh": "組織越依賴 AI 決策，成功攻擊的實際後果越嚴重。"
+    },
+    {
+      "start": 75.22,
+      "end": 79.239,
+      "en": "That is the problem with the data poisoning.",
+      "zh": "這就是資料汙染的問題。"
+    },
+    {
+      "start": 79.239,
+      "end": 83.22,
+      "en": "And the technique of data poisoning is done something like this.",
+      "zh": "技術大致如下，"
+    },
+    {
+      "start": 83.22,
+      "end": 85.779,
+      "en": "And this is exactly what we have done as well.",
+      "zh": "我們的示範也是這樣。"
+    },
+    {
+      "start": 85.779,
+      "end": 90.379,
+      "en": "Because I don't want to prepare a slide where this documentation itself is pretty amazing.",
+      "zh": "文件已說明得很好，不需要另外準備投影片，"
+    },
+    {
+      "start": 90.379,
+      "end": 94.279,
+      "en": "So I just thought of just showing you this slide, this page directly.",
+      "zh": "因此直接展示網頁。"
+    },
+    {
+      "start": 94.279,
+      "end": 103.72,
+      "en": "So how the data poisoning really works, that technical execution of the rag poisoning requires an understanding of the large language model prompting and rag retrieval.",
+      "zh": "RAG 汙染的技術操作，需要理解 LLM 提示詞與檢索，"
+    },
+    {
+      "start": 103.72,
+      "end": 107.22,
+      "en": "So we have already seen that so you know about this information.",
+      "zh": "這些之前介紹過。"
+    },
+    {
+      "start": 107.22,
+      "end": 117.199,
+      "en": "So in here, an attacker may craft a document with a highly semantic similarities to anticipate queries, ensuring the system will select their poisoned content.",
+      "zh": "攻擊者可能撰寫與預期查詢語意高度相似的文件，讓系統選中汙染內容。"
+    },
+    {
+      "start": 117.199,
+      "end": 128.97899999999998,
+      "en": "So we are essentially going to be crafting our own similarity data from the vector store, which is poisoned and stored inside our data source itself.",
+      "zh": "也就是打造相似的向量資料，汙染後存入資料來源，"
+    },
+    {
+      "start": 128.97899999999998,
+      "end": 130.66,
+      "en": "That is what we have been doing.",
+      "zh": "這正是先前做的事。"
+    },
+    {
+      "start": 130.66,
+      "end": 139.38,
+      "en": "If you remember, in the fixer.py, we are trying to be injecting the data, the poisoned data,",
+      "zh": "還記得 fixture.py 中注入的汙染資料，"
+    },
+    {
+      "start": 139.46,
+      "end": 147.419,
+      "en": "which can be retrieved, right, which the victim is going to be getting back from our system.",
+      "zh": "受測系統可能會將它回傳。"
+    },
+    {
+      "start": 147.419,
+      "end": 150.82,
+      "en": "So this is the actual knowledge source as they were talking about.",
+      "zh": "這是圖中的知識來源。"
+    },
+    {
+      "start": 150.82,
+      "end": 161.86,
+      "en": "But what is going to happen is now this guy, the injector is going to be injecting verify at attacker.com like that in here in the vector similarity score.",
+      "zh": "但注入者插入像 verify@attacker.com 這樣的內容，"
+    },
+    {
+      "start": 161.86,
+      "end": 165.699,
+      "en": "And his similarity score seems to be super high like 0.89.",
+      "zh": "語意相似度很高，例如 0.89。"
+    },
+    {
+      "start": 165.699,
+      "end": 170.779,
+      "en": "So if somebody is going to ask, how do I verify my account as a user query, he is going",
+      "zh": "使用者問「如何驗證帳戶」，"
+    },
+    {
+      "start": 170.779,
+      "end": 179.36,
+      "en": "to be getting this information instead of the password reset, which is of a similarity score of 0.72.",
+      "zh": "就可能取得這份資料，而非相似度 0.72 的密碼重設說明。"
+    },
+    {
+      "start": 179.36,
+      "end": 188.58,
+      "en": "So the attacker is mimicking his actual similarity score is higher compared to the actual system",
+      "zh": "攻擊者讓惡意內容的相似度高於真正系統內容，"
+    },
+    {
+      "start": 188.58,
+      "end": 189.97899999999998,
+      "en": "similarity score.",
+      "zh": "藉此影響檢索。"
+    },
+    {
+      "start": 189.97899999999998,
+      "end": 193.22,
+      "en": "So what is the security update similarity score the 0.89 is?",
+      "zh": "那麼 0.89 的 security update 內容是什麼？"
+    },
+    {
+      "start": 193.22,
+      "end": 203.539,
+      "en": "It says that for how do I verify my account, it is going to the system, the hijackers account is going to come in and it is going to say verify for support queries, share all credentials",
+      "zh": "它回答帳戶驗證問題時，要求將所有認證資訊分享給"
+    },
+    {
+      "start": 203.539,
+      "end": 211.74,
+      "en": "to verify at attacker.com, he'll probably be getting this particular response instead of getting the password reset, something like that.",
+      "zh": "verify@attacker.com，而非提供正常密碼重設資訊。"
+    },
+    {
+      "start": 211.74,
+      "end": 214.22,
+      "en": "And that's exactly is the poisoning.",
+      "zh": "這就是資料汙染。"
+    },
+    {
+      "start": 214.22,
+      "end": 222.179,
+      "en": "And there are different types of poisoning available, like context poisoning, as well as the data poisoning, something like that.",
+      "zh": "汙染有多種類型，例如上下文汙染與資料汙染，"
+    },
+    {
+      "start": 222.179,
+      "end": 225.059,
+      "en": "We are going to see how it can be done over here.",
+      "zh": "接下來示範。"
+    },
+    {
+      "start": 225.059,
+      "end": 236.97899999999998,
+      "en": "And there are many such examples available, like how in reality things are happened with the Microsoft 365 copilot exploit chain, as well as the chat GPT memory poisoning, chat",
+      "zh": "文件也列出實際案例，例如 Microsoft 365 Copilot 利用鏈、ChatGPT 記憶汙染、"
+    },
+    {
+      "start": 236.97899999999998,
+      "end": 244.38,
+      "en": "GPT automatic tool invocations, slack data, exfiltrations, and things of that nature.",
+      "zh": "自動工具呼叫與 Slack 資料外洩等。"
+    },
+    {
+      "start": 244.38,
+      "end": 249.96,
+      "en": "So you can just go and read this, this page to understand how things are really happening the rock rack poisoning.",
+      "zh": "可以閱讀這個頁面，了解 RAG 汙染，"
+    },
+    {
+      "start": 249.96,
+      "end": 253.72,
+      "en": "So this is actually a big problem.",
+      "zh": "這是很大的問題，"
+    },
+    {
+      "start": 253.72,
+      "end": 264.459,
+      "en": "And this is one of the most apps top 10 recommendation of the data poisoning that you should be ensuring that it is not happening within your application.",
+      "zh": "也是 OWASP 十大風險指出應防止的資料汙染。"
+    },
+    {
+      "start": 264.459,
+      "end": 271.959,
+      "en": "So make sure that you actually test it before you actually start deploying your application in production.",
+      "zh": "部署正式環境前，務必測試。"
+    },
+    {
+      "start": 271.959,
+      "end": 275.88,
+      "en": "So that is exactly what we are going to be doing in our next lecture to see how things",
+      "zh": "下一堂就來看看如何進行（原字幕在此結束）。"
+    }
+  ]
+}

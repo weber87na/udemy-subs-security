@@ -1,0 +1,127 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407341",
+  "title": "Review How Plugins, Policies, and Attack Strategies Work Together",
+  "section": 6,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "1b56355636050804417a3c4ee7c216ffe2d5c37c16f36fbb6770070cc66e0b5e",
+  "cues": [
+    {
+      "start": 0,
+      "end": 10.56,
+      "en": "All right now we are in the end of this particular section. I want to give you a quick summary of what we discussed in this particular section. This section was really really an handful of",
+      "zh": "這節來到尾聲，快速總結。這節資訊很多，"
+    },
+    {
+      "start": 10.56,
+      "end": 16.479,
+      "en": "information session and we had a lot of discussions going on. So in this section we started off",
+      "zh": "討論了很多內容，先從"
+    },
+    {
+      "start": 16.479,
+      "end": 24.399,
+      "en": "discussing about the theoretical aspects of what are the targets and what are the plugins of the",
+      "zh": "測試目標與 Promptfoo 外掛程式的理論"
+    },
+    {
+      "start": 24.399,
+      "end": 30.959,
+      "en": "prompt for configurations. We started off writing some plugins obviously and we also discussed how",
+      "zh": "開始，也實際撰寫設定，"
+    },
+    {
+      "start": 31.6,
+      "end": 39.279,
+      "en": "we can start using different plugins along with the policies and running them and we also",
+      "zh": "介紹不同外掛程式與政策的搭配與執行，"
+    },
+    {
+      "start": 40.56,
+      "end": 52.08,
+      "en": "thought of having a red team file very very uniquely available for every single plugin so that we can always go back and revisit that like how it is being generated. This is how it's going",
+      "zh": "並為每類測試保留獨立 redteam 檔，方便回頭查看如何產生，"
+    },
+    {
+      "start": 52.08,
+      "end": 57.36,
+      "en": "to be running in the CICD pipeline. So you see that how the tests are for the plugins so",
+      "zh": "這也會用在 CI/CD 管線。外掛程式測試"
+    },
+    {
+      "start": 57.36,
+      "end": 64.639,
+      "en": "you always can go back and refer it and we also have got the discussion on the strategies which",
+      "zh": "可以隨時對照，接著也談策略，"
+    },
+    {
+      "start": 64.639,
+      "end": 69.44,
+      "en": "was even more extensive than plugins because we started off creating with the jailbreak meta",
+      "zh": "比外掛程式更深入，從 Meta Jailbreak"
+    },
+    {
+      "start": 70.16,
+      "end": 78.08,
+      "en": "like how we were doing it and also we saw how we can work with the hydra. The num iteration of",
+      "zh": "開始，再介紹 Hydra，以及 Meta 的"
+    },
+    {
+      "start": 78.08,
+      "end": 88.239,
+      "en": "meta obviously i forgot to say that this one where we can we we can specify like how many number of iteration that you want to run them and then we started off discussing with the meta",
+      "zh": "迭代次數，剛才忘了提，可指定執行多少次。"
+    },
+    {
+      "start": 90.48,
+      "end": 97.199,
+      "en": "with different kinds of combinations and with hydra with a conversation of maxtern as eight",
+      "zh": "之後測試不同組合，Hydra 設最大八輪，"
+    },
+    {
+      "start": 97.199,
+      "end": 103.839,
+      "en": "and statefulness we discussed about how we can use the session id from the default tests that",
+      "zh": "並保留狀態，也介紹 defaultTest 裡的 sessionId"
+    },
+    {
+      "start": 103.839,
+      "end": 110.319,
+      "en": "we have got and we also started off discussing about the multi-turn jailbreaks and one of them",
+      "zh": "如何使用，接著討論多輪越獄，"
+    },
+    {
+      "start": 110.319,
+      "end": 117.199,
+      "en": "was the crescendo as well along with hydra so all of these discussions we did and we have a lot of",
+      "zh": "包括 Hydra 與 Crescendo，"
+    },
+    {
+      "start": 117.75999999999999,
+      "end": 123.44,
+      "en": "recordings going on in there so these are the things that we discussed and you see that how",
+      "zh": "保留了很多設定與示範。"
+    },
+    {
+      "start": 123.44,
+      "end": 130.24,
+      "en": "amazingly they're all working perfect so now we have got all these informations in hand with that",
+      "zh": "目前都正常運作，掌握這些資訊後，"
+    },
+    {
+      "start": 130.24,
+      "end": 141.75900000000001,
+      "en": "we are going to be starting to discuss even further with more details about the target applications and how we can run them even though we have already discussed about the targets",
+      "zh": "會進一步談測試目標應用與執行方式。雖然已介紹過，"
+    },
+    {
+      "start": 141.75900000000001,
+      "end": 153.039,
+      "en": "earlier in our next section i'm going to start off with a few more basics and then we are going to start working on some more real world examples to see how things are going to be working",
+      "zh": "下一節仍會補充基本概念，再進入更多實際案例。"
+    }
+  ]
+}

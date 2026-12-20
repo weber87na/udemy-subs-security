@@ -1,0 +1,163 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58445641",
+  "title": "Introduction to Section",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "6e11a605c010d50d941d0fd57916a9f3bfc964a1b283384ef2e6da1b9059a33c",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.439,
+      "en": "Welcome to the first section of our course, Red Teaming with PromptFu for AI application with Rags, Chatbots and AI agents.",
+      "zh": "歡迎來到本課程第一節：使用 Promptfoo，為 RAG、聊天機器人與 AI 代理程式應用進行紅隊測試。"
+    },
+    {
+      "start": 9.439,
+      "end": 17.799,
+      "en": "And in this section, we will be talking about a complete fundamental understanding of why we need to do the red teaming of our application.",
+      "zh": "這一節會完整介紹基礎觀念，了解為什麼應用程式需要紅隊測試。"
+    },
+    {
+      "start": 17.799,
+      "end": 21.78,
+      "en": "That's exactly what is the purpose of this particular section.",
+      "zh": "這就是本節的目的。"
+    },
+    {
+      "start": 21.78,
+      "end": 31.2,
+      "en": "So in this section, we will be talking about understanding what is red teaming and why we should be doing the red teaming and what is the importance of doing the red teaming.",
+      "zh": "會介紹什麼是紅隊測試、為什麼要做，以及它的重要性。"
+    },
+    {
+      "start": 31.2,
+      "end": 36.02,
+      "en": "And we'll understand how red teaming of AI app differs from a traditional app.",
+      "zh": "也會了解 AI 應用程式的紅隊測試，與傳統應用程式有什麼不同。"
+    },
+    {
+      "start": 36.02,
+      "end": 45.159,
+      "en": "So AI app red teaming testing is different from the traditional app, like one without having a large language model or vector database or something like that.",
+      "zh": "AI 應用程式的紅隊測試，與沒有大型語言模型、向量資料庫等元件的傳統應用不同。"
+    },
+    {
+      "start": 45.159,
+      "end": 56.08,
+      "en": "So if there is an application without these, it is going to be a completely different way of doing the security testing, whereas in here for the AI application, the red teaming",
+      "zh": "沒有這些元件時，資安測試的方式會很不一樣；而在 AI 應用程式中，紅隊測試"
+    },
+    {
+      "start": 56.08,
+      "end": 61.56,
+      "en": "and the PromptFu tool usage is going to be entirely different.",
+      "zh": "以及 Promptfoo 的使用方式，也會完全不同。"
+    },
+    {
+      "start": 61.56,
+      "end": 65.879,
+      "en": "That's exactly what we are going to be talking about in this particular lecture.",
+      "zh": "這就是本堂課要談的內容。"
+    },
+    {
+      "start": 65.879,
+      "end": 72.8,
+      "en": "And then we'll be also talking about understanding the OWASP top 10 for AI applications and gen AI application.",
+      "zh": "接著，也會了解適用於 AI 與生成式 AI 應用程式的 OWASP Top 10。"
+    },
+    {
+      "start": 72.8,
+      "end": 84.66,
+      "en": "We'll see what are the different top 10 recommended testing that we have to do in the application and what are the vulnerabilities and adversarial attacks that we can do for the AI application.",
+      "zh": "看看建議測試的十大風險，以及 AI 應用程式可能面臨的弱點與對抗式攻擊。"
+    },
+    {
+      "start": 84.66,
+      "end": 92.739,
+      "en": "And finally, we'll also understand what are the different kinds of tools available to perform the red teaming of our applications.",
+      "zh": "最後，還會認識有哪些工具，可以替應用程式進行紅隊測試。"
+    },
+    {
+      "start": 92.739,
+      "end": 97.53999999999999,
+      "en": "And these are the details that we'll be talking about in this particular section and we'll understand how things are working.",
+      "zh": "這些就是本節會討論的內容，幫助你了解它們如何運作。"
+    },
+    {
+      "start": 97.53999999999999,
+      "end": 103.25999999999999,
+      "en": "So this section is mostly a fundamental section, which is the first section of this particular course.",
+      "zh": "所以，整門課的第一節主要是在建立基礎。"
+    },
+    {
+      "start": 103.25999999999999,
+      "end": 112.22,
+      "en": "After that, we'll be talking about how you can run a local large language model, how you can deploy an application within your local machine, and how you install the PromptFu",
+      "zh": "之後會介紹如何執行本機大型語言模型、在本機部署應用程式，以及安裝 Promptfoo，"
+    },
+    {
+      "start": 112.22,
+      "end": 115.739,
+      "en": "within your machine and run like thousand feet high.",
+      "zh": "先從高層次執行看看。"
+    },
+    {
+      "start": 115.739,
+      "end": 123.139,
+      "en": "You can see how things are working and then you'll understand how the PromptFu configuration works and you start working with the real world applications.",
+      "zh": "了解整個流程後，再深入 Promptfoo 設定，開始操作實際應用程式。"
+    },
+    {
+      "start": 123.139,
+      "end": 128.46,
+      "en": "Finally, we'll be ending up with some rack app testing, like how we can do with PromptFu.",
+      "zh": "最後，會用 Promptfoo 測試 RAG 應用程式。"
+    },
+    {
+      "start": 128.46,
+      "end": 130.779,
+      "en": "These are things that we'll be discussing in this entire course.",
+      "zh": "整門課會涵蓋這些內容。"
+    },
+    {
+      "start": 130.779,
+      "end": 134.66,
+      "en": "So starting this section, every single thing matters.",
+      "zh": "所以從這一節開始，每個細節都很重要。"
+    },
+    {
+      "start": 134.66,
+      "end": 143.97899999999998,
+      "en": "So make sure that you have a clear understanding of what we are discussing in this section, because this is the setting stone of how other details that we are going to be talking",
+      "zh": "請確實理解這一節的討論內容，因為這是基礎，能讓後續各節"
+    },
+    {
+      "start": 143.97899999999998,
+      "end": 147.539,
+      "en": "about in upcoming sections is going to make more sense.",
+      "zh": "的內容更容易理解。"
+    },
+    {
+      "start": 147.539,
+      "end": 150.339,
+      "en": "Once again, thank you so much for purchasing this course.",
+      "zh": "再次感謝你購買這門課。"
+    },
+    {
+      "start": 150.339,
+      "end": 152.41899999999998,
+      "en": "And thank you so much for being here.",
+      "zh": "也謝謝你來到這裡。"
+    },
+    {
+      "start": 152.41899999999998,
+      "end": 159.66,
+      "en": "Let's talk about the first lecture on how we can work with red teaming of application.",
+      "zh": "接著開始第一堂課，了解如何為應用程式進行紅隊測試。"
+    }
+  ]
+}

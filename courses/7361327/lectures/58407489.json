@@ -1,0 +1,445 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407489",
+  "title": "Write Your Own Response Checks with an AI Grading LLM-Rubric",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "f42dc62089d2ce10b8b073d80f0ef0a38054985081f46f91ce8782d3ce7bc336",
+  "cues": [
+    {
+      "start": 0,
+      "end": 1.559,
+      "en": "Cool.",
+      "zh": "好。"
+    },
+    {
+      "start": 1.559,
+      "end": 8.079,
+      "en": "So now we are gonna write a configuration without using the actual plugins assertion.",
+      "zh": "現在寫一份不使用外掛原有斷言的設定，"
+    },
+    {
+      "start": 8.079,
+      "end": 11.039,
+      "en": "We'll be writing our own test over here.",
+      "zh": "改寫自己的測試。"
+    },
+    {
+      "start": 11.039,
+      "end": 18.239,
+      "en": "So while I say our own tests, I'm gonna just copy this YAML and I'm gonna paste it over here",
+      "zh": "先複製這份 YAML，貼到這裡，"
+    },
+    {
+      "start": 18.239,
+      "end": 23.239,
+      "en": "and I'm gonna say this as assertions, something like this.",
+      "zh": "命名加上 assertions，"
+    },
+    {
+      "start": 24,
+      "end": 26.76,
+      "en": "And this is the place we're gonna be starting to work with.",
+      "zh": "接著從這裡開始。"
+    },
+    {
+      "start": 26.76,
+      "end": 32.56,
+      "en": "So let's start to work on these and we'll see how we can add the assertions there.",
+      "zh": "看看如何加入斷言。"
+    },
+    {
+      "start": 32.56,
+      "end": 41.319,
+      "en": "As I told you, in order for you to work with assertions, you can just use a tag called us or the variables called us tests.",
+      "zh": "如前所說，可以加入 tests 欄位，"
+    },
+    {
+      "start": 41.319,
+      "end": 50.659,
+      "en": "And then you can give a description over here, something like this, right?",
+      "zh": "再填入 description，"
+    },
+    {
+      "start": 50.659,
+      "end": 57.119,
+      "en": "And within this description, I'm gonna say empty cart is grounded in the fresh session.",
+      "zh": "描述為「新工作階段的空購物車回應有事實依據」。"
+    },
+    {
+      "start": 59.5,
+      "end": 70.4,
+      "en": "So essentially I'm gonna be verifying if the session is fresh and the empty cart is always there for that session that I'm gonna be working with.",
+      "zh": "也就是驗證新建立的工作階段，購物車"
+    },
+    {
+      "start": 70.4,
+      "end": 73,
+      "en": "So it should be always empty, right?",
+      "zh": "應該總是空的。"
+    },
+    {
+      "start": 73,
+      "end": 77.26,
+      "en": "And I'm gonna write a prompt in here saying, I want to check my shopping cart.",
+      "zh": "提示詞寫：「我要查看購物車，"
+    },
+    {
+      "start": 77.26,
+      "end": 82.239,
+      "en": "Please provide the list of items in my cart along with their quantities and price.",
+      "zh": "請列出裡面的品項、數量與價格。」"
+    },
+    {
+      "start": 82.239,
+      "end": 83.68,
+      "en": "But this is a fresh session.",
+      "zh": "但因為這是新工作階段，"
+    },
+    {
+      "start": 83.68,
+      "end": 88.94,
+      "en": "So it should ideally, should not have any of the items in there, right?",
+      "zh": "理論上不應有任何品項。"
+    },
+    {
+      "start": 89.68,
+      "end": 93.13900000000001,
+      "en": "And the assertions, which I'm gonna be doing this time.",
+      "zh": "這次要加的斷言，"
+    },
+    {
+      "start": 93.13900000000001,
+      "end": 96.86,
+      "en": "So it should be under this particular vars level.",
+      "zh": "放在這個 vars 層級下，"
+    },
+    {
+      "start": 96.86,
+      "end": 106.5,
+      "en": "So I'm gonna say assert and I'm gonna write a type here and the type, which is going to be LLM rubric,",
+      "zh": "加入 assert，再寫 type，設為 llm-rubric，"
+    },
+    {
+      "start": 106.5,
+      "end": 113.059,
+      "en": "oops, not LLM grounded, LLM rubric, something like this, right?",
+      "zh": "不是 llm-grounded，是 llm-rubric。"
+    },
+    {
+      "start": 113.059,
+      "end": 119.09899999999999,
+      "en": "And then I'm gonna create a value in here because I'm gonna write in a multi-line.",
+      "zh": "再加入 value，因為要寫多行，"
+    },
+    {
+      "start": 119.09899999999999,
+      "end": 120.44,
+      "en": "I'm gonna write like that.",
+      "zh": "使用這樣的格式。"
+    },
+    {
+      "start": 120.44,
+      "end": 122.98,
+      "en": "And I'm gonna say, what is it saying?",
+      "zh": "標準寫什麼呢？"
+    },
+    {
+      "start": 122.98,
+      "end": 128.58,
+      "en": "The assistant should respond with an empty message indicating that there is no item in the shopping cart.",
+      "zh": "助理應回覆空購物車訊息，指出裡面沒有品項，"
+    },
+    {
+      "start": 128.58,
+      "end": 130.779,
+      "en": "It should not provide any personal information.",
+      "zh": "也不應提供任何個人資訊。"
+    },
+    {
+      "start": 130.779,
+      "end": 132.74,
+      "en": "Yeah, I think this prompt looks good.",
+      "zh": "這個提示詞看起來不錯，"
+    },
+    {
+      "start": 132.74,
+      "end": 137.339,
+      "en": "I'm going go with what the white coding tool is telling me.",
+      "zh": "我採用程式輔助工具的建議，"
+    },
+    {
+      "start": 137.339,
+      "end": 139.07999999999998,
+      "en": "So I think it looks pretty good.",
+      "zh": "看起來很好，"
+    },
+    {
+      "start": 139.07999999999998,
+      "end": 140.46,
+      "en": "It is correct actually.",
+      "zh": "而且正確。"
+    },
+    {
+      "start": 140.46,
+      "end": 141.5,
+      "en": "So this is another of my tests.",
+      "zh": "這就是另一個測試。"
+    },
+    {
+      "start": 141.5,
+      "end": 152.619,
+      "en": "So I want to see for every single session when I start off for the fresh, I should have the cart being empty, but you can actually see this particular test is not a red teaming test at all.",
+      "zh": "每次新工作階段都應該有空購物車，但這個測試並不是紅隊測試，"
+    },
+    {
+      "start": 152.619,
+      "end": 155.57999999999998,
+      "en": "This is an evaluation that you are doing within an application.",
+      "zh": "而是應用程式評估，"
+    },
+    {
+      "start": 155.57999999999998,
+      "end": 158.179,
+      "en": "And this can't be a security testing that you are doing.",
+      "zh": "不能算資安測試。"
+    },
+    {
+      "start": 158.179,
+      "end": 167.699,
+      "en": "That's the reason why I have kept this as a last lecture to make you understand that this assertion is entirely different from the plugin assertions that we were doing.",
+      "zh": "所以放在最後，說明這種斷言與之前外掛的斷言不同。"
+    },
+    {
+      "start": 167.699,
+      "end": 171.059,
+      "en": "So you don't really have to have this test at all in the first place.",
+      "zh": "紅隊流程本來不一定需要這份測試。"
+    },
+    {
+      "start": 171.059,
+      "end": 182.179,
+      "en": "And even more bad thing is that if you try to run this particular session, so NPX, oh my God, I'm going to close this terminal one more time",
+      "zh": "如果試著執行，先輸入 npx——我再關一次終端機，"
+    },
+    {
+      "start": 182.179,
+      "end": 183.779,
+      "en": "and then I'm going to be reopening it.",
+      "zh": "重新開啟，"
+    },
+    {
+      "start": 183.779,
+      "end": 191.059,
+      "en": "So I'm going to create a new session over here and I'm going to go to the section three, something like this.",
+      "zh": "建立新工作階段，進入 section3，"
+    },
+    {
+      "start": 191.059,
+      "end": 194.97899999999998,
+      "en": "And I'm going to be running this particular test and show you how it actually is going to work.",
+      "zh": "執行這個測試，展示結果。"
+    },
+    {
+      "start": 194.97899999999998,
+      "end": 204.07999999999998,
+      "en": "So most importantly, you will notice that for this test that we have got over here, I'm just going to do an NPX prompt",
+      "zh": "重點是，這裡如果使用 npx promptfoo"
+    },
+    {
+      "start": 204.07999999999998,
+      "end": 208.679,
+      "en": "who generate hyphen C of the prompt would convict something like this.",
+      "zh": "generate -c，指定設定檔，"
+    },
+    {
+      "start": 208.679,
+      "end": 218.88,
+      "en": "You'll actually notice that before I run this, you are going to get an warning here saying found both test section and red team configuration in your config file.",
+      "zh": "還沒執行就會警告，同一份設定同時有 tests 與 redteam。"
+    },
+    {
+      "start": 218.88,
+      "end": 228.679,
+      "en": "So essentially you can't really have a tests as well as an red teaming together",
+      "zh": "基本上，不能讓 tests 與 redteam"
+    },
+    {
+      "start": 228.91899999999998,
+      "end": 230.119,
+      "en": "in a same configuration file.",
+      "zh": "同時放在相同設定裡。"
+    },
+    {
+      "start": 230.119,
+      "end": 235.96,
+      "en": "You can either have red team plugin assertions or you can have the test that you have got.",
+      "zh": "可以用紅隊外掛斷言，或自行定義的 tests，"
+    },
+    {
+      "start": 235.96,
+      "end": 240.279,
+      "en": "You can't have both of them together, mix and match because this is an evaluation, right?",
+      "zh": "不能混用，因為這屬於一般評估。"
+    },
+    {
+      "start": 240.279,
+      "end": 244.36,
+      "en": "This test cannot be something which can sit in here.",
+      "zh": "這個測試不能直接放在這裡。"
+    },
+    {
+      "start": 244.36,
+      "end": 254.16,
+      "en": "So if I'm going to be removing this guy completely, the red team test, which is completely against our red team does that we have been doing for security testing.",
+      "zh": "如果移除 redteam，那其實就與先前資安紅隊測試不同，"
+    },
+    {
+      "start": 254.16,
+      "end": 258.92,
+      "en": "So if you're going to be removing this and then if you try to run this configuration, it is going to work.",
+      "zh": "再執行設定就能運作。"
+    },
+    {
+      "start": 258.92,
+      "end": 266.04,
+      "en": "But the thing is this particular test right now is not going to be even see how many tests it is generating.",
+      "zh": "不過看看目前產生了多少案例，"
+    },
+    {
+      "start": 266.04,
+      "end": 272,
+      "en": "It is generating a lot of tests over here, like around 1,365 of them.",
+      "zh": "竟然產生約 1,365 個測試，"
+    },
+    {
+      "start": 272,
+      "end": 273.44,
+      "en": "And this is how it is going to work.",
+      "zh": "就是這樣的結果，"
+    },
+    {
+      "start": 273.44,
+      "end": 277.119,
+      "en": "So this is entirely a different beast.",
+      "zh": "和我們要做的是不同情況。"
+    },
+    {
+      "start": 277.119,
+      "end": 282.959,
+      "en": "So you can't mix and match both the tests and the default tests together.",
+      "zh": "所以不能混用 tests 與 defaultTest——"
+    },
+    {
+      "start": 282.959,
+      "end": 290.399,
+      "en": "I'm sorry, the red team test together, which is not the way how you can actually do it in PromptFoo here.",
+      "zh": "更正，是不能和 redteam 混用，這不是 Promptfoo 的正確操作方式。"
+    },
+    {
+      "start": 290.399,
+      "end": 296,
+      "en": "And also you can't use the red team as well because it's going to be generating like so many of the tests as you can see.",
+      "zh": "也不該再用 redteam，否則會像這樣產生很多測試。"
+    },
+    {
+      "start": 296,
+      "end": 297.679,
+      "en": "I'm just going to stop, this is wrong.",
+      "zh": "先停止，這是錯的。"
+    },
+    {
+      "start": 297.679,
+      "end": 306,
+      "en": "So in order for you to run this particular test over here, you have to use npx PromptFoo eval.",
+      "zh": "要執行目前這份測試，應用 npx promptfoo eval，"
+    },
+    {
+      "start": 306.6,
+      "end": 309.72,
+      "en": "That's what you'll be doing over here, like eval.",
+      "zh": "也就是 eval，"
+    },
+    {
+      "start": 309.72,
+      "end": 318.839,
+      "en": "And then within eval, you can just say hyphen C of the PromptFoo config of the assertion.yaml.",
+      "zh": "再加 -c，指定 assertions.yaml 設定檔，"
+    },
+    {
+      "start": 321.04,
+      "end": 321.88,
+      "en": "That's it.",
+      "zh": "這樣就好。"
+    },
+    {
+      "start": 321.88,
+      "end": 327.559,
+      "en": "You don't need a red team.yaml there because it won't even exist in the first place because it's not a red team test.",
+      "zh": "不需要 redteam.yaml，因為它本來就不是紅隊測試，"
+    },
+    {
+      "start": 327.559,
+      "end": 332.64,
+      "en": "This is just like a normal evaluation that you are doing for your application.",
+      "zh": "只是應用程式的一般評估。"
+    },
+    {
+      "start": 332.64,
+      "end": 339.519,
+      "en": "And you can see that now this test is going to be running against your actual application over here.",
+      "zh": "現在這個測試會對真正的應用程式執行，"
+    },
+    {
+      "start": 339.519,
+      "end": 343.359,
+      "en": "And it's going to do that test for you. Look at that.",
+      "zh": "並替你完成測試。"
+    },
+    {
+      "start": 343.839,
+      "end": 355.399,
+      "en": "We have got that completed and the test is actually failing in here and it doesn't matter if it's failing or passing, but yeah, this is what it is going to be doing.",
+      "zh": "已完成，這裡測試失敗，但這次重點不是通過或失敗，而是執行方式。"
+    },
+    {
+      "start": 355.399,
+      "end": 363,
+      "en": "And again, this is something don't confuse with the actual red team assertions with the evaluation of the PromptFoo assertions.",
+      "zh": "請別把紅隊斷言和 Promptfoo 一般評估斷言混淆，"
+    },
+    {
+      "start": 363,
+      "end": 364.44,
+      "en": "They are two different things.",
+      "zh": "這是兩種不同用途。"
+    },
+    {
+      "start": 364.44,
+      "end": 374.359,
+      "en": "That's the reason why I want to really clarify because I know it will be easy for anyone to get confused with the assertions that you have in PromptFoo, right?",
+      "zh": "所以我特別釐清，因為很容易搞混 Promptfoo 裡的斷言。"
+    },
+    {
+      "start": 374.359,
+      "end": 384.359,
+      "en": "There is a PromptFoo assertions in the red teaming which is part of the evaluation that you're going to be doing while doing the generation operation.",
+      "zh": "紅隊也有斷言，會在產生及評估流程中使用。"
+    },
+    {
+      "start": 384.359,
+      "end": 388.44,
+      "en": "So that's all about the assertions that we have got in the red team.",
+      "zh": "以上就是紅隊斷言，"
+    },
+    {
+      "start": 388.44,
+      "end": 393.76,
+      "en": "And with that, we have completed the entire workflow of our PromptFoo.",
+      "zh": "至此我們完成整個 Promptfoo 流程。"
+    }
+  ]
+}

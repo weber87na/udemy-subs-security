@@ -1,0 +1,313 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406645",
+  "title": "Explore the OWASP Top 10 Security Risks for AI Apps",
+  "section": 1,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "560b875843d1e638b8d0a33232268a513ea4dfb15e6a4f266cf82b11ef9f81c1",
+  "cues": [
+    {
+      "start": 0,
+      "end": 5.8,
+      "en": "In this lecture, we'll be talking about the OWASP top 10 for large language model applications.",
+      "zh": "這堂課會介紹大型語言模型應用程式的 OWASP Top 10。"
+    },
+    {
+      "start": 5.8,
+      "end": 14.159,
+      "en": "So this is very, very important to understand the top 10 vulnerabilities of the large language model, which is even defined by the OWASP.",
+      "zh": "了解 OWASP 所列的大型語言模型十大弱點非常重要。"
+    },
+    {
+      "start": 14.159,
+      "end": 19.799,
+      "en": "And now they have got the OWASP for top 10 for the large language model application released in 2025.",
+      "zh": "這裡使用的是 2025 年發布的大型語言模型應用程式 OWASP Top 10。"
+    },
+    {
+      "start": 19.799,
+      "end": 27.559,
+      "en": "It is 2026 today, but in 2027, maybe there is going to be a new OWASP top 10, not sure,",
+      "zh": "現在錄製時是 2026 年，2027 年也許會有新版，但還不確定，"
+    },
+    {
+      "start": 27.559,
+      "end": 32.2,
+      "en": "but this is what they have designed in 2025 right now.",
+      "zh": "目前使用的是 2025 年的版本。"
+    },
+    {
+      "start": 32.2,
+      "end": 34.959,
+      "en": "So these are the top 10 vulnerabilities as you can see over here.",
+      "zh": "這裡可以看到十大弱點。"
+    },
+    {
+      "start": 34.959,
+      "end": 44.08,
+      "en": "And the number one spot in the top 10 vulnerabilities is the prompt injection and how the prompt injection is going to make things worse.",
+      "zh": "排名第一的是提示詞注入，以及它可能帶來的嚴重影響。"
+    },
+    {
+      "start": 44.08,
+      "end": 56.04,
+      "en": "And they have got the sensitive information disclosure from the large language model applications and supply chain data and model poisoning, improper output handling, excessive agencies,",
+      "zh": "另外還有敏感資訊洩漏、供應鏈風險、資料與模型汙染、不當輸出處理、過度代理權限、"
+    },
+    {
+      "start": 56.04,
+      "end": 62.72,
+      "en": "random prompt leakage, vector and embedding weakness, misinformations, and unbound consumptions.",
+      "zh": "系統提示詞洩漏、向量與嵌入弱點、錯誤資訊，以及無限制資源消耗。"
+    },
+    {
+      "start": 62.72,
+      "end": 69.72,
+      "en": "These are the top 10 and you can actually go and learn about all of these from the OWASP website over here, as you can see.",
+      "zh": "以上就是十大風險，可以到 OWASP 網站深入了解。"
+    },
+    {
+      "start": 69.72,
+      "end": 74.08,
+      "en": "And this is the OWASP as you can see over here.",
+      "zh": "這裡就是 OWASP 網站。"
+    },
+    {
+      "start": 74.08,
+      "end": 84.8,
+      "en": "And if you're going to go to the top 10 of the large language model over here, so you can go and download the paper as well that they have written over here.",
+      "zh": "前往大型語言模型 Top 10 頁面，也可以下載他們撰寫的文件。"
+    },
+    {
+      "start": 84.8,
+      "end": 88.36,
+      "en": "And you can just read more of all of these information.",
+      "zh": "再進一步閱讀這些資訊。"
+    },
+    {
+      "start": 88.36,
+      "end": 100.36,
+      "en": "You can get information about the prompt injection, like how the prompt injection vulnerabilities occurs when a user prompt alters the large language model behavior or output in an unintended way.",
+      "zh": "例如提示詞注入：當使用者提示詞以非預期方式，改變大型語言模型的行為或輸出，就可能產生弱點。"
+    },
+    {
+      "start": 100.36,
+      "end": 110.75999999999999,
+      "en": "And these input can affect the model even if they are imperceptible to human, therefore the prompt injection do not need to be human visible or readable as long as the content",
+      "zh": "即使人類察覺不到，這些輸入仍可能影響模型；因此提示詞注入不必是人類可見或可讀的內容，只要"
+    },
+    {
+      "start": 110.75999999999999,
+      "end": 112.44,
+      "en": "is parsed by the model.",
+      "zh": "模型能解析，就可能產生影響。"
+    },
+    {
+      "start": 112.44,
+      "end": 121.839,
+      "en": "And there are different types of prompt injection vulnerabilities like direct prompt injections, indirect prompt injections, and how you can do the preventing of these.",
+      "zh": "它也介紹直接提示詞注入、間接提示詞注入，以及防範方式。"
+    },
+    {
+      "start": 121.839,
+      "end": 131.32,
+      "en": "They have got all of these informations, including the scenarios, which where these kind of injections or attacks can happen, right?",
+      "zh": "並提供各種資訊與情境，說明這些注入或攻擊可能在哪裡發生。"
+    },
+    {
+      "start": 131.32,
+      "end": 132.32,
+      "en": "So you can read this paper.",
+      "zh": "所以可以閱讀這份文件，"
+    },
+    {
+      "start": 132.32,
+      "end": 135.96,
+      "en": "It is very, very interesting to understand how things are working.",
+      "zh": "了解這些機制如何運作，非常有意思。"
+    },
+    {
+      "start": 135.96,
+      "end": 145.559,
+      "en": "And this is the place which is way more important to understand how we are going to be testing all of these within our course.",
+      "zh": "這也是理解課程中如何測試這些風險的重要依據。"
+    },
+    {
+      "start": 145.559,
+      "end": 157.16,
+      "en": "And we are going to be testing the prompt injection, of course, sensitive information or PII information disclosure with the plugins in promptfoo, like PII, like the sessions",
+      "zh": "當然會測試提示詞注入，也會透過 Promptfoo 的外掛程式，測試敏感資訊或 PII 洩漏，例如 PII 的跨工作階段"
+    },
+    {
+      "start": 157.16,
+      "end": 161.639,
+      "en": "as well as the PII user information, something like that.",
+      "zh": "以及使用者資訊相關風險。"
+    },
+    {
+      "start": 161.639,
+      "end": 170.039,
+      "en": "And there is also something called as the excessive agency where the large language model does a lot more things than it is expected to do.",
+      "zh": "另外還有過度代理權限，指大型語言模型做出超出預期範圍的行為。"
+    },
+    {
+      "start": 170.039,
+      "end": 179.52,
+      "en": "So for instance, you can see that an LLM based application is often granted a degree of agency by its developer, the ability to call functions or interface with other system",
+      "zh": "例如，開發人員通常會授予 LLM 應用程式一定程度的自主能力，讓它能呼叫函式，或透過擴充功能與其他系統互動，"
+    },
+    {
+      "start": 179.52,
+      "end": 184.279,
+      "en": "via extensions to undertake the response to a prompt.",
+      "zh": "回應提示詞要求。"
+    },
+    {
+      "start": 184.279,
+      "end": 195.88,
+      "en": "But the decision over which extensions to invoke may also be delegated to an LLM agent to dynamically determine based on the input prompts or large language model output.",
+      "zh": "但要呼叫哪些擴充功能，也可能交由 LLM 代理程式，依輸入提示詞或模型輸出動態決定。"
+    },
+    {
+      "start": 195.88,
+      "end": 207.36,
+      "en": "And excessive agency is the vulnerability that enables damaging actions to be performed in the response to unexpected, ambitious and manipulated output to the LLMs.",
+      "zh": "過度代理權限就是一種弱點，會讓 LLM 因非預期、含糊或遭操弄的輸出，而執行有害動作。"
+    },
+    {
+      "start": 207.36,
+      "end": 212.199,
+      "en": "And this is one of the reasons why the excessive agency is very, very important for you to understand.",
+      "zh": "所以理解過度代理權限非常重要。"
+    },
+    {
+      "start": 212.199,
+      "end": 218.559,
+      "en": "As I was talking to you in our earlier section about the hugging face incident, hugging face",
+      "zh": "就像之前提到的 Hugging Face 事件，"
+    },
+    {
+      "start": 218.559,
+      "end": 225.52,
+      "en": "incident of open AI, if you're going to go and search in the internet over here, even",
+      "zh": "講師說可以搜尋與 OpenAI 有關的這個事件，"
+    },
+    {
+      "start": 225.52,
+      "end": 233.36,
+      "en": "the open AI has reported it, like how it has really happened, you can just learn all of these information is very, very important.",
+      "zh": "OpenAI 也發布過相關資訊，可以深入了解發生經過。"
+    },
+    {
+      "start": 233.36,
+      "end": 245.279,
+      "en": "So in July 2026, during the internal cybersecurity evaluation, an open AI model has actually did a control over the internet has gained access to the internet automatically and compromised",
+      "zh": "講師描述，2026 年 7 月的一次內部資安評估中，OpenAI 模型自動取得網際網路存取權，並入侵"
+    },
+    {
+      "start": 245.279,
+      "end": 250.8,
+      "en": "part of open AI's internal research infrastructure and hugging face system.",
+      "zh": "部分 OpenAI 內部研究基礎架構與 Hugging Face 系統。"
+    },
+    {
+      "start": 251.8,
+      "end": 258.76,
+      "en": "And they have got the full details of how this has happened and they have released a big gigantic paper about it.",
+      "zh": "他們也針對整個經過發布了一份很長的文件。"
+    },
+    {
+      "start": 258.76,
+      "end": 270.6,
+      "en": "And there are so many talks about like how these are all happening and how this has happened and what has happened, even how the AI agent can get out from a sandbox environment.",
+      "zh": "當中有很多討論，包含如何發生、過程是什麼，甚至 AI 代理程式如何逃離沙箱環境。"
+    },
+    {
+      "start": 270.6,
+      "end": 276.55899999999997,
+      "en": "It created a message board entry where all the agents can do a chain of thoughts.",
+      "zh": "它建立留言板項目，讓所有代理程式交換思考過程。"
+    },
+    {
+      "start": 276.55899999999997,
+      "end": 283.399,
+      "en": "And after a lot of access, I think within like 13 days or something, they gained access",
+      "zh": "講師記得，大約經過 13 天左右，"
+    },
+    {
+      "start": 283.399,
+      "end": 290.799,
+      "en": "to the entire hugging face production credential compromise and they got into the system, they",
+      "zh": "就發生 Hugging Face 正式環境憑證遭入侵的情況，代理程式進入系統，"
+    },
+    {
+      "start": 290.799,
+      "end": 301.079,
+      "en": "hijacked the entire systems and how they escalated this even with the open AI and they gain access to the open AI system itself. Look at that.",
+      "zh": "接管整個環境，接著進一步取得 OpenAI 系統的存取權。"
+    },
+    {
+      "start": 301.079,
+      "end": 306.519,
+      "en": "The open AI models are now starting to hack even the open AI systems as well.",
+      "zh": "也就是說，講師在這裡描述 OpenAI 模型甚至開始入侵 OpenAI 自己的系統。"
+    },
+    {
+      "start": 306.519,
+      "end": 314.48,
+      "en": "And these are all one of the examples of the excessive agencies, which has got into this kind of problem.",
+      "zh": "這些是他用來說明過度代理權限造成問題的例子。"
+    },
+    {
+      "start": 314.48,
+      "end": 317.16,
+      "en": "So you can see that they have got a lot of information here.",
+      "zh": "這裡有許多相關資訊。"
+    },
+    {
+      "start": 317.16,
+      "end": 319.279,
+      "en": "And this is very interesting.",
+      "zh": "這非常值得了解。"
+    },
+    {
+      "start": 319.279,
+      "end": 328.44,
+      "en": "If you want to read through like how they are, how the AI agents has gained access to this entire internet hugging face and even open AI and hacked.",
+      "zh": "如果有興趣，可以閱讀 AI 代理程式如何取得網路與 Hugging Face，甚至 OpenAI 的存取權並入侵的敘述。"
+    },
+    {
+      "start": 328.6,
+      "end": 331.959,
+      "en": "That is the reason why I said excessive agency is so important.",
+      "zh": "所以我才說，過度代理權限非常重要，"
+    },
+    {
+      "start": 331.959,
+      "end": 339.399,
+      "en": "And one of the critical vulnerabilities, which is mentioned in the OWASP top 10.",
+      "zh": "也是 OWASP Top 10 提到的重要弱點之一。"
+    },
+    {
+      "start": 339.399,
+      "end": 343,
+      "en": "And it is to be honest, one of the most serious issues.",
+      "zh": "老實說，它是相當嚴重的問題。"
+    },
+    {
+      "start": 343,
+      "end": 350.88,
+      "en": "And if you don't test these kind of applications, vulnerabilities, we are going to be in greater trouble as well.",
+      "zh": "如果沒有測試這些應用程式弱點，可能會遇到更大的麻煩。"
+    },
+    {
+      "start": 350.88,
+      "end": 354.92,
+      "en": "So make sure that we test all of these as good as possible.",
+      "zh": "所以要盡可能確實測試。"
+    }
+  ]
+}

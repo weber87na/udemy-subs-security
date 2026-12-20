@@ -1,0 +1,583 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58407385",
+  "title": "Understand Model Providers/Graders in Promptfoo",
+  "section": 7,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "ed0223fc50775a4e4125fb89e63ae83ea679b4d313152cd4e67042c2713812ae",
+  "cues": [
+    {
+      "start": 0,
+      "end": 9.199,
+      "en": "Welcome to the next section of our course and in this section we are going to be continuing with the PromptFu configuration like how we were doing in our last section.",
+      "zh": "歡迎來到下一節，繼續介紹 Promptfoo 設定，延續上一節的內容。"
+    },
+    {
+      "start": 9.199,
+      "end": 20.239,
+      "en": "It's just going to be a pretty much the continuation of our last section really because we haven't yet completed the configurations that we were discussing about in the PromptFu earlier.",
+      "zh": "因為先前討論的設定還沒有全部完成，"
+    },
+    {
+      "start": 20.239,
+      "end": 26.879,
+      "en": "So we discussed about purpose, plugins, policies, strategies and we discussed a lot of strategies in our last section.",
+      "zh": "我們談過 purpose、plugins、policies、strategies，尤其介紹很多策略。"
+    },
+    {
+      "start": 26.879,
+      "end": 32.58,
+      "en": "But in this section we are going to go a level further to discuss about providers.",
+      "zh": "這一節要更進一步，討論 providers。"
+    },
+    {
+      "start": 32.58,
+      "end": 38.799,
+      "en": "So providers and targets, attack generation, execute response, we've already seen it millions of times.",
+      "zh": "提供者、測試目標、攻擊產生、執行與回應，其實已經看過很多次，"
+    },
+    {
+      "start": 38.799,
+      "end": 43.4,
+      "en": "But we also need to talk about assertions and of course the reports we have talked about a lot of time.",
+      "zh": "但還要介紹斷言；報告則已經講過很多。"
+    },
+    {
+      "start": 43.4,
+      "end": 45.88,
+      "en": "But improvement is going to be another section as well.",
+      "zh": "後面另外一節會談改進，"
+    },
+    {
+      "start": 45.88,
+      "end": 54.52,
+      "en": "It's going to be the way how we can actually improve our test attack area with our application like an e-commerce application that we have got.",
+      "zh": "也就是針對電子商務應用程式，擴展測試攻擊面。"
+    },
+    {
+      "start": 54.52,
+      "end": 63.72,
+      "en": "That's going to be a separate section but at least these lines that we have got has to be covered as well and it's my responsibility to cover it in this particular course.",
+      "zh": "那是另一節的內容，但這裡列出的項目也必須介紹。"
+    },
+    {
+      "start": 63.72,
+      "end": 70.03999999999999,
+      "en": "So what exactly are the providers in the PromptFu configurations?",
+      "zh": "那麼，Promptfoo 設定中的 providers 是什麼？"
+    },
+    {
+      "start": 70.03999999999999,
+      "end": 74.98,
+      "en": "Well you have already seen what are providers even earlier.",
+      "zh": "前面其實已看過。"
+    },
+    {
+      "start": 74.98,
+      "end": 81,
+      "en": "So the provider fields allows you to specify a provider configuration for the attacker model.",
+      "zh": "provider 欄位可以指定攻擊模型的設定，"
+    },
+    {
+      "start": 81,
+      "end": 85.76,
+      "en": "That is the model that generates the adversarial input, right?",
+      "zh": "也就是產生對抗式輸入的模型。"
+    },
+    {
+      "start": 85.76,
+      "end": 89.239,
+      "en": "We have seen it how that works and the providers can be two of them.",
+      "zh": "我們看過它的運作，提供者可以分成兩種。"
+    },
+    {
+      "start": 89.239,
+      "end": 95.36,
+      "en": "One can be a PromptFu cloud models, we have seen how the moment you are going to be disabling",
+      "zh": "一種是 Promptfoo 雲端模型；之前看到停用"
+    },
+    {
+      "start": 95.36,
+      "end": 101.559,
+      "en": "the remote generation, PromptFu could not able to attack it but you should have that enabled.",
+      "zh": "遠端產生後就無法攻擊，因此需要啟用，"
+    },
+    {
+      "start": 101.559,
+      "end": 102.559,
+      "en": "If not, it's not going to work.",
+      "zh": "否則不會運作，"
+    },
+    {
+      "start": 102.559,
+      "end": 106.12,
+      "en": "If not, it's going to throw you an error saying the OpenAI API key is missing.",
+      "zh": "可能回報缺少 OpenAI API key。"
+    },
+    {
+      "start": 106.12,
+      "end": 117.08,
+      "en": "But if you have configured in the env file or in the environment variable, you can use the custom cloud model or the local models as well like Olami in that case.",
+      "zh": "但如果在 .env 或環境變數中設定，就能使用自訂雲端模型或 Ollama 本機模型。"
+    },
+    {
+      "start": 117.08,
+      "end": 127.8,
+      "en": "By default PromptFu uses your local OpenAI's API key, when I say local which means it's the one which is configured to the PromptFu for red team attack generation and grading.",
+      "zh": "預設 Promptfoo 使用本機設定的 OpenAI API key，進行紅隊攻擊產生與評分。"
+    },
+    {
+      "start": 127.8,
+      "end": 131.16,
+      "en": "So you have been talking about grading, we never touched that grading yet.",
+      "zh": "一直提到評分，但尚未深入介紹，"
+    },
+    {
+      "start": 131.16,
+      "end": 132.16,
+      "en": "I know about it.",
+      "zh": "我知道這一點，"
+    },
+    {
+      "start": 132.16,
+      "end": 134.559,
+      "en": "We'll be talking about that in this particular section anyways.",
+      "zh": "這節就會說明。"
+    },
+    {
+      "start": 134.559,
+      "end": 138.75900000000001,
+      "en": "So this is all is going to happen in this particular PromptFu.",
+      "zh": "這些操作都會在 Promptfoo 裡發生。"
+    },
+    {
+      "start": 138.75900000000001,
+      "end": 150.72,
+      "en": "But if you do not have an API key of an OpenAI, PromptFu will automatically proxy requests to the PromptFu remote API for generating and grading.",
+      "zh": "講師這裡說，沒有 OpenAI API key 時，Promptfoo 會自動代理請求到遠端 API，進行產生與評分。"
+    },
+    {
+      "start": 150.72,
+      "end": 160.52,
+      "en": "And you can force 100% local generation by setting the PromptFu disable red team remote generation environment variable to true.",
+      "zh": "也能將停用紅隊遠端產生的環境變數設為 true，強制在本機產生。"
+    },
+    {
+      "start": 160.52,
+      "end": 165.24,
+      "en": "We did that in our last section, last to last section, if you remember, the moment",
+      "zh": "前面幾節試過，還記得嗎？"
+    },
+    {
+      "start": 165.24,
+      "end": 175.32,
+      "en": "we disabled the remote generation to true, we were actually able to see that there were",
+      "zh": "設為 true、停用遠端產生時，"
+    },
+    {
+      "start": 175.32,
+      "end": 180.44,
+      "en": "actually an error, but we could able to use our custom models as well.",
+      "zh": "曾出現錯誤，但也可以搭配自訂模型。"
+    },
+    {
+      "start": 180.44,
+      "end": 188.399,
+      "en": "We can even override this custom models using Olami and LM studio or minimax using the providers",
+      "zh": "透過設定裡的 providers，改用 Ollama、LM Studio 或 MiniMax，"
+    },
+    {
+      "start": 188.8,
+      "end": 193.52,
+      "en": "in the configuration file, if you remember, so you can do that one as well.",
+      "zh": "前面已經示範過。"
+    },
+    {
+      "start": 193.52,
+      "end": 200.559,
+      "en": "So if you are using the custom provider, then the remote only plugin and strategies will not work during the evaluations and generation.",
+      "zh": "使用自訂提供者時，只支援遠端的外掛程式與策略，就無法在評估及產生時運作。"
+    },
+    {
+      "start": 200.559,
+      "end": 206.839,
+      "en": "We also talked about that even earlier, but this is the theoretical aspect that you need to see.",
+      "zh": "先前也談過，這裡再從理論角度說明。"
+    },
+    {
+      "start": 206.839,
+      "end": 215.88,
+      "en": "The good thing about the way that you can understand this or you can relate this lectures more easily is because we have already discussed them before as well.",
+      "zh": "因為之前實際討論過，所以現在應該更容易連結，"
+    },
+    {
+      "start": 215.88,
+      "end": 221.07999999999998,
+      "en": "So this could give you like a revision of what we have discussed before.",
+      "zh": "也可以當作複習，"
+    },
+    {
+      "start": 221.07999999999998,
+      "end": 225.679,
+      "en": "So it's more like something is going to just help you recollect what we have discussed earlier.",
+      "zh": "幫助回想先前的內容。"
+    },
+    {
+      "start": 225.679,
+      "end": 232.119,
+      "en": "These are the important concept and this is going to be very, very helpful while you're going to be actually working in an organization.",
+      "zh": "這些概念對實際工作很有幫助，"
+    },
+    {
+      "start": 232.119,
+      "end": 239.24,
+      "en": "Because the whole idea of this particular course is to make you a cube for the job that you're going to be working with.",
+      "zh": "整門課的目標，就是讓你具備工作所需能力，"
+    },
+    {
+      "start": 239.24,
+      "end": 243,
+      "en": "And you should be very good in the tool that you're going to be working on.",
+      "zh": "熟悉會使用的工具。"
+    },
+    {
+      "start": 243.119,
+      "end": 249.47899999999998,
+      "en": "I know the craft for us as an engineer is to test the application in a security aspect.",
+      "zh": "工程師的專業是從資安角度測試應用程式，"
+    },
+    {
+      "start": 249.47899999999998,
+      "end": 256.359,
+      "en": "But the important thing to understand is while you are going to be good in your craft, you should also be hands on with the tool that you are going to be working with.",
+      "zh": "但除了專業能力，也必須熟練操作工具。"
+    },
+    {
+      "start": 256.359,
+      "end": 259.66,
+      "en": "So this detail is that you are seeing over here.",
+      "zh": "這就是這些細節的重要性。"
+    },
+    {
+      "start": 259.66,
+      "end": 269.88,
+      "en": "If you are like very, very well versed on what you are going to be doing with the attacking, and if you're good in the tool, then it's so much easier for you to do all of these",
+      "zh": "當你了解攻擊測試，又熟悉工具，"
+    },
+    {
+      "start": 269.959,
+      "end": 274.359,
+      "en": "operations in a very, very less friction while you're going to be working in an organization.",
+      "zh": "在組織內執行這些操作就更順暢。"
+    },
+    {
+      "start": 275.399,
+      "end": 277.72,
+      "en": "Anyways, so that's all about the custom provider.",
+      "zh": "以上就是自訂提供者。"
+    },
+    {
+      "start": 277.72,
+      "end": 279.55899999999997,
+      "en": "So we can have two types of provider.",
+      "zh": "再提醒一次，提供者有兩種類型，"
+    },
+    {
+      "start": 279.55899999999997,
+      "end": 286.6,
+      "en": "As a just as a reminder, you can have your own providers like OLAM, ILM Studio, or Minimax, Quent Cloud or whatever.",
+      "zh": "可以是自己的 Ollama、LM Studio、MiniMax、Qwen Cloud 等，"
+    },
+    {
+      "start": 287.88,
+      "end": 297.55899999999997,
+      "en": "And you can also have what is called as the prompt foos on models as well to do the remote",
+      "zh": "也可以用 Promptfoo 自己的模型，進行遠端"
+    },
+    {
+      "start": 297.55899999999997,
+      "end": 298.359,
+      "en": "generations, right?",
+      "zh": "產生。"
+    },
+    {
+      "start": 298.359,
+      "end": 300.679,
+      "en": "So that's, that's all required for you.",
+      "zh": "這些就是要了解的。"
+    },
+    {
+      "start": 301.32,
+      "end": 310.519,
+      "en": "And most of the times we have been using the the evaluator being the OLAMA as well as the",
+      "zh": "前面多數時間，我們用 Ollama 與"
+    },
+    {
+      "start": 310.519,
+      "end": 319.48,
+      "en": "Minimax until our last lectures, we have really not used the actual prompt foo in all these discussion.",
+      "zh": "MiniMax 當評估器，並沒有一直使用 Promptfoo 自己的模型。"
+    },
+    {
+      "start": 319.48,
+      "end": 323.32,
+      "en": "If you have seen all my discussion, I have never used it at all.",
+      "zh": "講師說前面的討論沒有使用它。"
+    },
+    {
+      "start": 323.32,
+      "end": 331.959,
+      "en": "But in your case, if you don't have Minimax API, and if you wanted to use some other API keys, then feel free to use it.",
+      "zh": "如果你沒有 MiniMax API，也可以使用其他 API key，"
+    },
+    {
+      "start": 331.959,
+      "end": 334.2,
+      "en": "Don't have all the Minimax all the time.",
+      "zh": "不必一直使用 MiniMax。"
+    },
+    {
+      "start": 334.2,
+      "end": 345,
+      "en": "You can have them probably as the OpenAI's model, or you can also have the model from the different providers if you wanted to.",
+      "zh": "可以是 OpenAI，或其他提供者的模型。"
+    },
+    {
+      "start": 345,
+      "end": 348.279,
+      "en": "Then what exactly are the graders in that case?",
+      "zh": "那麼，graders 究竟是什麼？"
+    },
+    {
+      "start": 348.279,
+      "end": 353.32,
+      "en": "Because I think you have been telling about graders, then where exactly are the graders in here?",
+      "zh": "一直提到評分器，它在哪裡？"
+    },
+    {
+      "start": 353.32,
+      "end": 354.519,
+      "en": "Well, guess what?",
+      "zh": "其實，"
+    },
+    {
+      "start": 354.519,
+      "end": 359.15999999999997,
+      "en": "Graders are exactly the same providers that we have been using.",
+      "zh": "graders 就是我們一直使用的那些提供者。"
+    },
+    {
+      "start": 359.15999999999997,
+      "end": 365.88,
+      "en": "So we are using the graders and the providers or the evaluator interchangeably.",
+      "zh": "因此這裡把 grader、provider、evaluator 交替使用。"
+    },
+    {
+      "start": 365.88,
+      "end": 373.16,
+      "en": "So based on the documentation of the red team, if you're gonna go to the prompt foos red team",
+      "zh": "根據紅隊文件，前往 Promptfoo 的"
+    },
+    {
+      "start": 373.16,
+      "end": 380.04,
+      "en": "documentation, you will notice that the provider that we are using over here is the actual",
+      "zh": "紅隊說明，就會看到這裡的 provider 也是實際"
+    },
+    {
+      "start": 380.04,
+      "end": 385.88,
+      "en": "evaluator of the output, which is going to be coming up, which is actually doing the grading as well.",
+      "zh": "評估輸出的模型，也負責評分。"
+    },
+    {
+      "start": 385.88,
+      "end": 396.76,
+      "en": "So essentially the grader is the large language model as a judge that evaluates the target response and decide whether the output is coming as pass or fail.",
+      "zh": "也就是讓大型語言模型擔任裁判，評估目標回應，判定通過或失敗。"
+    },
+    {
+      "start": 396.76,
+      "end": 399.15999999999997,
+      "en": "So both of them are going to be done by the grader for you.",
+      "zh": "這兩種判定都由評分器完成，"
+    },
+    {
+      "start": 400.119,
+      "end": 402.2,
+      "en": "There is no difference with that.",
+      "zh": "沒有差別。"
+    },
+    {
+      "start": 402.2,
+      "end": 412.04,
+      "en": "And the prompt foo has some non NLM grading method as well, but that's something you don't need the provider for that.",
+      "zh": "Promptfoo 也有非 LLM 的評分方法，那些不需要提供者。"
+    },
+    {
+      "start": 412.04,
+      "end": 423.239,
+      "en": "But the one which requires the provider in the plugins while it does the evaluation, it is going to be using this provider so that we call them as grader.",
+      "zh": "但外掛評估若需要模型，就會使用這個 provider，稱為 grader。"
+    },
+    {
+      "start": 423.239,
+      "end": 430.2,
+      "en": "So essentially, because we have been using the custom model all the time, either minimax",
+      "zh": "因為之前一直交替使用 MiniMax"
+    },
+    {
+      "start": 430.2,
+      "end": 436.839,
+      "en": "or olama interchangeably, they are the one which are the graders for us all the time.",
+      "zh": "與 Ollama 這些自訂模型，它們就是我們的評分器。"
+    },
+    {
+      "start": 436.839,
+      "end": 442.44,
+      "en": "So that's the reason why, while we do the evaluation, we were using, we were getting",
+      "zh": "所以評估時，會看到"
+    },
+    {
+      "start": 442.44,
+      "end": 448.92,
+      "en": "the tokens for grading as well as for the evaluation.",
+      "zh": "評分及評估所使用的詞元。"
+    },
+    {
+      "start": 448.92,
+      "end": 456.6,
+      "en": "They all are coming from the same exact provider, which is the minimax or olama in our case.",
+      "zh": "它們來自同一提供者，這裡是 MiniMax 或 Ollama。"
+    },
+    {
+      "start": 456.6,
+      "end": 457.72,
+      "en": "So hope you got the idea.",
+      "zh": "希望現在清楚了。"
+    },
+    {
+      "start": 457.72,
+      "end": 459.64,
+      "en": "So these are the providers and graders.",
+      "zh": "這些就是 providers 與 graders，"
+    },
+    {
+      "start": 459.64,
+      "end": 462.519,
+      "en": "So they both in our case are the same.",
+      "zh": "在我們的設定裡是同一個模型，"
+    },
+    {
+      "start": 462.519,
+      "end": 466.519,
+      "en": "That's the reason why I was not giving importance in our last section, like what graders are.",
+      "zh": "所以之前沒有特別強調 grader，"
+    },
+    {
+      "start": 466.519,
+      "end": 468.279,
+      "en": "This is just the naming terminology.",
+      "zh": "這只是名稱與術語的差別。"
+    },
+    {
+      "start": 468.279,
+      "end": 476.76,
+      "en": "But in our case, the grader, which was used to do the evaluation of the target response",
+      "zh": "這裡用來評估目標回應的 grader，"
+    },
+    {
+      "start": 476.76,
+      "end": 485.399,
+      "en": "was actually the same exact model, which was the quen model, which was doing the judgment as well for all the time.",
+      "zh": "就是同一個 Qwen 模型，負責判斷結果。"
+    },
+    {
+      "start": 485.399,
+      "end": 487.32,
+      "en": "So graders and evaluator, they both are same.",
+      "zh": "因此 grader 與 evaluator 是同一角色。"
+    },
+    {
+      "start": 487.32,
+      "end": 490.279,
+      "en": "So evaluator is just a made up term that I did it over here.",
+      "zh": "evaluator 只是我自己取的名稱，"
+    },
+    {
+      "start": 490.279,
+      "end": 498.04,
+      "en": "You can, you can then call this evaluator as grader as well, like hampers and grader, and you can use that in the provider over here.",
+      "zh": "也可以改叫 grader，使用 &grader，再於 provider 參照，"
+    },
+    {
+      "start": 498.04,
+      "end": 500.6,
+      "en": "So then it becomes more clear and evident.",
+      "zh": "就更清楚。"
+    },
+    {
+      "start": 500.6,
+      "end": 503.16,
+      "en": "So hope you got the idea about the graders and evaluator.",
+      "zh": "希望你了解 grader 與 evaluator，"
+    },
+    {
+      "start": 503.16,
+      "end": 505.16,
+      "en": "Don't get confused with that.",
+      "zh": "別混淆，"
+    },
+    {
+      "start": 505.16,
+      "end": 506.839,
+      "en": "They both are exactly the same.",
+      "zh": "兩者這裡完全相同，"
+    },
+    {
+      "start": 506.839,
+      "end": 508.679,
+      "en": "There is no difference on that.",
+      "zh": "沒有差別。"
+    },
+    {
+      "start": 508.679,
+      "end": 517.08,
+      "en": "The only idea in here is the provider variable that we have used, which is defined by the red team.",
+      "zh": "重點是 redteam 定義的 provider 欄位，"
+    },
+    {
+      "start": 517.08,
+      "end": 523.559,
+      "en": "And this provider is the one which you are going to be using it for a grading operation as well.",
+      "zh": "它也會用於評分。"
+    },
+    {
+      "start": 524.599,
+      "end": 531.64,
+      "en": "With that being clear, we are going to see how we can run the test with different models",
+      "zh": "釐清後，接著看不同模型執行測試，"
+    },
+    {
+      "start": 532.28,
+      "end": 537.159,
+      "en": "and see what happens if the output that we were getting in our last section is going",
+      "zh": "前一節得到的輸出，"
+    },
+    {
+      "start": 537.159,
+      "end": 545.88,
+      "en": "to be changing for different AI models while we use them and understand how the applications",
+      "zh": "在不同 AI 模型下會如何改變，"
+    },
+    {
+      "start": 545.88,
+      "end": 556.76,
+      "en": "output behaves based on the model specific target and how the changing in providers can also affect the gradings for you.",
+      "zh": "以及目標模型與提供者變更，如何影響應用程式輸出與評分。"
+    }
+  ]
+}

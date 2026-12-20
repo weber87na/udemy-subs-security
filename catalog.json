@@ -69,6 +69,23 @@
         "sha256": "bc0bf78e01f3c8f878c2c8edf777b97cc3b65ad63935923afdb02145a1a2d81c",
         "bytes": 85020
       }
+    },
+    {
+      "courseId": "7361327",
+      "slug": "ai-red-teaming-promptfoo-rag-chatbots-agents",
+      "title": "Red Teaming AI Apps with Promptfoo: RAG, Chatbots & Agents",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 63,
+        "articles": 4,
+        "cues": 3737
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-security/releases/download/course-7361327-v1.0.0/course-7361327-zh-Hant-v1.0.0.zip",
+        "sha256": "2c2b93953dd8ec19df1b5637753cdeb39e827974c0e897f1e78f10046f214e6e",
+        "bytes": 361395
+      }
     }
   ]
 }

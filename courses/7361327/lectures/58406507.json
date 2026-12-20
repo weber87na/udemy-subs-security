@@ -1,0 +1,157 @@
+{
+  "courseId": "7361327",
+  "lectureId": "58406507",
+  "title": "Using Ollama with a Visual Interface (No Terminal Needed)",
+  "section": 2,
+  "language": "zh-Hant",
+  "sourceLanguage": "en",
+  "translator": "Codex",
+  "status": "complete",
+  "sourceHash": "711fb6375bb53d2298aad37ab26de45ee311a91f1d5588d4dc57e4250264c765",
+  "cues": [
+    {
+      "start": 0,
+      "end": 6.559,
+      "en": "so now that we saw how we can run the llm like deep seek or qn 1.8 billion parameter",
+      "zh": "我們已經看過，如何在本機執行 DeepSeek 或 Qwen 18 億參數的"
+    },
+    {
+      "start": 6.559,
+      "end": 17.6,
+      "en": "models within our local machine and now we're going to see how we can make use of the user interface looks better pretty much like the chat gpt interface like how you are going to see that",
+      "zh": "模型。現在看看如何使用更好看、類似 ChatGPT 的介面。"
+    },
+    {
+      "start": 17.6,
+      "end": 29.6,
+      "en": "guess what we are going to be building these kind of interfaces using our lang chain agent in our upcoming section of this course like chatbots but i just wanted to give you a flavor of how you can",
+      "zh": "猜猜看，後面的課程也會用 LangChain 代理程式建立類似的聊天機器人介面；不過現在先讓你了解，"
+    },
+    {
+      "start": 29.6,
+      "end": 40.159,
+      "en": "use these models as a GUI interface in a machine you can also use there are so many different tools available something like misty over here .app as you can see over here this is the easiest way to",
+      "zh": "如何在電腦中用圖形介面操作模型。可選的工具很多，例如這裡的 msty.app，它提供簡單方式，"
+    },
+    {
+      "start": 40.159,
+      "end": 52,
+      "en": "use the local and online AI model within your machine so you can just use this particular tool over here or you can also use something called as the gpt for all just go search for",
+      "zh": "在電腦上使用本機與線上 AI 模型。除了這個工具，也可以搜尋另一個叫 GPT4All 的工具，"
+    },
+    {
+      "start": 52.08,
+      "end": 61.52,
+      "en": "gpt for all io this is also another tool that you can use in order for using the model within",
+      "zh": "網站是 gpt4all.io，也能用來在"
+    },
+    {
+      "start": 61.52,
+      "end": 72.319,
+      "en": "your machine so you see that they also support the r1 model over here and then the thinking is going to come up over there and then it is going to start answering the questions for you so you",
+      "zh": "電腦上使用模型。這裡也支援 R1 模型，會先顯示思考過程，再開始回答問題。"
+    },
+    {
+      "start": 72.319,
+      "end": 84,
+      "en": "can use that as well i'm going to quickly show you the misty that i was talking about so if i just msty like misty this is going to come up over here see that this is the interface looks pretty",
+      "zh": "你也可以使用它。我快速展示剛才提到的 Msty，輸入 msty，開啟後就會看到這個介面，"
+    },
+    {
+      "start": 84,
+      "end": 95.59899999999999,
+      "en": "familiar for you you can use for inferencing you can also upload the document if you wanted to you can also attach youtube links and also images to to also get the response from the vision",
+      "zh": "看起來應該很熟悉。可以用它進行推論、上傳文件，甚至加入 YouTube 連結與影像，從視覺"
+    },
+    {
+      "start": 95.59899999999999,
+      "end": 105.919,
+      "en": "models if you want to do so those things you can do it as well and look at that it is also automatically detecting all the models available within my machine see that it's telling me that",
+      "zh": "模型取得回應，這些操作都能進行。可以看到，它也會自動偵測電腦上所有可用模型，"
+    },
+    {
+      "start": 105.919,
+      "end": 116.4,
+      "en": "there is an active q18.1 billion parameter model over here but you can also choose the different model within my machine you see that it's showing me all the different model that i",
+      "zh": "並顯示目前有一個 Qwen 18 億參數模型可用；也可以改選其他模型，這裡列出了"
+    },
+    {
+      "start": 116.4,
+      "end": 127.199,
+      "en": "have got and if i'm going to choose the deep seek r1 model over here and if i'm going to ask the same question that i just asked uh over here if you remember which is the right the selenium c",
+      "zh": "我電腦裡的各個模型。如果選 DeepSeek-R1，再提出剛才相同的問題，也就是撰寫 Selenium C#"
+    },
+    {
+      "start": 127.199,
+      "end": 133.6,
+      "en": "sharp code i can do that as well if i wanted to so let's say i want to copy this whole thing",
+      "zh": "程式碼，一樣可以。先複製這段提示詞，"
+    },
+    {
+      "start": 134.16,
+      "end": 142,
+      "en": "but this time i'm going to ask for a different website let's say eaapp.swami.com website",
+      "zh": "但這次改用另一個網站，例如原字幕中的 eaapp.swami.com（網址待核對），"
+    },
+    {
+      "start": 143.119,
+      "end": 154.32,
+      "en": "and i'm going to say write a playwright with c sharp dotnet code and the moment i ask it you see that now the deep seek r1 is going to start running it and guess what i'm also going to stop",
+      "zh": "要求「撰寫 Playwright 的 C# .NET 程式碼」。送出後，DeepSeek-R1 就會開始執行。我還會關閉"
+    },
+    {
+      "start": 154.32,
+      "end": 160.16,
+      "en": "the internet over here so it's going to just work on my local large language model and it's going",
+      "zh": "網際網路，讓它只使用本機大型語言模型，"
+    },
+    {
+      "start": 160.16,
+      "end": 167.6,
+      "en": "to give you the response as you can see over here and it's also doing every single thing",
+      "zh": "傳回這裡看到的回應。所有操作都來自"
+    },
+    {
+      "start": 168.399,
+      "end": 173.6,
+      "en": "from the local large language model without going to the internet for that matter you see that thing",
+      "zh": "本機大型語言模型，不會連到網路。"
+    },
+    {
+      "start": 173.6,
+      "end": 180.88,
+      "en": "is now created over here and now it is starting to write the code for me which is amazing and",
+      "zh": "可以看到，它開始產生程式碼，這很棒，"
+    },
+    {
+      "start": 181.919,
+      "end": 186.8,
+      "en": "look at that it's doing quite a lot of different operation so this is how you can see that we can",
+      "zh": "也進行了許多不同處理。所以我們可以"
+    },
+    {
+      "start": 186.8,
+      "end": 194.16,
+      "en": "run a local large language model and also make use of the rlm pretty much with the chatbots",
+      "zh": "在本機執行大型語言模型，並透過聊天機器人，"
+    },
+    {
+      "start": 194.16,
+      "end": 201.679,
+      "en": "or the tools is available over here to use as a chatbot for our response that we are looking for",
+      "zh": "或這些工具，取得需要的回應。"
+    },
+    {
+      "start": 201.679,
+      "end": 211.839,
+      "en": "so that's the thing that you can do within your local machine and now you have got the idea of how these things are working starting our next lecture we'll also see how we can play around",
+      "zh": "以上就是在本機能做的事。現在應該了解整個運作方式；下一堂會繼續探索"
+    },
+    {
+      "start": 211.839,
+      "end": 220.559,
+      "en": "with this olama tool even further so that we are going to be making use of the olama starting our next section while we start working with the lang chain",
+      "zh": "Ollama，之後開始使用 LangChain 時，也會用到它。"
+    }
+  ]
+}
